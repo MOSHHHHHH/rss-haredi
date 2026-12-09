@@ -13,13 +13,13 @@
 	<atom:link href="https://www.jdn.co.il/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.jdn.co.il/</link>
 	<description>חדשות, המגזר החרדי, כלכלה, דעות – עדכונים שוטפים מהארץ ומהעולם</description>
-	<lastBuildDate>Tue, 08 Dec 2026 21:09:15 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 06:26:30 +0000</lastBuildDate>
 	<language>he-IL</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=7.1.5</generator>
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 <image>
 	<url>https://www.jdn.co.il/wp-content/uploads/2022/01/logosite-150x150.png</url>
@@ -29,262 +29,357 @@
 	<height>32</height>
 </image> 
 	<item>
-		<title>הגלות במוסקבה: כך חי בשאר אל-אסד תחת פיקוח</title>
-		<link>https://www.jdn.co.il/news/2782180/</link>
-					<comments>https://www.jdn.co.il/news/2782180/#respond</comments>
+		<title>חוו&#034;ד משפטית על חוק שנולד? תלוי מי משלם / דעה</title>
+		<link>https://www.jdn.co.il/articles-and-opinions/2782322/</link>
+					<comments>https://www.jdn.co.il/articles-and-opinions/2782322/#respond</comments>
 		
-		<dc:creator><![CDATA[אהרן וסרמן]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 21:09:15 +0000</pubDate>
+		<dc:creator><![CDATA[ישראל זאב לוונטהל לוונטהל]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 06:26:30 +0000</pubDate>
+				<category><![CDATA[דעות]]></category>
+		<category><![CDATA[בג"ץ]]></category>
+		<category><![CDATA[גדולי ישראל]]></category>
+		<category><![CDATA[ההסכם הקואליציוני]]></category>
+		<category><![CDATA[חוות דעת משפטית]]></category>
+		<category><![CDATA[יהדות התורה]]></category>
+		<category><![CDATA[מתווה השירות]]></category>
+		<category><![CDATA[נתן רוזנבלט]]></category>
+		<category><![CDATA[עו"ד נתן רוזנבלט]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782322</guid>
+
+					<description><![CDATA[<p>עו"ד נתן רוזנבלט מבקר את חוות הדעת המשפטיות שניתנו על מתווה שטרם גובש, וטוען כי הניסיון להעריך כיצד בג"ץ יכריע בלי מסמכים ונתונים מלאים הוא בגדר ניחוש. לדבריו, את ההכרעה יש להותיר לגדולי ישראל ולמי שהוסמכו על ידם.</p>
+<p>הפוסט <a href="https://www.jdn.co.il/articles-and-opinions/2782322/">חוו&quot;ד משפטית על חוק שנולד? תלוי מי משלם / דעה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>אתמול התבשרתי מעיתונאי נחשב מאוד כביכול &quot;פנו אליי מיהדות התורה&quot; כדי שאנפיק להם חוות דעת משפטית מלומדת על ההסכם הקואליציוני. בואו נדייק: אכן היו דיבורים אך הסברתי בנימוס שאיני הכתובת לחוות דעת כזו. לא רק כי אין לי דעה וממתין למוצא פיהם של גדולי ישראל כמו כולם, אלא משתי סיבות פרוזאיות לחלוטין: א' &#8211; אין לי את מלוא הנתונים; ב' &#8211; אין לי נבואה לדעת מה יחשוב בג&quot;ץ על מה שטרם נולד.</p>
+<p>וזה באמת מראה מרנין לראות בימים אלה איך כל משרד עורכי דין או משפטן מפריח לאוויר חוות דעת נחרצת בסוגיה הקריטית של &quot;האם המתווה יעבור בג&quot;ץ?&quot;. כולם מנתחים, מסייגים, מזהירים וחותמים בביטחון &#8211; מבלי שיש להם את מלוא הנתונים. לנסות לנבא איך יתנהג הרכב שופטים עתידי על מסמך דמיוני, בלי לדעת מה יהיה המצב הביטחוני, הפוליטי או הציבורי בעוד חודש &#8211; זו לא משפטנות, זו אסטרולוגיה עם עניבה.</p>
+<p>הנה למשל פרופ' אריאל בנדור &#8211; בנה של שופטת העליון בדימוס דליה דורנר. הכותרות חגגו וציטטו אותו כמי שחרץ את דינו של המתווה לפסילה. בתור מי שיצא לו לשבת אצלו בעבר ולהכיר את רצינותו, ידעתי שאין סיכוי שאדם ברמתו ישלוף מהמותן סתם כך. התאמצתי, נברתי, והשגתי את המסמך המקורי.</p>
+<p>ומה מגלים כבר בשורה הראשונה, שחור על גבי לבן? &quot;לא נמסר לי כל מסמך כתוב, והפרטים שנמסרו לי הם כלליים בלבד&quot;&#8230;</p>
+<p>תודו שזה גאוני. כדי להפוך לכותרת ראשית נחרצת, כל מה שצריך זה לכתוב מסמך שלם שבו אתה מסביר בעדינות שאין לך מושג על מה מדובר כי לא שלחו לך כלום. ואז להמשיך ולנתח את ה&quot;כלום&quot; הזה במשך שישה סעיפים מלומדים. אם זו הרמה, אשקול לפתוח מחר פירמה לחוות דעת על חוקים שעוד לא נולדו &#8211; התשלום מראש, התחזית עליי, והאחריות? נו, אתם יודעים, לא נמסר לי כל מסמך כתוב.</p>
+<p>זה לא מצחיק בכלל!</p>
+<p>זה החיים שלנו ושל ילדינו. הבה ניתן לגדולי ישראל ולמי שהוסמכו על ידם (למרות שבחרו בעו&quot;ד אחרים&#8230;) להכריע עבורנו וכל הנוטל עצה מהזקנים אינו נכשל.</p>
+<p>הפוסט <a href="https://www.jdn.co.il/articles-and-opinions/2782322/">חוו&quot;ד משפטית על חוק שנולד? תלוי מי משלם / דעה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.jdn.co.il/articles-and-opinions/2782322/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2025-11-23-at-10.03.06.jpeg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2782322</post-id>	</item>
+		<item>
+		<title>עַל שְׂמֹאל שֶׁהוּא יָמִין // חיים אלטמן</title>
+		<link>https://www.jdn.co.il/articles-and-opinions/2782306/</link>
+					<comments>https://www.jdn.co.il/articles-and-opinions/2782306/#respond</comments>
+		
+		<dc:creator><![CDATA[ישראל זאב לוונטהל לוונטהל]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 06:21:14 +0000</pubDate>
+				<category><![CDATA[דעות]]></category>
+		<category><![CDATA[אמונת חכמים]]></category>
+		<category><![CDATA[גדולי ישראל]]></category>
+		<category><![CDATA[חיים אלטמן]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782306</guid>
+
+					<description><![CDATA[<p>חיים אלטמן בטור מחורז על אמונת החכמים הזכה הפועמת בלב כל ירא אלוקים</p>
+<p>הפוסט <a href="https://www.jdn.co.il/articles-and-opinions/2782306/">עַל שְׂמֹאל שֶׁהוּא יָמִין // חיים אלטמן</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>וְאוּלַי לֹא הֵבִינוּ<br />
+טוֹב אֶת הַהֶסְכֵּם?<br />
+וּמִי אָמַר שֶׁהֶאֱזִינוּ<br />
+לַדִּיל שֶׁמִּתְרַקֵּם?</p>
+<p>וְאוּלַי הַנֶּכֶד לָחַשׁ<br />
+מַשֶּׁהוּ אַחֵר?<br />
+וְהָעַסְקָן הוּא שֶׁבָּחַשׁ<br />
+וְרִיב מְחַרְחֵר?</p>
+<p>וְאוּלַי בִּכְלָל טִפְּשִׁי<br />
+לַעֲזֹב אֶת הַגּוּשׁ?<br />
+&quot;וַאֲנִי בְּאֹפֶן אִישִׁי&quot;<br />
+לֹא רָגוּעַ עִם הָרִגּוּשׁ.</p>
+<p>וּמָה נֹאמַר וּמָה יַגִּידוּ<br />
+וְאֵיךְ נַסְבִּיר תַּ'מַּהֲלַךְ?<br />
+וְאִם בִּכְלָל בַּסּוֹף יַפְסִידוּ<br />
+וּמָה עִם בִּיבִּי שֶׁמָּלַךְ?&#8230;</p>
+<p>עַל שְׂמֹאל שֶׁהוּא יָמִין<br />
+גְּדוֹלֵי יִשְׂרָאֵל נִלְחָמִים,<br />
+תַּאֲמִין אוֹ לֹא תַּאֲמִין<br />
+כָּךְ קָבְעוּ חֲכָמִים!</p>
+<p>הפוסט <a href="https://www.jdn.co.il/articles-and-opinions/2782306/">עַל שְׂמֹאל שֶׁהוּא יָמִין // חיים אלטמן</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.jdn.co.il/articles-and-opinions/2782306/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2025-11-23-at-10.03.15-1.jpeg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2782306</post-id>	</item>
+		<item>
+		<title>החרמון מכוסה שלג: עיכובים צפויים בפתיחת האתר למבקרים</title>
+		<link>https://www.jdn.co.il/video/2782294/</link>
+					<comments>https://www.jdn.co.il/video/2782294/#respond</comments>
+		
+		<dc:creator><![CDATA[ישראל זאב לוונטהל לוונטהל]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 06:04:22 +0000</pubDate>
+				<category><![CDATA[וידאו]]></category>
+		<category><![CDATA[תיירות]]></category>
+		<category><![CDATA[אתר החרמון]]></category>
+		<category><![CDATA[מזג האוויר]]></category>
+		<category><![CDATA[רמת הגולן]]></category>
+		<category><![CDATA[שלג]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782294</guid>
+
+					<description><![CDATA[<p>שלג קל יורד הבוקר בכל מפלסי אתר החרמון, והטמפרטורה במפלס התחתון עומדת על מינוס 3 מעלות. פתיחת האתר והרכבל עשויה להתעכב בהתאם לתנאי מזג האוויר.</p>
+<p>הפוסט <a href="https://www.jdn.co.il/video/2782294/">החרמון מכוסה שלג: עיכובים צפויים בפתיחת האתר למבקרים</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>שלג קל יורד גם בשעה זו בכל המפלסים באתר החרמון. הטמפרטורה במפלס התחתון עומדת על מינוס 3 מעלות.</p>
+<p>בהנהלת האתר עדכנו כי ייתכנו עיכובים בפתיחת שערי האתר למבקרים בשל תנאי מזג האוויר. ציר התנועה לאתר מושלג, והנסיעה בו צפויה להתעכב עד לפינוי השלג.</p>
+		<figure
+			id="jdn-vp-1"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-09-at-07.21.53.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-060248.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;צילום: אתר החרמון&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-060248.jpg" aria-label="צילום: אתר החרמון"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-09-at-07.21.53.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">צילום: אתר החרמון</figcaption>
+								</figure>
+		
+<figure id="attachment_2782300" aria-describedby="caption-attachment-2782300" style="width: 1024px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" class="size-medium wp-image-2782300" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.54-2-1024x576.jpeg" alt="" width="1024" height="576" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.54-2-1024x576.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.54-2-768x432.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.54-2-1536x864.jpeg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.54-2.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption id="caption-attachment-2782300" class="wp-caption-text">צילום: אתר החרמון</figcaption></figure>
+<p>הרכבל והאטרקציות בתשלום ייפתחו בהתאם למזג האוויר. הכניסה לאתר חופשית, אך מספר המקומות מוגבל. רכישת כרטיסים לרכבל ולאטרקציות תתאפשר במקום בלבד, ובהתאם לתנאים.</p>
+		<figure
+			id="jdn-vp-2"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-09-at-07.21.53-1.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-060300.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;צילום: אתר החרמון&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-060300.jpg" aria-label="צילום: אתר החרמון"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-09-at-07.21.53-1.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">צילום: אתר החרמון</figcaption>
+								</figure>
+		
+<figure id="attachment_2782301" aria-describedby="caption-attachment-2782301" style="width: 1024px" class="wp-caption aligncenter"><img decoding="async" class="size-medium wp-image-2782301" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.52-1024x473.jpeg" alt="" width="1024" height="473" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.52-1024x473.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.52-768x355.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.52-1536x709.jpeg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.52.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption id="caption-attachment-2782301" class="wp-caption-text">צילום: אתר החרמון</figcaption></figure>
+<figure id="attachment_2782302" aria-describedby="caption-attachment-2782302" style="width: 473px" class="wp-caption aligncenter"><img decoding="async" class="size-medium wp-image-2782302" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.54-473x1024.jpeg" alt="" width="473" height="1024" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.54-473x1024.jpeg 473w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.54-709x1536.jpeg 709w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.54.jpeg 739w" sizes="(max-width: 473px) 100vw, 473px" /><figcaption id="caption-attachment-2782302" class="wp-caption-text">צילום: אתר החרמון</figcaption></figure>
+<p>הפוסט <a href="https://www.jdn.co.il/video/2782294/">החרמון מכוסה שלג: עיכובים צפויים בפתיחת האתר למבקרים</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.jdn.co.il/video/2782294/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.21.54-1.jpeg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2782294</post-id>	</item>
+		<item>
+		<title>מגדל אל-ממלכה בריאד נפגע, 13 בני אדם נפצעו בתקיפת החות&#039;ים</title>
+		<link>https://www.jdn.co.il/news/2782278/</link>
+					<comments>https://www.jdn.co.il/news/2782278/#respond</comments>
+		
+		<dc:creator><![CDATA[ישראל זאב לוונטהל לוונטהל]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 05:58:47 +0000</pubDate>
 				<category><![CDATA[בעולם]]></category>
+		<category><![CDATA[וידאו]]></category>
 		<category><![CDATA[חדשות]]></category>
-		<category><![CDATA[אסד]]></category>
-		<category><![CDATA[נשיא סוריה לשעבר]]></category>
-		<category><![CDATA[רוסיה]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782180</guid>
+		<category><![CDATA[אל-וליד בן טלאל]]></category>
+		<category><![CDATA[החות'ים]]></category>
+		<category><![CDATA[טילים בליסטיים]]></category>
+		<category><![CDATA[מגדל אל-ממלכה]]></category>
+		<category><![CDATA[סעודיה]]></category>
+		<category><![CDATA[ריאד]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782278</guid>
 
-					<description><![CDATA[<p>העיתון "לה מונד" חושף כי נשיא סוריה לשעבר אסד לומד רוסית, חזר לרפואת עיניים וחי בפרבר יוקרתי תחת איסור להופיע בפומבי.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782180/">הגלות במוסקבה: כך חי בשאר אל-אסד תחת פיקוח</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+					<description><![CDATA[<p>ההגנה האזרחית בסעודיה דיווחה על 13 פצועים בפגיעת טיל במגדל בריאד. תמונה שפרסמה סוכנות הידיעות הרשמית ותיעוד של בעל המגדל זיהו אותו כמגדל אל-ממלכה.</p>
+<p>הפוסט <a href="https://www.jdn.co.il/news/2782278/">מגדל אל-ממלכה בריאד נפגע, 13 בני אדם נפצעו בתקיפת החות&#039;ים</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p>שנתיים לאחר קריסת משטרו ובריחתו הדרמטית מדמשק, נחשפת לראשונה שגרת חייו החדשה והחשאית של שליט סוריה המודח, בשאר אל-אסד, ובני משפחתו בגלותם ברוסיה. </p>
-<p>על פי תחקיר מיוחד שפרסם העיתון הצרפתי היוקרתי &quot;לה מונד&quot;, הקרמלין ושירותי הביון הרוסיים עדיין אחראים באופן ישיר והדוק על אבטחתם והגנתם של אסד ובני ביתו, אך במקביל מוטלות עליו מגבלות מחמירות ביותר. </p>
-<p>הרשויות הרוסיות אוסרות על הנשיא הסורי לשעבר להופיע בפומבי, להתראיין או למסור הצהרות פוליטיות מכל סוג שהוא, במטרה למנוע מבוכה דיפלומטית למוסקבה ולשמור על פרופיל נמוך לחלוטין.</p>
-<p>מהדיווח עולה כי מיד עם הגעתה של משפחת אל-אסד לרוסיה בדצמבר 2024, שוכנו בני המשפחה באחד מבתי המלון המפוארים במרכז מוסקבה. בחלוף זמן מה הועברה המשפחה לבית פרטי ומאובטח היטב באחד הפרברים היוקרתיים של הבירה הרוסית, שם אנשי שירותי הביון הרוסיים מוסיפים לאבטח את המתחם מסביב לשעון. </p>
-<p>למרות המקלט המדיני שהוענק לו, היחסים האישיים בצמרת הרוסית התקררו משמעותית, ונשיא רוסיה ולדימיר פוטין לא נפגש עם אסד מאז הימים הראשונים להגעתו לרוסיה בדצמבר 2024.</p>
-<p>בצל הניתוק המוחלט מעולם הפוליטיקה והשלטון, נאלץ אסד להסתגל למציאות יומיומית שונה לחלוטין. על פי הפרסום ב&quot;לה מונד&quot;, הרודן לשעבר לומד בימים אלו את השפה הרוסית בהתאם להוראות מפורשות שקיבל מהרשויות הרוסיות. במקביל, הוא בחר לשוב אל מקצועו המקורי מלפני עידן השלטון וחידש את לימודי רפואת העיניים, שאותם קטע בעבר כאשר נקרא לשוב לדמשק לרשת את הנהגת המדינה.</p>
-<p>העיתון הצרפתי שופך אור גם על מצבם של יתר בני המשפחה בגלות. באשר לרעייתו של אל-אסד, דווח כי מצבה הבריאותי השתפר באופן ניכר לאחר שעברה סדרת טיפולים רפואיים וטיפול ניסיוני מתקדם נגד מחלת סרטן הדם בבתי חולים ברוסיה.<br />
-עוד נחשף כי המשפחה נתקלה בתחילה בקשיים ניכרים להסתגל לאקלים ולאורח החיים במוסקבה, ואף שקלה ברצינות לעזוב את רוסיה ולעבור להתגורר באופן קבוע באיחוד האמירויות, אולם לבסוף חזרה בה מהתוכנית ונשארה תחת חסותה של רוסיה.</p>
-<p>בניו של אל-אסד ממשיכים להגיע לאיחוד האמירויות מעת לעת לצורך חופשות.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782180/">הגלות במוסקבה: כך חי בשאר אל-אסד תחת פיקוח</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+										<content:encoded><![CDATA[<p>מגדל אל-ממלכה המוכר בריאד נפגע הלילה (רביעי) מפגיעת טיל ששוגר בידי החות'ים, ו-13 בני אדם נפצעו. כך מסרה ההגנה האזרחית הסעודית. הפצועים הם שבעה אזרחים סעודים ושישה תושבים בעלי אזרחויות זרות.</p>
+		<figure
+			id="jdn-vp-3"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/video5818816611674496692-1.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-061052.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;מגדל אל-ממלכה לאחר הפגיעה. פרסום לפי סעיף 2א&#039; לחוק זכויות יוצרים&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-061052.jpg" aria-label="מגדל אל-ממלכה לאחר הפגיעה. פרסום לפי סעיף 2א&#039; לחוק זכויות יוצרים"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/video5818816611674496692-1.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">מגדל אל-ממלכה לאחר הפגיעה. פרסום לפי סעיף 2א&#039; לחוק זכויות יוצרים</figcaption>
+								</figure>
+		
+<p>ההגנה האזרחית הודיעה כי נגרם נזק למבנה, וכי הרשויות בודקות את סוג הטיל שפגע במבנה. הודעתה לא קבעה אם הפגיעה במגדל נגרמה מפגיעה ישירה או מרסיסים. בתמונה שפרסמה סוכנות הידיעות הסעודית נראה צוות חילוץ בכניסה למגדל אל-ממלכה, ובעליו, הנסיך אל-וליד בן טלאל, אישר כי המגדל נפגע.</p>
+		<figure
+			id="jdn-vp-4"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-09-at-05.36.46-1.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-055820.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;תיעוד הפגיעה במגדל. פרסום לפי סעיף 2א&#039; לחוק זכויות יוצרים&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-055820.jpg" aria-label="תיעוד הפגיעה במגדל. פרסום לפי סעיף 2א&#039; לחוק זכויות יוצרים"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-09-at-05.36.46-1.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">תיעוד הפגיעה במגדל. פרסום לפי סעיף 2א&#039; לחוק זכויות יוצרים</figcaption>
+								</figure>
+		
+<p>בן טלאל, העומד בראש חברת Kingdom Holding שבבעלותה המגדל, הודיע כי הורה להתחיל בתיקון הנזק. קודם לכן מסרה הקואליציה בהובלת סעודיה כי מערכות ההגנה האווירית יירטו והשמידו שני טילים בליסטיים ששוגרו לעבר ריאד, וכי אחד המגדלים בעיר ניזוק.</p>
+<p>הפגיעה אירעה שעות לאחר שהחות'ים קראו לפנות את מגדל אל-ממלכה והגדירו אותו &quot;יעד לגיטימי&quot;. האיום פורסם על רקע התקיפות האחרונות בסעודיה, ובהן פגיעה במתקן גז בעיר ח'מיס מושייט שבדרום המדינה.</p>
+		<figure
+			id="jdn-vp-5"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/b674e517-e18e-53ea-bbda-6accf554b7a9_190317_1796771472140.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-060805.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;תיעוד רגע הפגיעה במגדל. פרסום לפי סעיף 2א&#039; לחוק זכויות יוצרים&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-060805.jpg" aria-label="תיעוד רגע הפגיעה במגדל. פרסום לפי סעיף 2א&#039; לחוק זכויות יוצרים"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/b674e517-e18e-53ea-bbda-6accf554b7a9_190317_1796771472140.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">תיעוד רגע הפגיעה במגדל. פרסום לפי סעיף 2א&#039; לחוק זכויות יוצרים</figcaption>
+								</figure>
+		
+<figure id="attachment_2782283" aria-describedby="caption-attachment-2782283" style="width: 757px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-medium wp-image-2782283" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.56.01-757x1024.jpg" alt="" width="757" height="1024" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.56.01-757x1024.jpg 757w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.56.01-768x1039.jpg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.56.01-1136x1536.jpg 1136w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.56.01.jpg 1183w" sizes="(max-width: 757px) 100vw, 757px" /><figcaption id="caption-attachment-2782283" class="wp-caption-text">מגדל אל-ממלכה. קרדיט: Hamza A. Durrani / Wikimedia Commons / CC BY-SA 4.0</figcaption></figure>
+<p>הפוסט <a href="https://www.jdn.co.il/news/2782278/">מגדל אל-ממלכה בריאד נפגע, 13 בני אדם נפצעו בתקיפת החות&#039;ים</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://www.jdn.co.il/news/2782180/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.jdn.co.il/news/2782278/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2024/12/אסד-הקרמלין.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2782180</post-id>	</item>
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-07.56.41.jpeg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2782278</post-id>	</item>
 		<item>
-		<title>מרן רה&#034;י הגר&#034;ד לנדו סירב לקרוא מכתב מנתניהו</title>
-		<link>https://www.jdn.co.il/flashes/2782178/</link>
-					<comments>https://www.jdn.co.il/flashes/2782178/#respond</comments>
+		<title>שֶׁעָשָׂה נִסִּים לַאֲבוֹתֵינוּ • האדמו&#034;ר מראחמיסטריווקא בהדלקת נרות חנוכה</title>
+		<link>https://www.jdn.co.il/flashes/2782201/</link>
+					<comments>https://www.jdn.co.il/flashes/2782201/#respond</comments>
 		
-		<dc:creator><![CDATA[אהרן וסרמן]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 21:05:04 +0000</pubDate>
-				<category><![CDATA[חדשות 24/6]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782178</guid>
+		<dc:creator><![CDATA[זאב בלוי]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 00:38:40 +0000</pubDate>
+				<category><![CDATA[גלריות]]></category>
+		<category><![CDATA[חדשות 24/6]]></category>
+		<category><![CDATA[האדמו"ר מראחמיסטריווקא]]></category>
+		<category><![CDATA[חנוכה תשפ"ז]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782201</guid>
 
-					<description><![CDATA[<p>לפי הדיווח של ישי כהן, המיליארדר החרדי ראובן שראן נקרא בסוף השבוע לראש הממשלה נתניהו, במהלכה התבקש להעביר למרן מכתב אישי ובו נימוקים נגד הצטרפות ל״ממשלת השמד״. שראן, העביר את המכתב למרן שסרב לקרוא אותו.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/flashes/2782178/">מרן רה&quot;י הגר&quot;ד לנדו סירב לקרוא מכתב מנתניהו</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+					<description><![CDATA[<p>הפוסט <a href="https://www.jdn.co.il/flashes/2782201/">שֶׁעָשָׂה נִסִּים לַאֲבוֹתֵינוּ • האדמו&quot;ר מראחמיסטריווקא בהדלקת נרות חנוכה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p>לפי הדיווח של ישי כהן, המיליארדר החרדי ראובן שראן נקרא בסוף השבוע לראש הממשלה נתניהו, במהלכה התבקש להעביר למרן מכתב אישי ובו נימוקים נגד הצטרפות ל״ממשלת השמד״.<br />
-שראן, העביר את המכתב למרן שסרב לקרוא אותו. </p>
-<p>הפוסט <a href="https://www.jdn.co.il/flashes/2782178/">מרן רה&quot;י הגר&quot;ד לנדו סירב לקרוא מכתב מנתניהו</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+										<content:encoded><![CDATA[<p>הפוסט <a href="https://www.jdn.co.il/flashes/2782201/">שֶׁעָשָׂה נִסִּים לַאֲבוֹתֵינוּ • האדמו&quot;ר מראחמיסטריווקא בהדלקת נרות חנוכה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://www.jdn.co.il/flashes/2782178/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.jdn.co.il/flashes/2782201/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-30-at-12.48.55.jpeg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2782178</post-id>	</item>
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/ראחמיסטריווקא-חנוכה-תשפז-3.jpg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2782201</post-id>	</item>
 		<item>
-		<title>העברת רשות הבדואים ליאיר גולן: &#034;ויתור על הנגב&#034;</title>
-		<link>https://www.jdn.co.il/news/2782160/</link>
-					<comments>https://www.jdn.co.il/news/2782160/#respond</comments>
+		<title>קָבְעוּ שִׁיר וּרְנָנִים • האדמו&#034;ר מפרמישלאן בהדלקת נרות חנוכה</title>
+		<link>https://www.jdn.co.il/gallery/2782204/</link>
+					<comments>https://www.jdn.co.il/gallery/2782204/#respond</comments>
 		
-		<dc:creator><![CDATA[אהרן וסרמן]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 20:54:26 +0000</pubDate>
-				<category><![CDATA[בארץ]]></category>
-		<category><![CDATA[בטחוני]]></category>
-		<category><![CDATA[חדשות]]></category>
-		<category><![CDATA[דרום]]></category>
-		<category><![CDATA[יאיר גולן]]></category>
-		<category><![CDATA[שיקלי]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782160</guid>
+		<dc:creator><![CDATA[זאב בלוי]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 00:38:01 +0000</pubDate>
+				<category><![CDATA[גלריות]]></category>
+		<category><![CDATA[חדשות 24/6]]></category>
+		<category><![CDATA[האדמו"ר מפרמישלאן]]></category>
+		<category><![CDATA[חנוכה תשפ"ז]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782204</guid>
 
-					<description><![CDATA[<p>בעקבות הדיווח כי גולן יקבל את האחריות על רשות הבדואים, הזהיר השר שיקלי מאובדן עשרות אלפי דונמים ומכאוס משילותי.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782160/">העברת רשות הבדואים ליאיר גולן: &quot;ויתור על הנגב&quot;</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+					<description><![CDATA[<p>הפוסט <a href="https://www.jdn.co.il/gallery/2782204/">קָבְעוּ שִׁיר וּרְנָנִים • האדמו&quot;ר מפרמישלאן בהדלקת נרות חנוכה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p>סערה סביב חלוקת הסמכויות והתיקים בממשלה ה-38 המתגבשת, לקראת השבעתה המתוכננת ביום חמישי הקרוב. </p>
-<p>על פי הפרסומים, במסגרת ההסכמים הקואליציוניים המתגבשים, האחריות על הרשות לפיתוח והתיישבות הבדואים בנגב צפויה לעבור לידיו של יושב ראש מפלגת הדמוקרטים והשר המיועד, יאיר גולן.</p>
-<p>בעקבות הפרסום, שיגר הערב השר הממונה כיום על רשות הבדואים, עמיחי שיקלי, תגובה חריפה וחסרת תקדים שבה יצא למתקפה חזיתית נגד ראשי הממשלה המסתמנת ונגד המשמעויות של העברת הסמכויות לידי גולן. בדבריו הצהיר שיקלי כי &quot;להעברת רשות הבדואים לידי יאיר גולן, עליה התרענו שוב ושוב בחודשים האחרונים, יש משמעות אחת בלבד &#8211; ויתור על הנגב!&quot;.</p>
-<p>השר שיקלי פירט בהודעתו את החששות המרכזיים מהמהלך והתמקד במדיניות האכיפה וההסדרה בנגב, תוך שהוא מצטט את התחייבויותיו הקודמות של גולן: &quot;יאיר גולן התחייב בקולו לעצור את פעולות האכיפה כנגד הבנייה הבלתי חוקית בנגב ולהלבין את עשרות ריכוזי הבנייה הבלתי חוקית המכונה בידי לאומנים פלסטינים 'הכפרים בלתי מוכרים'. מדובר בעשרות אלפי דונמים של קרקע מדינה שיאבדו למדינת ישראל&quot;.</p>
-<p>בהמשך דבריו הזהיר שיקלי מפני פגיעה אנושה במשילות ובריבונות הישראלית בדרום הארץ, וטען כי המהלך יבטל את כל ההישגים שנצברו בשנים האחרונות: &quot;זוהי מכת מוות לנגב! כזו שתוריד לטמיון את כלל הרפורמות האפקטיביות שהובלנו, תוביל לכאוס משילותי ולפלסטיניזציה של הנגב&quot;. </p>
-<p>את תגובתו חתם שיקלי במסר חריף המכוון אישית כלפי ראשי הקואליציה המתגבשת: &quot;זהו מתכון בדוק לאסון לאומי, בן גוריון מתהפך בקברו ממכירת החיסול של הציונות בידי איזנקוט, ליברמן וגולן&quot;.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782160/">העברת רשות הבדואים ליאיר גולן: &quot;ויתור על הנגב&quot;</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+										<content:encoded><![CDATA[		<figure
+			id="jdn-vp-6"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/םרמישלאן.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-003553.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;צילום: י. פריד&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261209-003553.jpg" aria-label="צילום: י. פריד"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/םרמישלאן.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">צילום: י. פריד</figcaption>
+								</figure>
+		
+<p>הפוסט <a href="https://www.jdn.co.il/gallery/2782204/">קָבְעוּ שִׁיר וּרְנָנִים • האדמו&quot;ר מפרמישלאן בהדלקת נרות חנוכה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://www.jdn.co.il/news/2782160/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.jdn.co.il/gallery/2782204/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/א-1-1.png" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2782160</post-id>	</item>
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/פרמישלאן-חנוכה-תשפז-6.jpg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2782204</post-id>	</item>
 		<item>
-		<title>תם עידן נתניהו: ממשלת איזנקוט תושבע בעז&#034;ה ביום חמישי הקרוב בשעה 14:00</title>
-		<link>https://www.jdn.co.il/news/2782145/</link>
-					<comments>https://www.jdn.co.il/news/2782145/#respond</comments>
+		<title>וְהִדְלִיקוּ נֵרוֹת • הגרי&#034;מ שכטר בהדלקת נרות חנוכה</title>
+		<link>https://www.jdn.co.il/flashes/2782202/</link>
+					<comments>https://www.jdn.co.il/flashes/2782202/#respond</comments>
 		
-		<dc:creator><![CDATA[אהרן וסרמן]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 20:24:16 +0000</pubDate>
-				<category><![CDATA[חדשות]]></category>
-		<category><![CDATA[פוליטי]]></category>
-		<category><![CDATA[השבעה]]></category>
-		<category><![CDATA[ממשלת אייזנקוט]]></category>
-		<category><![CDATA[תם עידן נתניהו]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782145</guid>
+		<dc:creator><![CDATA[זאב בלוי]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 00:37:44 +0000</pubDate>
+				<category><![CDATA[גלריות]]></category>
+		<category><![CDATA[חדשות 24/6]]></category>
+		<category><![CDATA[חנוכה תשפ"ז]]></category>
+		<category><![CDATA[רבי יעקב מאיר שכטר]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782202</guid>
 
-					<description><![CDATA[<p>חברי הכנסת של גוש השמאל עודכנו הערב כי המליאה תתכנס בעז"ה ביום חמישי להצבעת האמון ולהשבעת הממשלה ה-38. יהדות התורה תצטרף גם היא לממשלה בתקווה שזו תצליח להסדיר את מעמדם של בני הישיבות ולחזק את החינוך החרדי</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782145/">תם עידן נתניהו: ממשלת איזנקוט תושבע בעז&quot;ה ביום חמישי הקרוב בשעה 14:00</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+					<description><![CDATA[<p>הפוסט <a href="https://www.jdn.co.il/flashes/2782202/">וְהִדְלִיקוּ נֵרוֹת • הגרי&quot;מ שכטר בהדלקת נרות חנוכה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p>בתום יממה סוערת של דרמות פוליטיות, התפטרויות ומשברים במגעים הקואליציוניים, נקבע רשמית המועד להשבעת הממשלה החדשה:</p>
-<p>על פי הדיווחים, חברי הכנסת של מפלגות גוש השינוי עודכנו הערב כי ישיבת המליאה המיוחדת להצגת הממשלה, הצבעת האמון והשבעת הממשלה ה-38 בראשות יו&quot;ר מפלגת &quot;ישר&quot;, גדי איזנקוט, תתקיים ביום חמישי הקרוב בשעה 14:00 בצהריים.</p>
-<p>בחירת השעה המדויקת, 14:00 בצהריים, אינה מקרית כלל והיא נובעת מאילוץ טכני ופרוצדורלי קריטי הקשור להתפטרותו של חבר הכנסת חילי טרופר מוקדם יותר היום.</p>
-<p>טרופר הגיש את מכתב ההתפטרות שלו ליושב ראש הכנסת היום בשעה 13:17, ועל פי החוק ההתפטרות נכנסת לתוקף רק בחלוף 48 שעות מרגע הגשתה. לפיכך, קיום הישיבה וההצבעה החל מהשעה 14:00 ביום חמישי יאפשר לאלוף-משנה במילואים ניר חג'בי, הבא בתור ברשימת מפלגת ישר, להישבע אמונים כחבר כנסת מן המניין ולהשתתף בהצבעת האמון המכרעת כדי להבטיח את הרוב הדרוש להקמת הממשלה.</p>
-<p>הודעת העדכון לחברי הכנסת מסמנת את תחילת הישורת האחרונה לקראת חילופי השלטון, אך היא מגיעה בעיצומם של מגעים קדחתניים שטרם הושלמו במלואם. על פי חוק יסוד: הממשלה, יידרשו ראשי הקואליציה המתגבשת להניח את ההסכמים הקואליציוניים ואת קווי היסוד של הממשלה על שולחן הכנסת לפחות 24 שעות לפני פתיחת הישיבה ביום חמישי, כלומר עד מחר (רביעי) בשעה 14:00.</p>
-<p>במקביל להכנות הפרוצדורליות במשכן הכנסת, נמשכים בשעות אלו המאמצים האינטנסיביים לגשר על הפערים האחרונים מול יהדות התורה, לאחר שבשעות הערב נרשמה מתיחות חריפה ועיכוב בהגעת הנציגים החרדים לשיחות המרתוניות במלון דן אכדיה בהרצליה.</p>
-<p>יהדות התורה תצטרף גם היא לממשלה בתקווה שזו תצליח להסדיר את מעמדם של בני הישיבות ולחזק את החינוך החרדי. ההסכמים הקואליציוניים עם יהדות התורה צפויים להיחתם במהלך השעות הקרובות. כלל ההסכמים הקואליציוניים יונחו מחר (רביעי) על שולחן הכנסת בהתאם לחוק.</p>
-<p>במקביל, מחנה הימין וראש הממשלה בנימין נתניהו נערכים לקיים מחר בערב עצרת מחאה המונית מול משכן הכנסת בירושלים, בניסיון אחרון להפעיל לחץ ציבורי על חברי הכנסת המתלבטים רגע לפני ההצבעה ביום חמישי.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782145/">תם עידן נתניהו: ממשלת איזנקוט תושבע בעז&quot;ה ביום חמישי הקרוב בשעה 14:00</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+										<content:encoded><![CDATA[<p>הפוסט <a href="https://www.jdn.co.il/flashes/2782202/">וְהִדְלִיקוּ נֵרוֹת • הגרי&quot;מ שכטר בהדלקת נרות חנוכה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://www.jdn.co.il/news/2782145/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.jdn.co.il/flashes/2782202/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/OAM9562-scaled.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2782145</post-id>	</item>
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/הגרימ-שכטר-חנוכה-תשפז-4.jpg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2782202</post-id>	</item>
 		<item>
-		<title>אצלנו אין ימין ואין שמאל, יש רק דבר אחד – תורה</title>
-		<link>https://www.jdn.co.il/news/2782141/</link>
-					<comments>https://www.jdn.co.il/news/2782141/#respond</comments>
+		<title>הגרי&#034;מ ארלנגר בהדלקת נרות חנוכה בבית מדרשו בירושלים</title>
+		<link>https://www.jdn.co.il/flashes/2782203/</link>
+					<comments>https://www.jdn.co.il/flashes/2782203/#respond</comments>
 		
-		<dc:creator><![CDATA[אהרן וסרמן]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 20:17:18 +0000</pubDate>
-				<category><![CDATA[בארץ]]></category>
-		<category><![CDATA[בעולם]]></category>
-		<category><![CDATA[העולם החרדי]]></category>
-		<category><![CDATA[חדשות]]></category>
-		<category><![CDATA[היחס למדינה]]></category>
-		<category><![CDATA[הרב שלמה קנייבסקי]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782141</guid>
+		<dc:creator><![CDATA[זאב בלוי]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 00:36:23 +0000</pubDate>
+				<category><![CDATA[גלריות]]></category>
+		<category><![CDATA[חדשות 24/6]]></category>
+		<category><![CDATA[חנוכה תשפ"ז]]></category>
+		<category><![CDATA[רבי יצחק משה ארלנגר]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782203</guid>
 
-					<description><![CDATA[<p>ר"י קרית מלך הגאון רבי שלמה קנייבסקי שליט"א במסיבת חנוכה בישיבתו מסביר את הכניסה לממשלת שמאל </p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782141/">אצלנו אין ימין ואין שמאל, יש רק דבר אחד – תורה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+					<description><![CDATA[<p>הפוסט <a href="https://www.jdn.co.il/flashes/2782203/">הגרי&quot;מ ארלנגר בהדלקת נרות חנוכה בבית מדרשו בירושלים</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p>ראש ישיבת קרית מלך הגאון רבי שלמה קנייבסקי שליט&quot;א הסביר היום במסיבת חנוכה בישיבתו את הכניסה לממשלת שמאל.<br />
-בדבריו אמר:</p>
-<p>אנחנו חונכנו שכולם – גם הימין וגם השמאל – גנבים. ומי חינך אותנו לכך? הם חינכו אותנו לזה.</p>
-<p>אנחנו לא יודעים מה זה שמאל ומה זה ימין, אנחנו יודעים: שהם פשוט גנבים. שהרי אנחנו משלמים מיסים כמו כולם, ואנחנו אזרחי המדינה כמו כולם, אך הם גונבים אותנו ולא נותנים לנו את מה שמגיע לנו בדין, והיות וגונבים אותנו, אז ממילא אנחנו מנסים להציל מה שאפשר, וכמו שהחזון איש אמר &#8211; שאדם שיושב עם גנב למשא ומתן, זה לא אומר שהוא מכיר בו. אלא שהוא מכיר במציאות- שהאדם הזה גנב אותי, ואני בא לשבת ולדון איתו כדי שיפסיק לגנוב אותי או שיגנוב כמה שפחות, עד כמה שאני יכול.</p>
-<p>וצריך לדעת, שאין לנו שום יחס אליהם, לא לימין ולא לשמאל, הם כולם אוכלי נבלות וטרפות, ומחללי שבת. עם כיפה כזאת, עם כיפה כזאת, אין להם שום יחס לא לדת ולא לתורה ולא לשום דבר. אנחנו מתעסקים איתם אך ורק מסיבה אחת: להציל כמה שניתן להציל. מעבר לזה אנחנו לא מכירים אותם, ולא מכירים בהם. אנחנו עוד יותר &quot;גרועים&quot; מהנטורי קרתא, הם גם לא מוכנים לקחת מהם כסף, אנחנו את הכסף מוכנים לקחת מהם&#8230;. אנחנו נלחמים איתם בכיס שלהם, אנחנו מנסים להילחם, לא תמיד זה הולך&#8230;</p>
-<p>על כל פנים, אצלנו אין ימין ואין שמאל, יש רק דבר אחד – תורה. זה מה שמנחה אותנו לכל אורך הדרך. כל מי שהוא לא בתורה, מחוץ לתורה, הוא מבחינתנו גנב ושודד, זה שאנחנו מתעסקים איתו, זה רק כדי להציל מה שאפשר.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782141/">אצלנו אין ימין ואין שמאל, יש רק דבר אחד – תורה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+										<content:encoded><![CDATA[<p>הפוסט <a href="https://www.jdn.co.il/flashes/2782203/">הגרי&quot;מ ארלנגר בהדלקת נרות חנוכה בבית מדרשו בירושלים</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://www.jdn.co.il/news/2782141/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.jdn.co.il/flashes/2782203/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/הגרש-קניבסקי-במשאו-במסיבת-חנוכה-בישיבתו-קרית-מלך.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2782141</post-id>	</item>
-		<item>
-		<title>דיווח: ח&#034;כ יונתן שלו לא ימונה לסגן שר אלא יהיה ראש ועדה של הכנסת לצעירים.</title>
-		<link>https://www.jdn.co.il/flashes/2782137/</link>
-					<comments>https://www.jdn.co.il/flashes/2782137/#respond</comments>
-		
-		<dc:creator><![CDATA[אהרן וסרמן]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 19:54:25 +0000</pubDate>
-				<category><![CDATA[חדשות 24/6]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782137</guid>
-
-					<description><![CDATA[<p>הפוסט <a href="https://www.jdn.co.il/flashes/2782137/">דיווח: ח&quot;כ יונתן שלו לא ימונה לסגן שר אלא יהיה ראש ועדה של הכנסת לצעירים.</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p>הפוסט <a href="https://www.jdn.co.il/flashes/2782137/">דיווח: ח&quot;כ יונתן שלו לא ימונה לסגן שר אלא יהיה ראש ועדה של הכנסת לצעירים.</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.jdn.co.il/flashes/2782137/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2023/11/WhatsApp-Image-2023-11-30-at-12.48.55.jpeg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2782137</post-id>	</item>
-		<item>
-		<title>פיצוץ במו&#034;מ: צוות איזנקוט זועם על יהדות התורה</title>
-		<link>https://www.jdn.co.il/news/2782131/</link>
-					<comments>https://www.jdn.co.il/news/2782131/#respond</comments>
-		
-		<dc:creator><![CDATA[אהרן וסרמן]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 19:22:19 +0000</pubDate>
-				<category><![CDATA[בארץ]]></category>
-		<category><![CDATA[העולם החרדי]]></category>
-		<category><![CDATA[חדשות]]></category>
-		<category><![CDATA[פוליטי]]></category>
-		<category><![CDATA[אייזנקוט]]></category>
-		<category><![CDATA[יהדות התורה]]></category>
-		<category><![CDATA[ישר!]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782131</guid>
-
-					<description><![CDATA[<p>אנשי המשא ומתן של ישר ממתינים במלון דן אכדיה משעות הצהריים; רונן אביאני תקף בחריפות את ח"כ יעקב אשר.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782131/">פיצוץ במו&quot;מ: צוות איזנקוט זועם על יהדות התורה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p>דרמה ברגע האחרון במגעים הקואליציוניים בין מפלגת &quot;ישר&quot; לבין יהדות התורה, לקראת השבעת הממשלה המתוכננת. </p>
-<p>על פי הדיווח, צוות המשא ומתן של יו&quot;ר מפלגת &quot;ישר&quot; גדי איזנקוט, מביע זעם רב כלפי נציגי הסיעה החרדית ובראשם חבר הכנסת יעקב אשר, בטענה כי 25 אנשי מקצוע, עורכי דין ויועצים ממתינים להם במלון &quot;דן אכדיה&quot; בהרצליה מאז השעה 14:00 בצהריים לצורך ניסוח ההסכם הקואליציוני – אך נציגי יהדות התורה טרם הגיעו למקום.</p>
-<p>המתיחות הגיעה לנקודת רתיחה בשעות הערב, כאשר רונן אביאני, מבכירי צוות המשא ומתן של איזנקוט, התפרץ בשיחה טלפונית על חבר הכנסת יעקב אשר בעקבות העיכוב המתמשך והעלאת דרישות חדשות מצד הנציגים החרדים. </p>
-<p>על פי הפרטים שנחשפו, אביאני הטיח באשר דברים קשים ואמר: &quot;25 אנשים יושבים כאן משתיים בצהריים ומחכים לכם. הם מוכנים להכין את ההסכם. ליברמן מתקשר אליי על זה. ואז אתה נופל עליי עם הסיפור של בבצ'יק. אתה לא יכול בשמונה בערב לדרוס לי את כל ההסכם. תבוא לכאן ונסגור הכל&quot;.</p>
-<p>העימות החריף חושף את הקשיים המרובים המלווים את סגירת הקצוות האחרונים לקראת כינון הממשלה, ובכלל זה הלחצים המופעלים מצד שותפים אחרים בגוש השינוי כמו יו&quot;ר ישראל ביתנו אביגדור ליברמן, לצד מחלוקות פנימיות בתוך יהדות התורה סביב חלוקת התפקידים, ההסכמות מול חסידות גור וראש המטה מוטי בבצ'יק, ונוסח ההתחייבויות בנושא מעמד בני הישיבות. </p>
-<p>במפלגת &quot;ישר&quot; וביהדות התורה בחרו בשלב זה שלא להגיב רשמית לפרטי העימות.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782131/">פיצוץ במו&quot;מ: צוות איזנקוט זועם על יהדות התורה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.jdn.co.il/news/2782131/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/MixCollage-08-Dec-2026-12-22-PM-7288-1-scaled.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2782131</post-id>	</item>
-		<item>
-		<title>יצטרפו למהלך? במסגרת המאמץ להגדיל את הממשלה; ישר במגעים חשאיים עם ש&#034;ס</title>
-		<link>https://www.jdn.co.il/news/2782127/</link>
-					<comments>https://www.jdn.co.il/news/2782127/#respond</comments>
-		
-		<dc:creator><![CDATA[אהרן וסרמן]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 19:13:06 +0000</pubDate>
-				<category><![CDATA[חדשות]]></category>
-		<category><![CDATA[פוליטי]]></category>
-		<category><![CDATA[יהדות התורה]]></category>
-		<category><![CDATA[ממשלה]]></category>
-		<category><![CDATA[שס]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2782127</guid>
-
-					<description><![CDATA[<p>בכיר במפלגת ישר טוען כי מתקיים ערוץ הידברות מול ש"ס בתיווך גורמים בביתו של מרן רה"י הגר"ד לנדו לקראת השבעת הממשלה. בש"ס הכחישו ומסרו כי אינם מנהלים מגעים עם גוש השמאל "לא בערוץ ישיר ולא בערוץ עקיף"</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782127/">יצטרפו למהלך? במסגרת המאמץ להגדיל את הממשלה; ישר במגעים חשאיים עם ש&quot;ס</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p>התפתחות מפתיעה מאחורי הקלעים של המגעים הקואליציוניים, שעות ספורות לפני השבעת הממשלה ה-38 בראשות גדי איזנקוט:</p>
-<p>על פי דיווח של הפרשן ארי קלמן, בכיר במפלגת &quot;ישר&quot; מאשר לראשונה באופן מפורש כי המפלגה מנהלת ערוץ שיחות חשאי מול תנועת ש&quot;ס, וכי המגעים מתבצעים באמצעות תיווכו של ביתו של מרן רה&quot;י הגר&quot;ד לנדו שליט&quot;א.</p>
-<p>החשיפה הדרמטית מגיעה בניגוד מוחלט להצהרות הפומביות והחריפות שהשמיעה תנועת ש&quot;ס בימים האחרונים, שבמהלכן תקפה את איזנקוט בחריפות, האשימה אותו באובדן ערכים מוחלט והכריזה כי לא תשתף פעולה עם ממשלה הנשענת על מפלגות ערביות.</p>
-<p>האישור של הבכיר במפלגת ישר מלמד כי מתחת לפני השטח מתנהלים מאמצים אינטנסיביים לבניית גשרים וליצירת הבנות מול הסיעות החרדיות, כאשר ביתו של מרן הגר&quot;ד לנדו משמש כציר מרכזי המחבר בין הנהגת הציבור החרדי לבין ראשי הממשלה המתגבשת.<br />
-המגעים המתנהלים בערוץ השקט נועדו לבחון דרכים להסדרת מעמד בני הישיבות ולגבש הסכמות רחבות יותר שיאפשרו את יציבותה של הממשלה החדשה בהמשך הדרך, או לכל הפחות ימנעו התנגשות חזיתית מוחלטת מול הציבור החרדי.</p>
-<p>המהלך משתלב במאמצים הקדחתניים שמוביל איזנקוט בימים האחרונים לייצוב הקואליציה לקראת הצבעת האמון בכנסת ביום חמישי הקרוב, וצפוי לעורר הדים נרחבים הן בתוך גוש השינוי והן בקרב מפלגות הימין, שבכיריהן הזהירו לאחרונה מפני שיתוף פעולה בין הסיעות החרדיות לממשלתו של איזנקוט.</p>
-<p>בש&quot;ס מכחישים את הדיווחים. &quot;בניגוד לתדרוכים השקריים המופצים בשעה האחרונה &#8211; ש&quot;ס אינה מנהלת כל שיחות עם אנשי גוש השמאל, לא בערוץ ישיר ולא בערוץ עקיף&quot;, מסר דובר ש&quot;ס.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2782127/">יצטרפו למהלך? במסגרת המאמץ להגדיל את הממשלה; ישר במגעים חשאיים עם ש&quot;ס</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.jdn.co.il/news/2782127/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/Dim-podium-beneath-national-flags-1.png" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2782127</post-id>	</item>
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/הגרימ-ארלנגר-חנוכה-תשפז-6.jpg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2782203</post-id>	</item>
 	</channel>
 </rss>
 
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 70/77 objects using Memcached
+Object Caching 73/80 objects using Memcached
 Page Caching using Memcached 
 Lazy Loading (feed)
-Database Caching 30/38 queries in 0.144 seconds using Memcached
+Database Caching 31/39 queries in 0.127 seconds using Memcached
 
-Served from: www.jdn.co.il @ 2026-12-08 23:43:39 by W3 Total Cache
+Served from: www.jdn.co.il @ 2026-12-09 08:26:41 by W3 Total Cache
 -->
