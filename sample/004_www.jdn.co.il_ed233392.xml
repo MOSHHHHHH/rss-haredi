@@ -13,7 +13,7 @@
 	<atom:link href="https://www.jdn.co.il/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.jdn.co.il/</link>
 	<description>חדשות, המגזר החרדי, כלכלה, דעות – עדכונים שוטפים מהארץ ומהעולם</description>
-	<lastBuildDate>Thu, 17 Dec 2026 16:37:33 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 19:52:40 +0000</lastBuildDate>
 	<language>he-IL</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -29,264 +29,409 @@
 	<height>32</height>
 </image> 
 	<item>
-		<title>נקטעה אצבעו: פלטת עץ כבדה נפלה על פיזיותרפיסט בבני ברק</title>
-		<link>https://www.jdn.co.il/municipal/2789271/</link>
-					<comments>https://www.jdn.co.il/municipal/2789271/#respond</comments>
+		<title>רה&#034;מ גדי איזנקוט נפגש עם מפקד סנטקום בראד קופר</title>
+		<link>https://www.jdn.co.il/news/2789328/</link>
+					<comments>https://www.jdn.co.il/news/2789328/#comments</comments>
 		
-		<dc:creator><![CDATA[מערכת JDN]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 16:37:33 +0000</pubDate>
-				<category><![CDATA[בני ברק]]></category>
-		<category><![CDATA[מקומי]]></category>
-		<category><![CDATA[איחוד הצלה]]></category>
-		<category><![CDATA[אצבע]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789271</guid>
-
-					<description><![CDATA[<p>גבר בן 44 נפצע היום (חמישי) לאחר שפלטת עץ כבדה נפלה על ידו במהלך עבודתו כפיזיותרפיסט ברחוב קהילות יעקב בבני ברק וקטעה את אצבעו. חובשי איחוד הצלה העניקו לו סיוע ראשוני ופינו אותו לבית החולים שיבא בתל השומר כשהאצבע שנקטעה בשקית עם קרח. מצבו מוגדר יציב</p>
-<p>הפוסט <a href="https://www.jdn.co.il/municipal/2789271/">נקטעה אצבעו: פלטת עץ כבדה נפלה על פיזיותרפיסט בבני ברק</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p dir="rtl" data-path-to-node="2">תאונת עבודה קשה בבני ברק: צוותי הרפואה של איחוד הצלה (מחוז מרכז) הוזעקו היום (חמישי) לרחוב קהילות יעקב בעיר, והעניקו סיוע רפואי ראשוני לגבר בן 44 שנקטעה אצבעו.</p>
-<p dir="rtl" data-path-to-node="3">אברהם ברנשטיין, נהג אמבולנס וחובש ביחידת כח הצלה של איחוד הצלה, מסר: &quot;הוא סיפר לנו כי במהלך עבודתו כפיזיותרפיסט, נפלה על ידו פלטת עץ כבדה. בסיוע חובשים נוספים הענקנו לו טיפול רפואי בשטח, ולאחר מכן פיניתי אותו באמבולנס של איחוד הצלה לבית החולים שיבא בתל השומר כשהאצבע שנקטעה בתוך שקית עם קרח. מצבו מוגדר יציב&quot;.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/municipal/2789271/">נקטעה אצבעו: פלטת עץ כבדה נפלה על פיזיותרפיסט בבני ברק</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.jdn.co.il/municipal/2789271/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/IMG-20261217-WA1685.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2789271</post-id>	</item>
-		<item>
-		<title>חשוב יותר מאיראן: ליברמן &#034;לפנות מאחזים ולהחזיר את המעצרים המנהליים&#034;</title>
-		<link>https://www.jdn.co.il/news/2789264/</link>
-					<comments>https://www.jdn.co.il/news/2789264/#respond</comments>
-		
-		<dc:creator><![CDATA[מערכת JDN]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 16:28:36 +0000</pubDate>
+		<dc:creator><![CDATA[יענקי כהן]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 19:51:31 +0000</pubDate>
 				<category><![CDATA[בטחוני]]></category>
 		<category><![CDATA[חדשות]]></category>
-		<category><![CDATA[ליברמן]]></category>
-		<category><![CDATA[מאחזים]]></category>
-		<category><![CDATA[פינוי]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789264</guid>
+		<category><![CDATA[מדיני]]></category>
+		<category><![CDATA[בראד קופר]]></category>
+		<category><![CDATA[גדי איזנקוט]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789328</guid>
 
-					<description><![CDATA[<p>שר הביטחון וממלא מקום ראש הממשלה, אביגדור ליברמן, כינס היום (חמישי) דיון חירום על הפשיעה הלאומנית ביו"ש בהשתתפות שר המשפטים, הרמטכ"ל וראש השב"כ. בדיון דרשו הדרגים המקצועיים להשיב לאלתר את המעצרים המנהליים</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2789264/">חשוב יותר מאיראן: ליברמן &quot;לפנות מאחזים ולהחזיר את המעצרים המנהליים&quot;</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+					<description><![CDATA[<p>רה"מ איזנקוט נפגש הערב עם מפקד פיקוד המרכז של צבא ארה"ב, האדמירל בראד קופר, בלשכת רה"מ בירושלים. בפגישה השתתפו גם הרמטכ"ל רב-אלוף אייל זמיר ושגריר ארה"ב בישראל מייק האקבי &#124; דנו באתגרים הביטחוניים במזרח התיכון</p>
+<p>הפוסט <a href="https://www.jdn.co.il/news/2789328/">רה&quot;מ גדי איזנקוט נפגש עם מפקד סנטקום בראד קופר</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p dir="rtl" data-path-to-node="2">שר הביטחון וממלא מקום ראש הממשלה, אביגדור ליברמן, כינס היום (חמישי) דיון מקיף בנושא, בהשתתפות שר המשפטים עודד פורר, הרמטכ&quot;ל רא&quot;ל אייל זמיר, ראש השב&quot;כ דוד זיני ובכירים נוספים במערכת הביטחון ובאכיפת החוק.</p>
-<p dir="rtl" data-path-to-node="3">במהלך הדיון דרשו הדרגים המקצועיים להשיב לאלתר את השימוש בצווי מעצר מנהליים ככלי חיוני ואפקטיבי, והבהירו כי בלעדיו לא ניתן יהיה להשתלט על התופעה. בנוסף, הביעו המשתתפים זעם על ההסתה ברשתות החברתיות מצד גורמים המבקשים להצית את השטח ולעשות דה-לגיטימציה למפקדי צה&quot;ל.</p>
-<p dir="rtl" data-path-to-node="5,0,0">בעקבות זה הטיל על השב&quot;כ להציג רשימה של מחוללי פשיעה לאומנית שעליהם ממליצה מערכת הביטחון להוציא צווים מנהליים. וכן הנחה לפנות מאחזים בלתי חוקיים בשטחי A ו-B.</p>
-<p dir="rtl" data-path-to-node="5,0,0">הורה לחייב את המתפרעים בהוצאות כלכליות הנובעות מההתמודדות עם הפרות החוק החוזרות ונשנות מצדם. והנחה את הגורמים המשפטיים לגבש המלצות ולפעול נגד ההסתה ברשתות החברתיות. ביקש להציג בתוך שבוע עבודת מטה ראשונית שתפרט את הכלים הנוספים החסרים למאבק בתופעה.</p>
-<p dir="rtl" data-path-to-node="6">&quot;מעבר להיבט המוסרי, חייבים להבין את עומק הנזק שגורמת התופעה&quot;, מסר ליברמן. &quot;הפשיעה הלאומנית מהווה פגיעה קשה במפעל ההתיישבות ובמעמדה של ישראל בעולם. 99 אחוזים מהאוכלוסייה הם אנשים נורמטיביים המשרתים בצה&quot;ל, משלמים מיסים ועושים מילואים קומץ פורעים הוא שמוציא את דיבתה של מדינת ישראל&quot;.</p>
-<p dir="rtl" data-path-to-node="7">ליברמן התייחס גם להשלכות הבינלאומיות של האירועים האחרונים: &quot;שריפת הכנסייה ליד רמאללה גררה גינוי חריף מצד האפיפיור וגלי ביקורת קשים בתקשורת הנוצרית בעולם, ובפרט בתקשורת האוונגליסטית. שריפת כנסייה היא שריפת המעוזים האחרונים של ישראל בארצות הברית&quot;.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2789264/">חשוב יותר מאיראן: ליברמן &quot;לפנות מאחזים ולהחזיר את המעצרים המנהליים&quot;</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+										<content:encoded><![CDATA[<p>ראש הממשלה גדי איזנקוט נפגש הערב עם מפקד פיקוד המרכז של צבא ארצות הברית (CENTCOM), האדמירל בראד קופר, בלשכת רה&quot;מ בירושלים. בפגישה השתתפו גם הרמטכ&quot;ל רב-אלוף אייל זמיר ושגריר ארה&quot;ב בישראל מייק האקבי.</p>
+<p>במהלך הפגישה הביע ראש הממשלה את הערכתו לשיתוף הפעולה ההדוק בין צה&quot;ל לבין פיקוד המרכז האמריקני, וציין לשבח את הרמה המקצועית הגבוהה, את התיאום המבצעי ואת ההישגים הצבאיים המשותפים. ראש הממשלה הדגיש את חשיבותה של השותפות הביטחונית בין ישראל לארצות הברית ואת תרומתו המרכזית של שיתוף הפעולה בין הצבאות לביטחון במזרח התיכון.</p>
+<p>ראש הממשלה, הרמטכ&quot;ל ומפקד סנטקום דנו באתגרים הביטחוניים במזרח התיכון ובחשיבות המשך התיאום ושיתוף הפעולה לנוכח ההתפתחויות האזוריות.</p>
+		<figure
+			id="jdn-vp-1"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-17-at-21.46.26.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261217-194902.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;צילום: עומר מירון/לעמ&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261217-194902.jpg" aria-label="צילום: עומר מירון/לעמ"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-17-at-21.46.26.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">צילום: עומר מירון/לעמ</figcaption>
+								</figure>
+		
+<p><img fetchpriority="high" decoding="async" class="alignnone size-medium wp-image-2789333" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27-2-1024x682.jpeg" alt="" width="1024" height="682" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27-2-1024x682.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27-2-768x512.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27-2-1536x1024.jpeg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27-2-2048x1365.jpeg 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>&nbsp;</p>
+<p><img decoding="async" class="alignnone size-medium wp-image-2789334" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27-1-1024x682.jpeg" alt="" width="1024" height="682" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27-1-1024x682.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27-1-768x512.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27-1-1536x1023.jpeg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27-1.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>&nbsp;</p>
+<p>הפוסט <a href="https://www.jdn.co.il/news/2789328/">רה&quot;מ גדי איזנקוט נפגש עם מפקד סנטקום בראד קופר</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://www.jdn.co.il/news/2789264/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.jdn.co.il/news/2789328/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.46.27.jpeg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2789328</post-id>	</item>
+		<item>
+		<title>הדרמה הבאה בש&#034;ס? &#124; למה גדעון סער צילם את ח&#034;כ ברדוגו? &#124; קיפקעס</title>
+		<link>https://www.jdn.co.il/j_world/2789300/</link>
+					<comments>https://www.jdn.co.il/j_world/2789300/#respond</comments>
+		
+		<dc:creator><![CDATA[יענקי כהן]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 19:30:00 +0000</pubDate>
+				<category><![CDATA[העולם החרדי]]></category>
+		<category><![CDATA[קיפקעס]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789300</guid>
+
+					<description><![CDATA[<p>אחרי חודשים של מתיחות חריפה בתנועת ש"ס סביב שאלת נשיא המועצת - האם זו הדרמה הבאה שתטלטל את התנועה וההנהגה? &#124; השר לשעבר גדעון סער נצפה מתעד את הח"כ הטרי יעקב ברדוגו - קיפקעס עם ההסבר &#124; דרעי עולה לתורה &#124; קיפקעס</p>
+<p>הפוסט <a href="https://www.jdn.co.il/j_world/2789300/">הדרמה הבאה בש&quot;ס? | למה גדעון סער צילם את ח&quot;כ ברדוגו? | קיפקעס</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>יש לכם תיעוד או מידע שמעניין את 'קיפקעס'? שלחו אלינו למייל: infojdn1@gmail.com</strong></p>
+<blockquote><p><strong>חדש! ניתן לשלוח חומרים גם לווטסאפ: 052-551-8847 (נא לציין: עבור מדור קיפקעס)</strong></p></blockquote>
+<p>*</p>
+<p><strong>חשיפת 'קיפקעס': </strong>דרמות רבות פוקדות את הנהגת תנועת ש&quot;ס, כשבין היתר אחת הסערות שמסרבות להיעלם זו הסערה סביב השאלה מי יעמוד בראש המועצת ויזכה לתואר 'נשיא המועצת' שלמעשה מנהיג את המועצת ואת תנועת ש&quot;ס כולה. 'קיפקעס' יכול לחשוף שאמנם נשיא למועצת עדיין אין, אבל בשבועות הקרובים ימונה למועצת החכמים של ש&quot;ס מזכיר, וסביב השאלה מי יהיה זה שימונה לתפקיד עוסקים בימים אלו טובי העסקנים והמקורבים בתנועת ש&quot;ס. נמתין לראות כיצד יפול דבר.</p>
+<p>*</p>
+<p>מהכולל &#8211; לכולל בכנסת: קיפקעס ראה את ח&quot;כ יואב בן צור מש&quot;ס מוסר בלהט ובהתלהבות דבר תורה בבית הכנסת של משכן הכנסת לרגל חנוכה.</p>
+<p><img decoding="async" class="alignnone size-medium wp-image-2789305" src="https://www.jdn.co.il/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-12_optimized.50.05-1-1024x506.jpeg" alt="" width="1024" height="506" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-12_optimized.50.05-1-1024x506.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-12_optimized.50.05-1-768x379.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-12_optimized.50.05-1-1536x759.jpeg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-12_optimized.50.05-1-2048x1012.jpeg 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>*</p>
+<p>באמצע הדיונים במליאת הכנסת על ביטול שינוי הרכב הוועדה לבחירת שופטים, קיפקעס ראה את השר לשעבר גדעון סער עומד מחוייך ומצלם את הח&quot;כ הטרי יעקב ברדוגו. קיפקעס תהה לפשר הסיטואציה, ונענה שהשר סער חוגג בקרוב יום הולדת 60 &#8211; ועורך סבב סרטוני מזל טוב בקרב חבריו. קיפקעס אמנם לא יכול להצטלם לסרטון מפאת קוצר הזמן, אבל מאחל מלא מזל טוב.</p>
+<p><img loading="lazy" decoding="async" class="size-medium wp-image-2789303" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.53.55-1024x682.jpeg" alt="צילום: דני שם טוב, דוברות הכנסת." width="1024" height="682" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.53.55-1024x682.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.53.55-768x512.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.53.55-1536x1023.jpeg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-12.53.55.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>צילום: דני שם טוב, דוברות הכנסת.*</p>
+<p>&quot;וראה בנים לבניך שלום על ישראל&quot;: יו&quot;ר ש&quot;ס אריה דרעי זכה השבוע לעליית שלישי, בעלייה לתורה לנכדו חתן הבר מצווה אריה מכלוף אילוז, בתפילת שחרית בבית ש&quot;ס. קיפקעס התרגש לראות את דרעי ברגע אישי ומרגש.</p>
+		<figure
+			id="jdn-vp-2"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-10-at-11.55.37.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261217-185349.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;דרעי בעלייה לתורה&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261217-185349.jpg" aria-label="דרעי בעלייה לתורה"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-10-at-11.55.37.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">דרעי בעלייה לתורה</figcaption>
+								</figure>
+		
+<p>*</p>
+<p>קיפקעס השתתף במסיבת חנוכה של עמותת 'להחיות' והתרגש לראות את הזמר שמוליק סוכות יורד מהבמה ומתאמץ לשמח ולרגש את הילדים המיוחדים יחד עם שאר מתנדבי העמותה.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-medium wp-image-2789308" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-12.00.35-1024x683.jpeg" alt="" width="1024" height="683" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-12.00.35-1024x683.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-12.00.35-768x512.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-12.00.35.jpeg 1500w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>*</p>
+<p>שר הביטחון לשעבר יואב גלנט, ראש המוסד לשעבר דדי ברנע וראש השב&quot;כ לשעבר רונן בר הגיעו לכבד את יו&quot;ר ומייסד ארגון &quot;למענכם&quot; יוסי ערבליך, הפועל רבות למען פצועי צה&quot;ל, בוועידה הרפואית הרביעית של הארגון באוניברסיטת רייכמן.</p>
+
+<a href='https://www.jdn.co.il/j_world/2789300/attachment/whatsapp-image-2026-12-10-at-17-54-28-1/'><img loading="lazy" decoding="async" width="150" height="150" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-17.54.28-1-150x150.jpeg" class="attachment-thumbnail size-thumbnail" alt="" /></a>
+<a href='https://www.jdn.co.il/j_world/2789300/attachment/whatsapp-image-2026-12-10-at-17-54-28/'><img loading="lazy" decoding="async" width="150" height="150" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-17.54.28-150x150.jpeg" class="attachment-thumbnail size-thumbnail" alt="" /></a>
+<a href='https://www.jdn.co.il/j_world/2789300/attachment/whatsapp-image-2026-12-10-at-17-54-27/'><img loading="lazy" decoding="async" width="150" height="150" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-17.54.27-150x150.jpeg" class="attachment-thumbnail size-thumbnail" alt="" /></a>
+
+<p>*</p>
+<p>לאחר צילומי הקליפ של הרשי אייזנבך &amp; קובי מירסקי &amp; ראש מועצת קריית יערים יצחק רביץ ותלמידי מכון לייבעדיק בתמונה משותפת</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-medium wp-image-2789312" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-18.08.31-1024x473.jpeg" alt="" width="1024" height="473" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-18.08.31-1024x473.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-18.08.31-768x355.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-18.08.31-1536x709.jpeg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-18.08.31.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>*</p>
+<p>קיפקעס הזדעזע לשמוע על התקרית החריגה אתמול בדרום סוריה בה נהרגו בשוגג ארבע חיילי נפאל, דקות לאחר מכן קיבל תיעוד מהדלקת נר שביעי של חנוכה בבית הכנסת אל-פרנג' בדמשק, ביום חמישי האחרון.</p>
+		<figure
+			id="jdn-vp-3"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-10-at-19.02.20-1.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261217-185956.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;ההדלקה&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261217-185956.jpg" aria-label="ההדלקה"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-10-at-19.02.20-1.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">ההדלקה</figcaption>
+								</figure>
+		
+<p>*</p>
+<p>מרן ראש הישיבה הגר&quot;ד לנדו שליט&quot;א ומרן ראש הישיבה הגרמ&quot;ה הירש שליט&quot;א בכתיבת אותיות לס&quot;ת שהוכנס לביהכנ&quot;ס גבורת שמשון באופקים.</p>
+
+<a href='https://www.jdn.co.il/j_world/2789300/attachment/whatsapp-image-2026-12-17-at-13-25-26-1/'><img loading="lazy" decoding="async" width="150" height="150" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-13.25.26-1-150x150.jpeg" class="attachment-thumbnail size-thumbnail" alt="(קרדיט: צ.מ.)" /></a>
+<a href='https://www.jdn.co.il/j_world/2789300/attachment/whatsapp-image-2026-12-17-at-13-25-26/'><img loading="lazy" decoding="async" width="150" height="150" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-13.25.26-150x150.jpeg" class="attachment-thumbnail size-thumbnail" alt="" /></a>
+
+<p>*</p>
+<p>קיפקעס נקלע השבוע לפתח תקווה וראה באולפן הידוע את דודי קפלר יושב לשיחה ארוכה עם יו&quot;ר קבוצת גיל גרופ, דוד גלפרין, במסגרת הפודקאסט המבוקש שלו. קיפקעס ממתין בקוצר רוח לשמוע את השיחה המרתקת.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full wp-image-2789318" src="https://www.jdn.co.il/wp-content/uploads/2026/12/קפלר_optimized.png" alt="" width="835" height="617" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/קפלר_optimized.png 835w, https://www.jdn.co.il/wp-content/uploads/2026/12/קפלר_optimized-768x567.png 768w" sizes="(max-width: 835px) 100vw, 835px" /></p>
+<p>*</p>
+<p>לפני הראיון, קיפקעס ראה את איש היח&quot;צ איציק כץ, שכבר חיכה לשמוע את השיחה המרתקת.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-medium wp-image-2789319" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-18.10.11-1-1024x848.jpeg" alt="" width="1024" height="848" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-18.10.11-1-1024x848.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-18.10.11-1-768x636.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-18.10.11-1.jpeg 1200w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>*</p>
+<p>בפתיחת יום העיון המקצועי שקיימה התאחדות יועצי המשכנתאות למאות יועצים במגזר החרדי, נצפו סגן יו&quot;ר ההתאחדות אבי יוספוב, ומנהל המגזר החרדי בהתאחדות מישאל חדד, סוגרים פינות אחרונות להצלחת היום.</p>
+<figure id="attachment_2789320" aria-describedby="caption-attachment-2789320" style="width: 1024px" class="wp-caption alignnone"><img loading="lazy" decoding="async" class="size-medium wp-image-2789320" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-18.10.12-1024x900.jpeg" alt="קרדיט: ישראל פנחסוב" width="1024" height="900" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-18.10.12-1024x900.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-18.10.12-768x675.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-18.10.12.jpeg 1365w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption id="caption-attachment-2789320" class="wp-caption-text">קרדיט: ישראל פנחסוב</figcaption></figure>
+<p>*</p>
+<p>קיפקעס השתתף השבוע בהשקת אולם התצוגה החדש של 'קלקטה קרמיקה' בבית שמש, יחד עם רבנים ואישי ציבור רבים. קיפקעס שמע את חבר הכנסת לשעבר משה אבוטבול מתפעל, עד כדי כך שהמליץ לסגרה&quot;ע איציק אלמליח &quot;עכשיו צריך לרצף מחדש את מוסדות החינוך בעיר&quot;.</p>
+		<figure
+			id="jdn-vp-4"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-17-at-18.10.12.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261217-191236.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;אבוטבול&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261217-191236.jpg" aria-label="אבוטבול"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-17-at-18.10.12.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">אבוטבול</figcaption>
+								</figure>
+		
+<p>*</p>
+<p>את איש היח&quot;צ והפרסום קותי אוברלנדר קיפקעס ראה בהרצאה על הובלת שיח תקשורתי נכון ואוהד, בפתח יום עיון מקצועי של התאחדות יועצי המשכנתאות למאות יועצים מהמגזר החרדי.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-medium wp-image-2789326" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.24.01-1024x768.jpeg" alt="" width="1024" height="768" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.24.01-1024x768.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.24.01-768x576.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.24.01-1536x1152.jpeg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-21.24.01.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>*</p>
+<p>לאחר פגישת גדולי הדור, מנהיג 'דגל התורה' מרן הגרמ&quot;ה הירש, ומנהיג תנועת ש&quot;ס מרן הגר&quot;א סאלים, נצפה האסטרטג יענקי לוין מתברך ממרן הגר&quot;א סאלים ביציאה מהפגישה.</p>
+		<figure
+			id="jdn-vp-5"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-17-at-18.15.39.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261217-192502.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;לוין מתברך ממרן הגרא סאלים&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261217-192502.jpg" aria-label="לוין מתברך ממרן הגרא סאלים"><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-17-at-18.15.39.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">לוין מתברך ממרן הגרא סאלים</figcaption>
+								</figure>
+		
+<p>*</p>
+<p>אתמול קיפקעס ראה את מנכ&quot;ל משרד הדתות יהודה אבידן, מתברך ממנהיג ש&quot;ס מרן הגר&quot;א סאלים &#8211; רגע לפני תחילת ישיבת מועצת חכמי התורה של ש&quot;ס.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-full wp-image-2789325" src="https://www.jdn.co.il/wp-content/uploads/2026/12/אבידן_optimized.png" alt="" width="935" height="691" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/אבידן_optimized.png 935w, https://www.jdn.co.il/wp-content/uploads/2026/12/אבידן_optimized-768x568.png 768w" sizes="(max-width: 935px) 100vw, 935px" /></p>
+<p>*</p>
+<p><strong>כתבה זו מלווה בתיעודים המופצים ברשתות החברתיות וניסיונותינו לאתר את בעלי זכויות היוצרים לא צלחו. אם זהות הצלמים ידועה לכם הודיעו לנו בדוא&quot;ל infojdn1@gmail.com. השימוש נעשה בהתאם להוראות סעיף 27א לחוק זכות יוצרים, התשס&quot;ח-2007</strong></p>
+<p>הפוסט <a href="https://www.jdn.co.il/j_world/2789300/">הדרמה הבאה בש&quot;ס? | למה גדעון סער צילם את ח&quot;כ ברדוגו? | קיפקעס</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.jdn.co.il/j_world/2789300/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/IMG-20261217-WA1664.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2789264</post-id>	</item>
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-14.54.15.jpeg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2789300</post-id>	</item>
 		<item>
-		<title>רמת גן: גבר כבן 77 הגיע לבדיקה בקופת חולים, התמוטט ונפטר במקום</title>
-		<link>https://www.jdn.co.il/news/israel/2789255/</link>
-					<comments>https://www.jdn.co.il/news/israel/2789255/#respond</comments>
+		<title>היסטוריה באשדוד: אחרי שלושים שנות ציפייה ת&#034;ת כלל חסידי &#039;דעת מישרים&#039; חנך משכן פאר חדש</title>
+		<link>https://www.jdn.co.il/flashes/2786834/</link>
+					<comments>https://www.jdn.co.il/flashes/2786834/#respond</comments>
 		
-		<dc:creator><![CDATA[מערכת JDN]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 15:49:03 +0000</pubDate>
-				<category><![CDATA[בארץ]]></category>
+		<dc:creator><![CDATA[זאב בלוי]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:43:31 +0000</pubDate>
+				<category><![CDATA[גלריות]]></category>
+		<category><![CDATA[וידאו]]></category>
+		<category><![CDATA[חדשות 24/6]]></category>
+		<category><![CDATA[הרב יהושע טננהויז]]></category>
+		<category><![CDATA[ת"ת דעת מישרים]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2786834</guid>
+
+					<description><![CDATA[<p>בהתרגשות עצומה ובשמחה פורצת גבולות, נכנסו בימים אלו מאות ילדי החמד של תלמוד תורה כלל חסידי "דעת מישרים" באשדוד אל מבנה הקבע החדש, המפואר ורחב הידיים, בו ישכון הת"ת לאחר 30 שנות פעילות בקראוונים • צילום: יהושע פרוכטר</p>
+<p>הפוסט <a href="https://www.jdn.co.il/flashes/2786834/">היסטוריה באשדוד: אחרי שלושים שנות ציפייה ת&quot;ת כלל חסידי &#039;דעת מישרים&#039; חנך משכן פאר חדש</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[		<figure
+			id="jdn-vp-6"
+			class="jdn-vp jdn-vp--file"
+			style=""
+			data-jdn-vp="{&quot;kind&quot;:&quot;file&quot;,&quot;autoplay&quot;:false,&quot;loop&quot;:false,&quot;splashend&quot;:false,&quot;live&quot;:false,&quot;start&quot;:0,&quot;end&quot;:0,&quot;volume&quot;:null,&quot;playlistAdvance&quot;:true,&quot;items&quot;:[{&quot;src&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/כלל-חסידי-חנוכת-הבית-גרסה-5.mp4&quot;,&quot;src1&quot;:&quot;&quot;,&quot;src2&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;splash&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261215-075120.jpg&quot;,&quot;splashMode&quot;:&quot;manual&quot;,&quot;title&quot;:&quot;.&quot;,&quot;subtitles&quot;:&quot;&quot;,&quot;kind&quot;:&quot;file&quot;}],&quot;splashAt&quot;:1,&quot;logo&quot;:{&quot;url&quot;:&quot;https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png&quot;,&quot;link&quot;:&quot;https://www.jdn.co.il&quot;,&quot;position&quot;:&quot;top-start&quot;},&quot;ads&quot;:{&quot;preroll&quot;:18,&quot;midroll&quot;:0,&quot;endroll&quot;:0,&quot;midrollAt&quot;:30,&quot;skipAfter&quot;:5,&quot;maxSeconds&quot;:20}}"
+		>
+			<div class="jdn-vp__frame" style="aspect-ratio:16 / 9">
+				<video class="jdn-vp__media" playsinline preload="metadata" controlslist="nodownload" controls poster="https://www.jdn.co.il/wp-content/uploads/2026/12/jdn-poster-20261215-075120.jpg" aria-label="."><source src="https://www.jdn.co.il/wp-content/uploads/2026/12/כלל-חסידי-חנוכת-הבית-גרסה-5.mp4" type="video/mp4"></video>								<a class="jdn-vp__logo jdn-vp__logo--top-start" href="https://www.jdn.co.il" target="_blank" rel="noopener noreferrer"><img decoding="async" src="https://www.jdn.co.il/wp-content/uploads/2023/06/logosite.png" alt="לוגו"></a>				<div class="jdn-vp__ad" hidden>
+					<p class="jdn-vp__ad-label">פרסומת</p>
+					<div class="jdn-vp__ad-slot"></div>
+					<button type="button" class="jdn-vp__ad-skip" hidden>דילוג על הפרסומת</button>
+				</div>
+			</div>
+										<figcaption class="jdn-vp__caption">.</figcaption>
+								</figure>
+		
+<p style="font-weight: 400;"><strong>הכניסה ההדרגתית שהחלה בערב שבת חנוכה הגיעה לשיאה ביום רביעי, נר חמישי של חנוכה: בבחינת &quot;ישמחו השמים ותגל הארץ&quot;, תחת גשמי ברכה, ולצלילי תזמורת שמחה כבהכנסת ספר תורה, צעדו ילדי הת&quot;ת לבושים בבגדי שבת בתהלוכת ענק מרהיבה ברחובה של עיר, שהסתיימה בריקודי שמחה של מצווה ברחבת הת&quot;ת ובמעמד מרומם של קביעת מזוזה בשער הראשי על ידי ראש המוסדות הרב שלמה גולדמן שליט&quot;א • הנהלת המוסדות מביעה הוקרה עמוקה לראש העיר ד&quot;ר יחיאל לסרי, לנציג הציבור הכלל חסידי בעיריית אשדוד הרב יהושע טננהויז, לחה&quot;כ הרב מאיר פרוש, ולגורמי המקצוע בעירייה שליוו את הפרויקט עד לקבלת המפתחות</strong><strong>.</strong></p>
+<p style="font-weight: 400;">ישנם רגעים בחייה של קהילה שבהם היסטוריה של עשרות שנים מתנקזת לנקודת זמן אחת של הודיה והתרוממות הרוח. השבוע, בעיצומם של ימי החנוכה תשפ&quot;ז – ימים של חנוכת הבית והודאה לה' – זוכה הציבור החרדי והחסידי בעיר אשדוד לחזות בהתגשמותו של חלום בן שלושים שנה: חנוכת משכן הקבע החדש והמפואר של <strong>תלמוד תורה כלל חסידי &quot;דעת מישרים&quot;</strong>.</p>
+<p style="font-weight: 400;">לאחר שלושה עשורים של ציפייה דרוכה, מסירות נפש של ההנהלה והצוות החינוכי, והתמודדות בתנאים לא פשוטים לאורך השנים, ניצב כעת הבניין החדש במלוא הודו והדרו – פרי עמלו והשקעתו המסורה של הקבלן <strong>הרה&quot;ח אהרן פורסט הי&quot;ו</strong>, שבנה את המקום בלב ובנפש ובסטנדרט גבוה במיוחד. מדובר במבנה רחב ידיים, מתוכנן בקפידה ומושקע ברמה הגבוהה ביותר – בקנה מידה שקשה למצוא כדוגמתו ברחבי הארץ כולה. המבנה המרשים מציב רף חדש של פאר, בטיחות מרווח ואיכות חינוכית, כאשר עיני העיר אשדוד כולה נשואות בימים אלו אל המשכן החדש המשתלב בגאון בנוף העירוני.</p>
+<p style="font-weight: 400;"><strong>דור שלם שחיכה – ומאות תלמידים שזוכים</strong></p>
+<p style="font-weight: 400;">השמחה בקרב ההורים, המחנכים והתלמידים עצומה ומרגשת עד דמעות. לצד מאות התלמידים שזכו כיום להיכנס בשערי ההיכל החדש, ניכרת גם התרגשותם של בוגרים רבים – כאלו שכבר הקימו בתים נאמנים בישראל וזוכרים את שנות הציפייה הארוכות למבנה קבע. היום, כשהחזון קרם עור וגידים, זוכו מאות ילדי החמד לחוויית לימודים מרוממת ומכובדת ההולמת את עמל התורה שלהם.</p>
+<p style="font-weight: 400;"><strong>כניסה מתוך קדושה, טהרה והכנה רוחנית עמוקה</strong></p>
+<p style="font-weight: 400;">הכניסה אל הבניין החדש אינה מסתכמת במעבר פיזי למשכן מפואר, אלא הייתה מלוות בהכנה פנימית ורוחנית מעמיקה של התלמידים לקראת העלייה לבניין. בימים אלו התקיימו בתלמוד תורה מבצעים והכנות מיוחדות עם הילדים – בעידוד ידיעת הברכות, שינון דפי גמרא בעל פה ולימוד משניות בעל פה – מתוך שאיפה שכל צעד בדרך לכניסה החדשה ילווה את הילדים ברוממות וברוח חסידית, בקדושה ובטהרה.</p>
+<p style="font-weight: 400;">התהליך החינוכי והרוחני מלווים המון חכמה ויראת שמים, מאור פנים וסבלנות אין קץ אנשי ההנהלה והצוות המסורים, ובראשם <strong>סגן המנהל הרב אהרן הירש</strong>, <strong>המזכיר הרב אברהם שיש</strong>, והמנהלים הרוחניים <strong>הרב שלמה אדלר</strong> ו<strong>הרב יעקב שמשון גנוט</strong>, הפועלים במסירות כדי להצעיד את התלמידים במעלות התורה והחסידות.</p>
+<p style="font-weight: 400;"><strong>כניסה הדרגתית בימי החנוכה לקראת מעמד השיא וקביעת המזוזה</strong></p>
+<p style="font-weight: 400;">כדי לקלוט את מאות התלמידים בצורה מיטבית, מסודרת ומכובדת, התבצע האכלוס של הבניין החדש בהדרגה לאורך ימי החנוכה, כאשר בכל יום הצטרפו שכבות גיל נוספות אל כיתות הלימוד המרווחות:</p>
+<p style="font-weight: 400;"><strong>ביום רביעי (נר חמישי של חנוכה) – התקיים מעמד השיא וקביעת המזוזה:</strong> המעמד המרכזי והמרגש: של תהלוכת ענק חגיגית של <strong>כל ילדי התלמוד תורה</strong> – החל מילדי הגנים ועד לתלמידי כיתת המכינה לישיבה קטנה. כל התלמידים, ההורים ואנשי הצוות צעדו <strong>לבושים בבגדי שבת חגיגיים</strong> ברוב עם ובאחדות מופלאה, בליווי המלמדים, המחנכים וצוות ההנהלה, ובהשתתפות הורי התלמידים – <strong>כאשר תזמורת שמחה ומרוממת מלווה את התהלוכה ממש כבמעמד הכנסת ספר תורה</strong>. עם הגעת התהלוכה אל הבניין החדש, התקיים מעמד מרגש ומרומם של <strong>קביעת מזוזה בשער הראשי על ידי ראש המוסדות, הרב שלמה גולדמן שליט&quot;א</strong>, אשר חנך באופן רשמי את שערי הבניין &#8211; המשכן החדש.</p>
+<p style="font-weight: 400;"><strong>הכרת הטוב לשליחי הציבור ולגורמי העירייה שעמדו לימין המוסדות</strong></p>
+<p style="font-weight: 400;">במעמד מרומם זה בקשה הנהלת תלמוד תורה &quot;דעת מישרים&quot;, בראשותו של ראש המוסדות <strong>הרב שלמה גולדמן שליט&quot;א</strong>, להביע תודה עמוקה והכרת הטוב מיוחדת לאישי הציבור ולגורמי העירייה שפעלו ללא לאות, בנחישות ובמסירות, כדי להביא את הבשורה הגדולה אל הפועל:</p>
+<ul style="font-weight: 400;">
+<li><strong>ראש עיריית אשדוד, ד&quot;ר יחיאל לסרי</strong> – על אוזנו הקשבת, תמיכתו הנמרצת, הליווי האישי והדאגה הכנה לרווחת ילדי העיר ולחיזוק מוסדות החינוך באשדוד, אשר אפשרו את השלמת המבנה והעמדתו לרשות התלמידים.</li>
+<li><strong>נציג &quot;שלומי אמונים&quot; באשדוד, הרב יהושע טננהויז, </strong>אשר עמל, טרח ודאג בכל כוחו ובמסירות אין קץ לאורך כל הדרך, הסיר מכשולים וקידם בנחישות את הקמת המבנה המיוחל עד לרגע הגדול הזה.</li>
+<li><strong>חבר הכנסת הרב מאיר פרוש</strong> – על פעילותו הברוכה והמכרעת עוד בתקופת כהונתו כסגן שר החינוך, עת פעל להשגת תקציבי הבנייה וההרשאות שהניחו את היסודות להקמת המשכן המפואר.</li>
+<li><strong>גורמי המקצוע, הפיקוח והמנהל בעיריית אשדוד</strong> – תודה מיוחדת לאנשי העירייה באגפים השונים שעמדו לימין המוסדות בקידום ההליכים, במעקב הצמוד, בביקורת המקצועית ובליווי המסור של כל שלבי הבנייה וההיערכות – צעד אחר צעד ועד לרגע המיוחל של קבלת המפתחות.</li>
+</ul>
+<p style="font-weight: 400;"><strong>&quot;שמחם בבניין שלם&quot;</strong> – בברכת התורה ומתוך תפילה כי מהמשכן החדש והמפואר ימשיך לצאת אור של תורה וחסידות, יראת שמיים ומידות טובות, מתוך הרחבת הדעת ונחת דקדושה לכל ההורים, המחנכים ותושבי העיר אשדוד כולה.</p>
+<p style="font-weight: 400;">
+<p>הפוסט <a href="https://www.jdn.co.il/flashes/2786834/">היסטוריה באשדוד: אחרי שלושים שנות ציפייה ת&quot;ת כלל חסידי &#039;דעת מישרים&#039; חנך משכן פאר חדש</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.jdn.co.il/flashes/2786834/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/אשדוד-תת-כלל-חסידי-דעת-מישרים-חונך-משכן-פאר-חדש-בימי-החנוכה-צילום-יהושע-פרוכטר-36.jpg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2786834</post-id>	</item>
+		<item>
+		<title>שמחת הבר מצוה בחצרות פרמישלאן &#8211; לעלוב</title>
+		<link>https://www.jdn.co.il/flashes/2786823/</link>
+					<comments>https://www.jdn.co.il/flashes/2786823/#respond</comments>
+		
+		<dc:creator><![CDATA[זאב בלוי]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:41:42 +0000</pubDate>
+				<category><![CDATA[גלריות]]></category>
+		<category><![CDATA[חדשות 24/6]]></category>
+		<category><![CDATA[האדמו"ר מלעלוב ב"ב]]></category>
+		<category><![CDATA[האדמו"ר מפרמישלאן]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2786823</guid>
+
+					<description><![CDATA[<p>שמחת הבר מצוה לנכד כ"ק נכד האדמו"ר מפרמישלאן בן לבנו הרה"צ משה מרדכי רוזנבוים חתן כ"ק האדמו"ר מלעלוב שליט"א - צילום: שוקי לרר</p>
+<p>הפוסט <a href="https://www.jdn.co.il/flashes/2786823/">שמחת הבר מצוה בחצרות פרמישלאן &#8211; לעלוב</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>הפוסט <a href="https://www.jdn.co.il/flashes/2786823/">שמחת הבר מצוה בחצרות פרמישלאן &#8211; לעלוב</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.jdn.co.il/flashes/2786823/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/בר-מצווה-פרמישלאן-לעלוב-צילום-שוקי-לרר-10.jpg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2786823</post-id>	</item>
+		<item>
+		<title>מועצת השלום: חתמנו עם מצרים על הכשרת הכוח החדש לעזה</title>
+		<link>https://www.jdn.co.il/news/2789298/</link>
+					<comments>https://www.jdn.co.il/news/2789298/#respond</comments>
+		
+		<dc:creator><![CDATA[יענקי כהן]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:14:02 +0000</pubDate>
+				<category><![CDATA[בטחוני]]></category>
 		<category><![CDATA[חדשות]]></category>
-		<category><![CDATA[זק"א]]></category>
-		<category><![CDATA[מת]]></category>
-		<category><![CDATA[קופ חולים]]></category>
-		<category><![CDATA[רמת גן]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789255</guid>
+		<category><![CDATA[מדיני]]></category>
+		<category><![CDATA[דולנד טראמפ]]></category>
+		<category><![CDATA[מועצת השלום]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789298</guid>
 
-					<description><![CDATA[<p>גבר כבן 77 התמוטט ונפטר היום (חמישי) במהלך המתנה לרופא בקופת חולים ברחוב ז'בוטינסקי ברמת גן. מתנדבי זק"א שהוזעקו למקום טיפלו בכבוד המת וסייעו למשפחה, והלווייתו צפויה להיערך עוד היום בבית העלמין ירקון</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/israel/2789255/">רמת גן: גבר כבן 77 הגיע לבדיקה בקופת חולים, התמוטט ונפטר במקום</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+					<description><![CDATA[<p>מועצת השלום מאשרת שחתמה על הסכם עם מצרים להכשרת כוח המשטרה האזרחית החדש של עזה &#124; מועצת השלום: "המטרה היא שעזה תנוהל בידי מוסדות אזרחיים פלסטיניים, תהיה חופשית משליטתן של קבוצות חמושות, ותאפשר לתושביה לחיות בשלום"</p>
+<p>הפוסט <a href="https://www.jdn.co.il/news/2789298/">מועצת השלום: חתמנו עם מצרים על הכשרת הכוח החדש לעזה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p dir="rtl" data-path-to-node="2">אירוע טרגי ברמת גן: מתנדבי זק&quot;א הוזעקו היום (חמישי) לרחוב ז'בוטינסקי בעיר, בעקבות דיווח על גבר כבן 77 שהתמוטט ונפטר בתוך מרפאת קופת חולים.</p>
-<p dir="rtl" data-path-to-node="3">מאור בניטון מסיירת האופנועים בזק&quot;א, שטיפל בזירה, סיפר: &quot;מוקד זק&quot;א (1223) הזניק אותי לזירת האירוע. מדובר בגבר כבן 77 שהגיע לבדיקות חורף אצל הרופא בקופת החולים, ובמהלך ההמתנה הוא התמוטט ונפטר. יחד עם מתנדבי זק&quot;א נוספים אנו דואגים לכבוד המת ומסייעים לבני המשפחה בשעתם הקשה&quot;.</p>
-<p dir="rtl" data-path-to-node="4">הלווייתו של המנוח צפויה להיערך עוד היום בבית העלמין ירקון.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/israel/2789255/">רמת גן: גבר כבן 77 הגיע לבדיקה בקופת חולים, התמוטט ונפטר במקום</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+										<content:encoded><![CDATA[<p>מועצת השלום מאשרת הערב (חמישי) בהודעה רשמית, שחתמה על הסכם עם מצרים להכשרת כוח המשטרה האזרחית החדש של עזה.</p>
+<p>מדובר במהלך שמהווה חלק מתוכנית השלום של הנשיא טראמפ &#8211; משרד הפנים המצרי יבצע הכשרה למאות פלסטינים מעזה, שיתמקדו בשיטור אזרחי וקהילתי, שמירה על זכויות אדם ומניעת הסלמה. התוכנית כוללת גם הכשרת שוטרות נשים.</p>
+<p>מועצת השלום: &quot;המטרה היא שעזה תנוהל בידי מוסדות אזרחיים פלסטיניים, תהיה חופשית משליטתן של קבוצות חמושות, ותאפשר לתושביה לחיות בשלום, בביטחון ובכבוד, ולעולם לא תשוב להוות איום על ישראל&quot;.</p>
+<p>הפוסט <a href="https://www.jdn.co.il/news/2789298/">מועצת השלום: חתמנו עם מצרים על הכשרת הכוח החדש לעזה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://www.jdn.co.il/news/israel/2789255/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.jdn.co.il/news/2789298/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/IMG-20261217-WA1511.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2789255</post-id>	</item>
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/02/P20260219DT-1198-1.webp" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2789298</post-id>	</item>
 		<item>
-		<title>יאיר גולן על נתניהו: &#034;מכונת הרעל מפיצה שקרים על ערוץ 14 ועל תנאי המחבלים&#034;</title>
-		<link>https://www.jdn.co.il/news/2789252/</link>
-					<comments>https://www.jdn.co.il/news/2789252/#respond</comments>
+		<title>ערוץ 14 נגד יאיר גולן: &#034;תחילתה של הפיכה משטרית&#034;</title>
+		<link>https://www.jdn.co.il/news/2789290/</link>
+					<comments>https://www.jdn.co.il/news/2789290/#comments</comments>
 		
-		<dc:creator><![CDATA[מערכת JDN]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 15:46:51 +0000</pubDate>
+		<dc:creator><![CDATA[יענקי כהן]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:07:08 +0000</pubDate>
 				<category><![CDATA[חדשות]]></category>
 		<category><![CDATA[פוליטי]]></category>
 		<category><![CDATA[יאיר גולן]]></category>
-		<category><![CDATA[מחבלים]]></category>
-		<category><![CDATA[נתניהו]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789252</guid>
+		<category><![CDATA[ערוץ 14]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789290</guid>
 
-					<description><![CDATA[<p>השר לביטחון פנים, האלוף (במיל') יאיר גולן, הכחיש היום (חמישי) את הדיווחים כי הוא יוזם מהלך לשינוי מעמדו של ערוץ 14 או מקדם הקלה בתנאי הכליאה של מחבלים. גולן תקף את ראש הממשלה לשעבר בנימין נתניהו </p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2789252/">יאיר גולן על נתניהו: &quot;מכונת הרעל מפיצה שקרים על ערוץ 14 ועל תנאי המחבלים&quot;</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+					<description><![CDATA[<p>ערוץ 14 נגד יאיר גולן: "העובדה שהממשלה החדשה מנצלת את המשרד לביטחון הפנים, לרבות גורמי האכיפה הפועלים תחתיו, לסגירת כלי תקשורת - היא תחילתה של הפיכה משטרית מסוכנת שמטרתה לשלוט בחופש הביטוי כמקובל בדיקטטורות חשוכות"</p>
+<p>הפוסט <a href="https://www.jdn.co.il/news/2789290/">ערוץ 14 נגד יאיר גולן: &quot;תחילתה של הפיכה משטרית&quot;</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div class="container">
-<div id="model-response-message-contentr_c4f3adcb0c2bd754" class="markdown markdown-main-panel md-content enable-luminous-fast-follows enable-updated-hr-color" dir="rtl" aria-busy="false" aria-live="polite">
-<p dir="rtl" data-path-to-node="2">השר לביטחון פנים, יאיר גולן, יצא היום (חמישי) בהכחשה גורפת בעקבות דיווחים שפורסמו ביממה האחרונה, והפנה אצבע מאשימה לעבר ראש הממשלה לשעבר בנימין נתניהו.</p>
-<p dir="rtl" data-path-to-node="3">&quot;ביממה האחרונה הופצו אינספור שקרים&quot;, מסר גולן. &quot;הנה שניים מהם: שאני יוזם מהלך לשינוי מעמדו של ערוץ 14, ושבכוונתי להקל בתנאי הכליאה של מחבלים. זה שקר, וזה שקר. לא עסקתי באף אחד מהנושאים האלה. לא התקיים דיון ולא גובשה מדיניות&quot;.</p>
-<p dir="rtl" data-path-to-node="4">בהמשך דבריו תקף גולן את נתניהו בחריפות: &quot;נתניהו מסרב להשלים עם תוצאות הבחירות. מכונת הרעל שלו ממשיכה להפיץ שקרים, ללבות שנאה ואלימות, ולהסית נגד הממשלה החדשה. זו, להבנתי, תכליתו של גל השקרים שאנחנו רואים בימים האחרונים: לעורר זעם בציבור ולהבעיר את הרחובות&quot;.</p>
-<p dir="rtl" data-path-to-node="5">גולן סיכם את דבריו במסר תקיף: &quot;מה שחייב להיות ברור לכולנו: חילופי השלטון לא הסירו את האיום על הדמוקרטיה הישראלית. אנחנו נמשיך לעמוד על המשמר ולהגן עליה בנחישות&quot;.</p>
-</div>
-</div>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2789252/">יאיר גולן על נתניהו: &quot;מכונת הרעל מפיצה שקרים על ערוץ 14 ועל תנאי המחבלים&quot;</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+										<content:encoded><![CDATA[<p>ערוץ 14 פרסמו הערב הודעה, בה הם תוקפים את השר לביטחון פנים הנכנס יאיר גולן, וטוענים כי הוא פועל באופן בלתי דמוקרטי לסגירת הערוץ.</p>
+<p>&quot;בשעה האחרונה הכחיש השר לביטחון הפנים, יאיר גולן, את הפרסום שלפיו הוא פועל לסגירת ערוץ 14. לצערנו, זו אינה הפעם הראשונה שיאיר גולן אינו דובר אמת&quot;</p>
+<p>&quot;העובדה שהממשלה החדשה מנצלת את המשרד לביטחון הפנים, לרבות גורמי האכיפה הפועלים תחתיו, לסגירת כלי תקשורת – היא תחילתה של הפיכה משטרית מסוכנת שמטרתה לשלוט בחופש הביטוי כמקובל בדיקטטורות חשוכות&quot;, תוקפים בערוץ 14.</p>
+<p>&quot;ערוץ 14 יכנס ביום ראשון הקרוב ישיבת חירום, במטרה להיערך למאבק נגד סגירתו ולמען תקשורת חופשית במדינת ישראל&quot;</p>
+<p>הפוסט <a href="https://www.jdn.co.il/news/2789290/">ערוץ 14 נגד יאיר גולן: &quot;תחילתה של הפיכה משטרית&quot;</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://www.jdn.co.il/news/2789252/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+					<wfw:commentRss>https://www.jdn.co.il/news/2789290/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
 		
 		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/199681_document-1.jpeg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2789252</post-id>	</item>
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-10.47.43-1.jpeg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2789290</post-id>	</item>
 		<item>
-		<title>חדירות מהאוויר, מהים ומהיבשה: צה&#034;ל השלים תרגיל ראשון מסוגו בגבול לבנון</title>
-		<link>https://www.jdn.co.il/news/2789239/</link>
-					<comments>https://www.jdn.co.il/news/2789239/#respond</comments>
+		<title>צה&#034;ל פרסם את ממצאי התחקיר הראשוני של המחדל בסוריה</title>
+		<link>https://www.jdn.co.il/news/2789288/</link>
+					<comments>https://www.jdn.co.il/news/2789288/#respond</comments>
 		
-		<dc:creator><![CDATA[מערכת JDN]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 15:37:27 +0000</pubDate>
+		<dc:creator><![CDATA[יענקי כהן]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:02:12 +0000</pubDate>
 				<category><![CDATA[בטחוני]]></category>
 		<category><![CDATA[חדשות]]></category>
-		<category><![CDATA[זירות]]></category>
-		<category><![CDATA[מלחמה]]></category>
-		<category><![CDATA[צה"ל]]></category>
-		<category><![CDATA[תרגיל]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789239</guid>
-
-					<description><![CDATA[<p>הושלם תרגיל ראשון מסוגו של אוגדה 91 והמרכז הלאומי לאימונים ביבשה, בשיתוף חיל האוויר, במרחב הביטחוני בדרום לבנון וביישובי הגליל. הכוחות תרגלו עשרות תרחישי קיצון בהם איומי רחפנים וחדירות </p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2789239/">חדירות מהאוויר, מהים ומהיבשה: צה&quot;ל השלים תרגיל ראשון מסוגו בגבול לבנון</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p dir="rtl" data-path-to-node="2">הושלם תרגיל ראשון מסוגו במרחב הביטחוני בדרום לבנון ובמרחב יישובי הגליל, בהובלת המרכז הלאומי לאימונים ביבשה ואוגדה 91. במהלך התרגיל, שהתקיים בשיתוף חיל האוויר, תרגלו הכוחות מגוון רחב של תרחישי חירום להגנת היישובים בגבול לבנון, תוך הפקת לקחים מהלחימה בזירה.</p>
-<p dir="rtl" data-path-to-node="2"><img fetchpriority="high" decoding="async" class="alignnone size-medium wp-image-2789242" src="https://www.jdn.co.il/wp-content/uploads/2026/12/17f4d408-711f-4b89-aa6d-081d39aeb8a9-1024x682.jpg" alt="" width="1024" height="682" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/17f4d408-711f-4b89-aa6d-081d39aeb8a9-1024x682.jpg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/17f4d408-711f-4b89-aa6d-081d39aeb8a9-768x512.jpg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/17f4d408-711f-4b89-aa6d-081d39aeb8a9-1536x1023.jpg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/17f4d408-711f-4b89-aa6d-081d39aeb8a9.jpg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
-<p dir="rtl" data-path-to-node="3">במסגרת האימון נבחנו עשרות תרחישי הגנה והתקפה קיצוניים לשיפור המוכנות והכשירות המבצעית של הכוחות. בין היתר תורגלו התמודדות עם איום הרחפנים, אמצעי גילוי והתרעה, יכולות התמגנות ותקיפת רחפנים, ניסיונות חדירה לשטח הארץ מהאוויר, מהים ומהיבשה, הפעלת הקשר הרב-זרועי ופינוי פצועים.</p>
-<p dir="rtl" data-path-to-node="4">ציון דרך נוסף שנרשם במהלך התרגיל הוא הפעלתה של חטיבת תל-חי, המורכבת מתושבי הצפון, אשר תורגלה בהתאם לייעודה המבצעי לראשונה מאז הקמתה.</p>
-<p dir="rtl" data-path-to-node="4"><img decoding="async" class="alignnone size-medium wp-image-2789241" src="https://www.jdn.co.il/wp-content/uploads/2026/12/582c4383-c4c1-4016-9e71-c13df3084c94-1024x682.jpg" alt="" width="1024" height="682" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/582c4383-c4c1-4016-9e71-c13df3084c94-1024x682.jpg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/582c4383-c4c1-4016-9e71-c13df3084c94-768x512.jpg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/582c4383-c4c1-4016-9e71-c13df3084c94-1536x1023.jpg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/582c4383-c4c1-4016-9e71-c13df3084c94.jpg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
-<p dir="rtl" data-path-to-node="5">בצה&quot;ל מציינים כי המרכז לאימונים ביבשה מוביל בימים אלה את חזרתם של כוחות היבשה לאימונים סדורים ולכשירות מבצעית מלאה, זאת לאחר תקופה ממושכת של לחימה בכלל הגזרות. מדובר צה&quot;ל נמסר כי הצבא ימשיך לפעול להסרת כל איום על מדינת ישראל, ובמקביל ימשיך להיערך למגוון תרחישים, לשמור על כשירות ולתקף את התוכניות המבצעיות.</p>
-<p dir="rtl" data-path-to-node="5"><img decoding="async" class="alignnone size-full wp-image-2789245" src="https://www.jdn.co.il/wp-content/uploads/2026/12/66496e32-03b9-404f-9542-c5df2b35c961_800x449.jpg" alt="" width="800" height="449" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/66496e32-03b9-404f-9542-c5df2b35c961_800x449.jpg 800w, https://www.jdn.co.il/wp-content/uploads/2026/12/66496e32-03b9-404f-9542-c5df2b35c961_800x449-768x431.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></p>
-<p dir="rtl" data-path-to-node="5">
-<p dir="rtl" data-path-to-node="5"><img loading="lazy" decoding="async" class="alignnone size-medium wp-image-2789249" src="https://www.jdn.co.il/wp-content/uploads/2026/12/548d115e-a18c-4cc4-976f-a16116bb24a4-1024x618.jpg" alt="" width="1024" height="618" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/548d115e-a18c-4cc4-976f-a16116bb24a4-1024x618.jpg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/548d115e-a18c-4cc4-976f-a16116bb24a4-768x463.jpg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/548d115e-a18c-4cc4-976f-a16116bb24a4.jpg 1280w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
-<p dir="rtl" data-path-to-node="5">
-<p dir="rtl" data-path-to-node="5"><img loading="lazy" decoding="async" class="alignnone size-medium wp-image-2789250" src="https://www.jdn.co.il/wp-content/uploads/2026/12/d5b9e787-316c-4bd1-838a-94745cbc6e19-1-1024x682.jpg" alt="" width="1024" height="682" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/d5b9e787-316c-4bd1-838a-94745cbc6e19-1-1024x682.jpg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/d5b9e787-316c-4bd1-838a-94745cbc6e19-1-768x512.jpg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/d5b9e787-316c-4bd1-838a-94745cbc6e19-1-1536x1023.jpg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/d5b9e787-316c-4bd1-838a-94745cbc6e19-1.jpg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2789239/">חדירות מהאוויר, מהים ומהיבשה: צה&quot;ל השלים תרגיל ראשון מסוגו בגבול לבנון</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.jdn.co.il/news/2789239/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/91c0a845-9587-499d-93dc-785ae114e3f3.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2789239</post-id>	</item>
-		<item>
-		<title>&#034;מתחקר ביסודיות&#034;: דנון הביע תנחומים לשגריר נפאל באו&#034;ם בעקבות התקרית בגולן</title>
-		<link>https://www.jdn.co.il/news/2789236/</link>
-					<comments>https://www.jdn.co.il/news/2789236/#respond</comments>
-		
-		<dc:creator><![CDATA[מערכת JDN]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 15:30:32 +0000</pubDate>
-				<category><![CDATA[חדשות]]></category>
 		<category><![CDATA[מדיני]]></category>
-		<category><![CDATA[או"ם]]></category>
-		<category><![CDATA[נפאל]]></category>
-		<category><![CDATA[תקרית]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789236</guid>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789288</guid>
 
-					<description><![CDATA[<p>בפתח דיון מועצת הביטחון היום (חמישי), ניגש שגריר ישראל לאו"ם דני דנון לשגריר נפאל לוק בהאדור תאפה והביע תנחומים עמוקים בעקבות מותם של ארבעה חיילים נפאלים מירי שוגג של צה"ל אמש בגולן</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2789236/">&quot;מתחקר ביסודיות&quot;: דנון הביע תנחומים לשגריר נפאל באו&quot;ם בעקבות התקרית בגולן</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+					<description><![CDATA[<p>צה״ל פרסם את ממצאי תחקיר פגיעת הפגז במוצב האו"ם בסוריה, שבו נהרגו 4 חיילי או"ם &#124; בשל תנאי הטופוגרפיה וטעות אנוש בהזנת נתוני הירי, פגז יצא במהירות גבוהה מהרגיל מהלוע, חצה את קו הרכס שבו היה אמור לפגוע - ופגע במוצב</p>
+<p>הפוסט <a href="https://www.jdn.co.il/news/2789288/">צה&quot;ל פרסם את ממצאי התחקיר הראשוני של המחדל בסוריה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p dir="rtl" data-path-to-node="2">בפתח הדיון במועצת הביטחון של האו&quot;ם היום (חמישי), ניגש שגריר ישראל לאו&quot;ם, דני דנון, לשגריר נפאל, לוק בהאדור תאפה, והביע בפניו תנחומים עמוקים בעקבות התקרית הקשה שאירעה אמש בגולן.</p>
-<p dir="rtl" data-path-to-node="3">במהלך התקרית נהרגו ארבעה חיילים נפאלים כתוצאה מירי שוגג של צה&quot;ל. השגריר דנון מסר לעמיתו את תנחומיה של מדינת ישראל למשפחות ההרוגים, איחל החלמה מהירה לפצועים, והדגיש כי צה&quot;ל יתחקר את המקרה ביסודיות ויפיק את הלקחים הנדרשים.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2789236/">&quot;מתחקר ביסודיות&quot;: דנון הביע תנחומים לשגריר נפאל באו&quot;ם בעקבות התקרית בגולן</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+										<content:encoded><![CDATA[<p>צה״ל פרסם הערב (חמישי) את ממצאי התחקיר הראשוני של פגיעת הפגז במוצב האו&quot;ם בסוריה, שבו נהרגו 4 חיילי או&quot;ם.</p>
+<p>אתמול ב-15:20 נורה פגז אחד ע&quot;י סוללת התותחנים. הפגז כוון לרכס הקרוב יותר לשטח ישראל ממוצב האו&quot;ם, ולא היה אמור להתקרב בכלל למוצב האו&quot;ם או לעבור מעליו או לידו.</p>
+<p>בשל תנאי הטופוגרפיה וטעות אנוש של החיילים בהזנת נתוני הירי, הפגז יצא במהירות גבוהה מהרגיל מהלוע, חצה את קו הרכס שבו היה אמור לפגוע &#8211; והמשיך במסלולו במורד הרכס, עד שפגע במוצב האו&quot;ם, שמרוחק 1,440 מטר מהמטרה המקורית.</p>
+<p>הסיבה לכשל המבצעי כפי שמנתחים בצה&quot;ל: הטופוגרפיה של הרכס &#8211; והטעות בהזנת נתוני המהירות. אם אחד המרכיבים האלה היה נמנע, האירוע כולו היה נמנע.</p>
+<p>הפוסט <a href="https://www.jdn.co.il/news/2789288/">צה&quot;ל פרסם את ממצאי התחקיר הראשוני של המחדל בסוריה</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://www.jdn.co.il/news/2789236/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.jdn.co.il/news/2789288/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/IMG-20261217-WA1518.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2789236</post-id>	</item>
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-07-at-22.25.24-2.jpeg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2789288</post-id>	</item>
 		<item>
-		<title>כלב שמירה? השב&#034;ח שנכשל פעמיים וטיפל בבעלי חיים בנתיבות</title>
-		<link>https://www.jdn.co.il/news/2789232/</link>
-					<comments>https://www.jdn.co.il/news/2789232/#respond</comments>
+		<title>התקבלו היתרי בנייה לפרויקט הדירות במחיר עלות ברמות ים עכו</title>
+		<link>https://www.jdn.co.il/j_world/2789289/</link>
+					<comments>https://www.jdn.co.il/j_world/2789289/#respond</comments>
 		
 		<dc:creator><![CDATA[מערכת JDN]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 15:25:02 +0000</pubDate>
-				<category><![CDATA[חדשות]]></category>
-		<category><![CDATA[משפט ומשטרה]]></category>
-		<category><![CDATA[ויטרינר]]></category>
-		<category><![CDATA[משטרה]]></category>
-		<category><![CDATA[נתיבות]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789232</guid>
+		<pubDate>Thu, 17 Dec 2026 17:55:40 +0000</pubDate>
+				<category><![CDATA[העולם החרדי]]></category>
+		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789289</guid>
 
-					<description><![CDATA[<p>במהלך ביקורת של מינהל אכיפה וזרים ברשות האוכלוסין וההגירה בבית עסק וטרינרי בנתיבות, אותר אזרח רוסי השוהה בישראל ללא אשרה בתוקף ועוסק בפועל בווטרינריה ללא רישיון</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2789232/">כלב שמירה? השב&quot;ח שנכשל פעמיים וטיפל בבעלי חיים בנתיבות</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+					<description><![CDATA[<p>לאחר אישור הוועדה לתכנון ובנייה לפני מספר חודשים, ובעקבות סקירת מכון הבקרה שהסתיימה השבוע, התקבלו היתרי הבנייה למתחם הראשון בקריה החרדית ברמות ים עכו. בפרויקט, שנוסד בבתי גדולי ישראל, הדירות נמכרות לרוכשים במחיר עלות</p>
+<p>הפוסט <a href="https://www.jdn.co.il/j_world/2789289/">התקבלו היתרי בנייה לפרויקט הדירות במחיר עלות ברמות ים עכו</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p dir="rtl" data-path-to-node="2">במסגרת פעילות אכיפה יזומה של מינהל אכיפה וזרים (מרחב דרום) ברשות האוכלוסין וההגירה בבית עסק בתחום הווטרינריה בנתיבות, אותר אזרח זר המחזיק בדרכון רוסי, השוהה בישראל ללא אשרת שהייה בתוקף.</p>
-<p dir="rtl" data-path-to-node="3">מבדיקת הפקחים במקום עלה כי האזרח הזר עוסק בפועל בפעילות וטרינרית, זאת ללא רישיון לעסוק במקצוע בישראל. בתשאול שנערך לו במקום הודה הזר כי נכשל פעמיים במבחני ההסמכה הנדרשים לקבלת רישיון וטרינר ישראלי.</p>
-<p dir="rtl" data-path-to-node="4">בבירור שנערך מול בעלת המרפאה, טענה כי הזר אינו מועסק על ידה אלא מגיע למקום &quot;כמתנדב&quot; למשך מספר שעות ביום, והוסיפה כי סייעה לו במימון מבחני ההסמכה של הלשכה הווטרינרית. עם זאת, במהלך הביקורת לא הוצגו לפקחים כל מסמכים המעידים על הסדרת פעילותו של הזר במקום לא חוזה או מסמכי העסקה, לא תלושי שכר, לא דוחות נוכחות ואף לא פוליסת ביטוח.</p>
-<p dir="rtl" data-path-to-node="5">מרשות האוכלוסין וההגירה נמסר כי תמשיך לפעול בנחישות ובאמצעות פעילות אכיפה יזומה נגד העסקה ושהייה שלא כדין בישראל, במטרה לשמור על שלטון החוק ולמנוע הפרות בתחום העסקת עובדים זרים.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/news/2789232/">כלב שמירה? השב&quot;ח שנכשל פעמיים וטיפל בבעלי חיים בנתיבות</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
+										<content:encoded><![CDATA[<p><strong>בשורה משמחת לרוכשי הקריה החרדית ברמות ים עכו:</strong> בסייעתא דשמיא התקבלו היתרי הבנייה למתחם הראשון בפרויקט הדגל. זהו צעד משמעותי במעבר משלב התכנון וההיערכות לבנייה בפועל.</p>
+<p>לפני מספר חודשים אושרו ההיתרים בוועדה לתכנון ובנייה. משם הועברו התוכניות לסקירה במכון הבקרה, והסקירה הסתיימה השבוע עם קבלת היתרי הבנייה.</p>
+<p>פרויקט הדגל של הקריה החרדית ברמות ים נוסד בבתי גדולי ישראל, מרנן הגר&quot;ד לנדו והגר&quot;מ הירש שליט&quot;א, לאור המצוקה הקשה של הציבור החרדי בנושא הדיור.</p>
+<p>את הפרויקט מנהלים ומובילים הרב רפי הופמן ונגיד עולם התורה הרב שלמה ברונר, שצברו ניסיון רב בפרויקטים קודמים. אחד הדברים המייחדים את המיזם הוא מודל המימון שלו: ההון העצמי לרכישת הקרקע גויס מנדיבי עולם התורה בחו&quot;ל, בתרומות ובהלוואות ייעודיות בהיקף של עשרות מיליוני דולרים. כך מוזלות העלויות לרוכשים.</p>
+<p>את הבנייה תבצע חברת עומר הנדסה, במסגרת התקשרות עם חברת וול סטון, שזכתה במכרז של רשות מקרקעי ישראל. בצד המשפטי, את חברת וול סטון מייצג משרד עורכי הדין אייכנשטיין, ואת הרוכשים מייצג משרד עורכי הדין מירון, בן ציון ופריבס, שמנסח את ההסכמים ובודק שזכויות הרוכשים והאינטרסים שלהם שמורים.</p>
+<p>לקריה החרדית ברמות ים עכו יש יתרונות רבים. הדירות נמכרות במחיר עלות, והפרויקט אינו חלק מתוכנית &quot;מחיר למשתכן&quot;. הקריה נמצאת כשעת נסיעה ממרכז הארץ, והתחבורה הציבורית אליה נוחה, עם רכבות ומסוף תחבורה. יש מקומות עבודה במקום עצמו ובחיפה הסמוכה. כבר בשלב הראשון זכו 2,000 יחידות דיור. את הבנייה מבצעת עומר הנדסה, מחברות הבנייה הגדולות והטובות בארץ.</p>
+<p>בשונה מאחיסמך, שבה רוב הדירות דומות זו לזו, בקריה החרדית ברמות ים יש מגוון רחב של דירות, וביניהן קוטג'ים, פנטהאוזים ודופלקסים. בעתיד זמני הנסיעה צפויים להתקצר עוד: הארכת כביש 6, שכבר נמצאת בביצוע, תקצר מאוד את זמן ההגעה, וחשמול הרכבת יקצר את הנסיעה מהמרכז לחיפה לכחצי שעה.</p>
+<p><img loading="lazy" decoding="async" class="alignnone size-medium wp-image-2789292" src="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-19.48.53-1-1024x768.jpeg" alt="" width="1024" height="768" srcset="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-19.48.53-1-1024x768.jpeg 1024w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-19.48.53-1-768x576.jpeg 768w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-19.48.53-1-1536x1152.jpeg 1536w, https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-19.48.53-1.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>הפוסט <a href="https://www.jdn.co.il/j_world/2789289/">התקבלו היתרי בנייה לפרויקט הדירות במחיר עלות ברמות ים עכו</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://www.jdn.co.il/news/2789232/feed/</wfw:commentRss>
+					<wfw:commentRss>https://www.jdn.co.il/j_world/2789289/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/IMG-20261217-WA1467-1.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2789232</post-id>	</item>
-		<item>
-		<title>תושבי בני ברק, תסתמו את האף: שביתה בפינוי האשפה יוצאת לדרך</title>
-		<link>https://www.jdn.co.il/municipal/2789229/</link>
-					<comments>https://www.jdn.co.il/municipal/2789229/#respond</comments>
-		
-		<dc:creator><![CDATA[מערכת JDN]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 15:22:19 +0000</pubDate>
-				<category><![CDATA[בני ברק]]></category>
-		<category><![CDATA[מקומי]]></category>
-		<category><![CDATA[אשפה]]></category>
-		<category><![CDATA[פינוי]]></category>
-		<guid isPermaLink="false">https://www.jdn.co.il/?p=2789229</guid>
-
-					<description><![CDATA[<p>בית הדין לעבודה דחה היום (חמישי) את בקשת עיריית בני ברק למנוע את שביתת עובדי התברואה, שתחל הערב בשעה 20:00 ותימשך 24 שעות – עד מחר לאחר כניסת השבת. בעקבות ההחלטה לא יפנו העובדים את האשפה ברחבי העיר</p>
-<p>הפוסט <a href="https://www.jdn.co.il/municipal/2789229/">תושבי בני ברק, תסתמו את האף: שביתה בפינוי האשפה יוצאת לדרך</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p dir="rtl" data-path-to-node="2">שביתת עובדי התברואה בבני ברק תצא לדרך הערב (חמישי), זאת לאחר שבית הדין לעבודה דחה את בקשת העירייה להוציא צו מניעה נגד צעדי המחאה של ועד העובדים. במסגרת השביתה, שתימשך 24 שעות, לא יפנו עובדי אגף התברואה את האשפה ברחבי העיר.</p>
-<p dir="rtl" data-path-to-node="3">ראש עיריית בני ברק חנוך זייברט הגיש הבוקר בקשה למתן צו מניעה נגד השביתה המתוכננת, בטענה שמדובר ב&quot;שביתה פראית&quot;. אלא שבית הדין דחה את הבקשה וקבע כי לנוכח קיומה של הודעת סכסוך עבודה, המשא ומתן הממושך שהגיע למבוי סתום, עילת השביתה ומידתיותה אין הצדקה להגביל את זכותם של העובדים לשבות במשך יום אחד.</p>
-<p dir="rtl" data-path-to-node="4">&quot;איננו מקלים ראש בנזק הצפוי בשל פגיעה בפינוי הזבל הסדיר אשר ייגרם בשל השביתה, בפרט לתושבי העיר&quot;, נכתב בהחלטת בית הדין, אולם בסיכום נקבע במפורש: &quot;הבקשה למתן צו מניעה זמני או ארעי נדחית&quot;.</p>
-<p dir="rtl" data-path-to-node="5">השביתה תיכנס לתוקף הערב בשעה 20:00 עם כינוס אסיפת עובדי התברואה מטעם ועד העובדים, ולאחריה לא ייצאו העובדים לסבב איסוף האשפה. השביתה צפויה להימשך עד מחר, יום שישי, בשעה 20:00 לאחר כניסת השבת.</p>
-<p dir="rtl" data-path-to-node="6">בוועד העובדים קוראים להנהלת העירייה לשוב לשולחן המשא ומתן עוד בטרם כניסת השביתה לתוקף, להבטיח שקיפות ולשמור על זכויות העובדים. לטענת הוועד, אין להטיל על העובדים את האחריות למצבה הכלכלי של העירייה, והם אינם אמורים לשאת בנטל כיסוי גירעונות העבר. ככל שלא יושגו הסכמות בשעות הקרובות, תיכנס בני ברק לשבת ללא סבב פינוי האשפה המתוכנן.</p>
-<p>הפוסט <a href="https://www.jdn.co.il/municipal/2789229/">תושבי בני ברק, תסתמו את האף: שביתה בפינוי האשפה יוצאת לדרך</a> הופיע לראשונה ב-<a href="https://www.jdn.co.il">JDN</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.jdn.co.il/municipal/2789229/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/174732_document_800x533.jpg" medium="image"></media:content>
-            <post-id xmlns="com-wordpress:feed-additions:1">2789229</post-id>	</item>
+		<media:content url="https://www.jdn.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-19.48.53.jpeg" medium="image"></media:content>
+            <post-id xmlns="com-wordpress:feed-additions:1">2789289</post-id>	</item>
 	</channel>
 </rss>
 
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 73/78 objects using Memcached
+Object Caching 76/82 objects using Memcached
 Page Caching using Memcached 
 Lazy Loading (feed)
-Database Caching 30/35 queries in 0.112 seconds using Memcached
+Database Caching 31/36 queries in 0.032 seconds using Memcached
 
-Served from: www.jdn.co.il @ 2026-12-17 18:55:06 by W3 Total Cache
+Served from: www.jdn.co.il @ 2026-12-17 23:46:18 by W3 Total Cache
 -->
