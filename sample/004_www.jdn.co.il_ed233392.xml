@@ -511,10 +511,10 @@
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 74/78 objects using Memcached
+Object Caching 73/79 objects using Memcached
 Page Caching using Memcached 
 Lazy Loading (feed)
-Database Caching 31/35 queries in 0.028 seconds using Memcached
+Database Caching 30/36 queries in 0.039 seconds using Memcached
 
-Served from: www.jdn.co.il @ 2026-12-18 21:22:05 by W3 Total Cache
+Served from: www.jdn.co.il @ 2026-12-19 01:18:08 by W3 Total Cache
 -->
