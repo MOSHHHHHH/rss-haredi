@@ -1,5 +1,230 @@
 [
   {
+    "title": "תושב באקה אל-גרביה נעצר בחשד שאיים על ח”כ סומיה בשיר",
+    "link": "https://www.bhol.co.il/news/1748533?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T13:41:00Z"
+  },
+  {
+    "title": "אביו של תמיר נמרודי ז\"ל: \"מבקש שהטייס שתקף לא יישא את זה על ליבו\"",
+    "link": "https://www.bhol.co.il/news/1748531?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T13:39:00Z"
+  },
+  {
+    "title": "מנקה הרחובות מבית שמש הפתיע את המתפללים - איש לא ידע שהוא יהודי",
+    "link": "https://www.bhol.co.il/news/1748530?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:56:00Z"
+  },
+  {
+    "title": "אביו של העיתונאי מוחמד מג'אדלה: \"בחמאס יש גם צדיקים\"",
+    "link": "https://www.bhol.co.il/news/1748529?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:55:00Z"
+  },
+  {
+    "title": "מלפפון חמוץ ספוג במים: האם סחיטתו בשבת מותרת?",
+    "link": "https://www.bhol.co.il/news/1748528?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:54:00Z"
+  },
+  {
+    "title": "הישראלי שעומד מאחורי כפתור \"אני לא רובוט\" רוצה להפוך את השיטה",
+    "link": "https://www.bhol.co.il/news/1748524?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:48:00Z"
+  },
+  {
+    "title": "לעיני המצלמות: שוטר דרס מפגין שישב על הכביש בירושלים | צפו",
+    "link": "https://www.bhol.co.il/news/1748520?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:35:00Z"
+  },
+  {
+    "title": "מתוך אלבום השבת החדש: שוואקי מארח את הרב ברוך צ׳ייט",
+    "link": "https://www.bhol.co.il/news/1748527?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:19:00Z"
+  },
+  {
+    "title": "הרבי מאמריקה ישבות עם חסידיו במירון | כל אירועי וזמני שבת חזק",
+    "link": "https://www.bhol.co.il/news/1748501?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:17:00Z"
+  },
+  {
+    "title": "זעקה של געגוע לגאולה: הראל טל משיק את ״חננו השם״",
+    "link": "https://www.bhol.co.il/news/1748526?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:14:00Z"
+  },
+  {
+    "title": "לקראת סיום הש״ס בירושלים | נבחנת הכשרת מתחם ענק לעשרות אלפי משתתפים",
+    "link": "https://www.bhol.co.il/news/1748525?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:10:00Z"
+  },
+  {
+    "title": "איזנקוט ונתניהו נפגשו לראשונה מאז החפיפה - בנוכחות המזכיר הצבאי",
+    "link": "https://www.bhol.co.il/news/1748522?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:08:00Z"
+  },
+  {
+    "title": "מאות רבות נהרו למרכז התורה החדש ״אביר יעקב״ לבירור הלכות ריבית וכשרות ההשקעות",
+    "link": "https://www.bhol.co.il/news/1748523?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T12:06:00Z"
+  },
+  {
+    "title": "דבר תורה לפרשת ויחי מאת הרב דוד יוסף",
+    "link": "https://www.bhol.co.il/news/1748521?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T11:58:00Z"
+  },
+  {
+    "title": "שוב זה קורה: נער חרדי ניסה להתגנב למטוס - ונתפס",
+    "link": "https://www.bhol.co.il/news/1748518?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T11:53:00Z"
+  },
+  {
+    "title": "למה יעקב בירך את נכדיו? הרב שמריה י, אבא שאול בדבר תורה קצר לפרשת ויחי",
+    "link": "https://www.bhol.co.il/news/1748519?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T11:49:00Z"
+  },
+  {
+    "title": "דבר תורה לפרשת ויחי, הרב ינון אמרוסי שליט\"א",
+    "link": "https://www.bhol.co.il/news/1748517?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T11:46:00Z"
+  },
+  {
+    "title": "תעלומת הסיוע האמריקני: איזנקוט דורש לברר מה סיכם נתניהו עם טראמפ",
+    "link": "https://www.bhol.co.il/news/1748516?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T11:18:00Z"
+  },
+  {
+    "title": "מתכון ללחוח תימני אורגינל - רך, אוורירי ומלא בחורים",
+    "link": "https://www.bhol.co.il/news/1748515?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T11:11:00Z"
+  },
+  {
+    "title": "ראש ממשלת עיראק שנאבק באיראנים חושף: \"מתכננים להתנקש בי\"",
+    "link": "https://www.bhol.co.il/news/1748511?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T11:10:00Z"
+  },
+  {
+    "title": "המתיחות בין ארה\"ב לקובה מחריפה: צבא קובה נערך לעימות - סין מתייצבת לצדו",
+    "link": "https://www.bhol.co.il/news/1748512?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T11:08:00Z"
+  },
+  {
+    "title": "הסימנים המחשידים: האיראנים הפיצו קריאה להפגנה פיקטיבית בטייבה?",
+    "link": "https://www.bhol.co.il/news/1748509?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T11:08:00Z"
+  },
+  {
+    "title": "לקראת המחאה השלישית ברציפות: חסימות ענק בתל אביב",
+    "link": "https://www.bhol.co.il/news/1748513?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T10:45:00Z"
+  },
+  {
+    "title": "זקן חסידי גור איננו: הרה\"ח ר' יצחק לבקוביץ ז\"ל נפטר בגיל 100",
+    "link": "https://www.bhol.co.il/news/1748514?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T10:34:00Z"
+  },
+  {
+    "title": "בכיר במטכ\"ל נגד נתניהו: ההנחיה להיערך לתקיפה באיראן הייתה \"מופקרת\"",
+    "link": "https://www.bhol.co.il/news/1748510?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T10:29:00Z"
+  },
+  {
+    "title": "דרעי בנאום מיוחד על שטארק ובעלזא: “תהיה שטארק ותמשיך את המסורת”",
+    "link": "https://www.bhol.co.il/news/1748507?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T10:09:00Z"
+  },
+  {
+    "title": "תתחילו להקשיב באמת! איך עושים את זה נכון?",
+    "link": "https://www.bhol.co.il/news/1748508?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T10:08:00Z"
+  },
+  {
+    "title": "שלושה ימים להבין, שלושה ימים להיגמל: המנהג ההודי שהצליח לבלבל את כרמלי",
+    "link": "https://www.bhol.co.il/news/1748506?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T09:44:00Z"
+  },
+  {
+    "title": "קל פשוט ומהיר: מתכון לחיתוכיות תפוצ'יפס שוקולד ולוטוס נדירות",
+    "link": "https://www.bhol.co.il/news/1748505?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T09:29:00Z"
+  },
+  {
+    "title": "חוסלו מחבלים שפלשו לישראל בשבעה באוקטובר",
+    "link": "https://www.bhol.co.il/news/1748504?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T09:24:00Z"
+  },
+  {
+    "title": "שלג כבד השבית את סיאטל: 350,000 איש ללא חשמל, נמל התעופה נסגר",
+    "link": "https://www.bhol.co.il/news/1748503?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T09:16:00Z"
+  },
+  {
+    "title": "בסבירות גבוהה: סמ\"ר תמיר נמרודי נהרג מתקיפת צה\"ל בעזה",
+    "link": "https://www.bhol.co.il/news/1748502?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T08:11:00Z"
+  },
+  {
+    "title": "הסוכן הכפול של חמאס שהונה את שב\"כ והוביל לוחמים למלכודות מוות",
+    "link": "https://www.bhol.co.il/news/1748500?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T08:03:00Z"
+  },
+  {
+    "title": "הרי אשפה, חסימות וכרזות בגידה: כך מנסה חיזבאללה להכניע את ממשלת לבנון",
+    "link": "https://www.bhol.co.il/news/1748499?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:50:00Z"
+  },
+  {
+    "title": "טרגדיה בתאונת הקורקינטים: נקבע מותו של הנער בן ה-12",
+    "link": "https://www.bhol.co.il/news/1748498?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:48:00Z"
+  },
+  {
+    "title": "פרשת ויחי תשפ\"ז: כניסת שבת, צאת שבת וזמני הדלקת נרות",
+    "link": "https://www.bhol.co.il/news/1029335?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:47:00Z"
+  },
+  {
+    "title": "שגריר סין בישראל בפורום סגור: מוכנים להשתתף בשיקום עזה - זה התנאי",
+    "link": "https://www.bhol.co.il/news/1748497?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:44:00Z"
+  },
+  {
+    "title": "אזעקות ומשגרי רקטות: כך מתכוננת קובה לאפשרות של התערבות צבאית אמריקנית",
+    "link": "https://www.bhol.co.il/news/1748495?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:34:00Z"
+  },
+  {
+    "title": "חצי מיליון מרגלים ואיומים בחו\"ל: כך מדכאת איראן את המרד מבית",
+    "link": "https://www.bhol.co.il/news/1748494?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:33:00Z"
+  },
+  {
+    "title": "איזנקוט שוחח עם בכירי המפלגה הדמוקרטית - ומחזיר את העיקרון העל-מפלגתי",
+    "link": "https://www.bhol.co.il/news/1748493?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:31:00Z"
+  },
+  {
+    "title": "ברנע חושף את הסודות: העימות עם גלנט, הגיבוי מנתניהו והמתקפה על יורשו",
+    "link": "https://www.bhol.co.il/news/1748488?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:28:00Z"
+  },
+  {
+    "title": "פרצת אבטחה באנדרואיד: כך הודעה נכנסת עלולה לסכן את המכשיר שלכם",
+    "link": "https://www.bhol.co.il/news/1748486?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:23:00Z"
+  },
+  {
+    "title": "הקיץ חזר לביקור קצר? הרגע המדויק שבו הגשם, הרעמים והשלג נוחתים בישראל",
+    "link": "https://www.bhol.co.il/news/1748492?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:22:00Z"
+  },
+  {
+    "title": "שימו לב: וואטסאפ משנה את ההצפנה של השיחות שלכם",
+    "link": "https://www.bhol.co.il/news/1748485?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:20:00Z"
+  },
+  {
+    "title": "לאחר שלוש שנות לחימה: צה\"ל מדלל כוחות ברצועה",
+    "link": "https://www.bhol.co.il/news/1748496?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
+    "time": "2026-12-25T07:18:00Z"
+  },
+  {
     "title": "מנהיג הפלג קורא להירשם למערך המחאות ותוקף את המגעים לפשרה בגיוס",
     "link": "https://www.bhol.co.il/news/1748491?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
     "time": "2026-12-25T01:18:00Z"
@@ -260,294 +485,209 @@
     "time": "2026-12-24T14:13:00Z"
   },
   {
-    "title": "גולן מחריף את הטון נגד אריה דורון, בן גביר מאיים בבג\"ץ: \"דין גולן כדיני\"",
-    "link": "https://www.bhol.co.il/news/1748433?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T13:30:00Z"
+    "title": "הפתק, לחיצת היד והשאלות הפתוחות: המבחן של אייזנקוט בבית הלבן",
+    "link": "https://hm-news.co.il/680781/",
+    "time": "2026-12-25T10:46:56Z"
   },
   {
-    "title": "דרישה נחרצת משרת המורשת: \"בטלי מיידית את חילול השבת\"",
-    "link": "https://www.bhol.co.il/news/1748432?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T13:18:00Z"
+    "title": "הסודות, העימותים והדרמות בצמרת: ראש המוסד לשעבר חושף הכל",
+    "link": "https://hm-news.co.il/680777/",
+    "time": "2026-12-25T10:30:06Z"
   },
   {
-    "title": "קרא להשמיד את ישראל: בכיר ברשות הפלסטינית נעצר",
-    "link": "https://www.bhol.co.il/news/1748429?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T13:10:00Z"
+    "title": "תיעוד מהמלחמה: רחפן רוסי מול כטב״ם אוקראיני",
+    "link": "https://hm-news.co.il/680696/",
+    "time": "2026-12-25T10:12:10Z"
   },
   {
-    "title": "נשארים קרוב לבית: פרויקט הבוטיק ״פריים 28״ בביתר עילית יוצא לשיווק",
-    "link": "https://www.bhol.co.il/news/1748431?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T13:05:00Z"
+    "title": "שלא תעזו להיכנס לשבת בלי לצפות בזה | הרב יוסף חי פור",
+    "link": "https://hm-news.co.il/680771/",
+    "time": "2026-12-25T09:30:57Z"
   },
   {
-    "title": "תיעד את מטה המוסד: הפרקליטות תדרוש 17 שנות מאסר לנאשם בריגול",
-    "link": "https://www.bhol.co.il/news/1748428?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T12:50:00Z"
+    "title": "תל אביב נערכת להפגנת ענק: אלה הכבישים שייחסמו במוצאי שבת",
+    "link": "https://hm-news.co.il/680768/",
+    "time": "2026-12-25T09:23:08Z"
   },
   {
-    "title": "חברת כפיר כבר מכרה 507 דירות בפרויקט דרך אמונה ברכסים",
-    "link": "https://www.bhol.co.il/news/1748347?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T12:36:00Z"
+    "title": "שלושה מחבלים חוסלו: אחד מהם ראש החוליה שפשטה לבארי",
+    "link": "https://hm-news.co.il/680763/",
+    "time": "2026-12-25T08:44:53Z"
   },
   {
-    "title": "הגר\"י אייכנשטיין בהתרגשות מיוחדת: \"מי שעוזר לו ודאי יתברך בכל הברכות\"",
-    "link": "https://www.bhol.co.il/news/1748427?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T12:24:00Z"
+    "title": "\"ולבן שיניים מחלב\" – כוחה של מילה טובה | הגאון רבי גדעון בן משה",
+    "link": "https://hm-news.co.il/680759/",
+    "time": "2026-12-25T08:38:09Z"
   },
   {
-    "title": "סכנה לציבור: הפקחים חשפו - זה מה שהוסתר מאחורי הכלים החד-פעמיים",
-    "link": "https://www.bhol.co.il/news/1748421?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T12:11:00Z"
+    "title": "ברכת יעקב לאפרים ומנשה: ביאור נפלא ביותר | הרב אליהו אילוז",
+    "link": "https://hm-news.co.il/680748/",
+    "time": "2026-12-25T08:00:00Z"
   },
   {
-    "title": "מפקד האוגדה התייצב בבג\"ץ על הפשיעה הלאומנית: \"אני מתבייש, אנחנו נכשלים\"",
-    "link": "https://www.bhol.co.il/news/1748424?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T12:10:00Z"
+    "title": "שמע ישראל: ההמנון הלאומי של העם היהודי | הגאון רבי ציון כהן",
+    "link": "https://hm-news.co.il/680746/",
+    "time": "2026-12-25T07:45:00Z"
   },
   {
-    "title": "נס בטקסס: טנדר התנגש ברכב, סטה מהכביש ופרץ לתוך משרד",
-    "link": "https://www.bhol.co.il/news/1748425?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T12:08:00Z"
+    "title": "טראמפ שוב מאיים על איראן: \"אם לא יתנהגו יפה, הם לא יישארו כאן\"",
+    "link": "https://hm-news.co.il/680757/",
+    "time": "2026-12-25T07:28:55Z"
   },
   {
-    "title": "עוד התייקרות בעגלת הקניות: מחירי הגבינה הצהובה עולים - זה המחיר שתשלמו",
-    "link": "https://www.bhol.co.il/news/1748423?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T12:07:00Z"
+    "title": "ערבי נעצר בחשד שאיים על ח\"כית ערבייה - וזה התירוץ המקורי שלו",
+    "link": "https://www.kikar.co.il/news/baqa-al-gharbiyye-mk-bashir-threat-arrest",
+    "time": "2026-12-25T11:39:21Z"
   },
   {
-    "title": "בדרך למטוסי חמקן: טורקיה החלה לוותר על מערכת ה-S-400 הרוסית",
-    "link": "https://www.bhol.co.il/news/1748420?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T12:07:00Z"
+    "title": "אביו של תמיר נמרודי פונה לטייס שתקף: \"שלא יישא את זה על ליבו\"",
+    "link": "https://www.kikar.co.il/israel-news/tamir-nimrodi-father-reacts-probe",
+    "time": "2026-12-25T11:21:19Z"
   },
   {
-    "title": "כוחות הביטחון התערבו: יהודייה ישראלית נכנסה לחברון וחולצה",
-    "link": "https://www.bhol.co.il/news/1748418?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T12:06:00Z"
+    "title": "דרמה בסטוטשין | שבועות אחרי הפסק בארה\"ב, בית הדין בארץ אסר להשתמש עם השם ראפשיץ",
+    "link": "https://www.kikar.co.il/hasidism/razwadow-stutchin-name-ruling",
+    "time": "2026-12-25T11:10:31Z"
   },
   {
-    "title": "אחרי שהוגשו תלונות נגד ערוץ 14: רייטן הורתה לרשות השנייה לפתוח בבדיקה",
-    "link": "https://www.bhol.co.il/news/1748416?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T11:27:00Z"
+    "title": "בן גביר במכתב דחוף למפכ\"ל: \"דין רעולי הפנים בטייבה כדין רעולי הפנים בקפלן\"",
+    "link": "https://www.kikar.co.il/political-news/ben-gvir-letter-police-chief-taibe-masked-rioters",
+    "time": "2026-12-25T10:58:22Z"
   },
   {
-    "title": "ברוקלין: נהג שנסע בפראות התנגש במספר כלי רכב ונעצר",
-    "link": "https://www.bhol.co.il/news/1748419?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T11:19:00Z"
+    "title": "אסון בקריית גת: הולכת רגל נהרגה מפגיעת רכבת מטען | \"זירה קשה מאוד\"",
+    "link": "https://www.kikar.co.il/israel-news/kiryat-gat-pedestrian-train-death",
+    "time": "2026-12-25T10:49:29Z"
   },
   {
-    "title": "אוד מוצל מאש: מרת אסתר בילא וייס ע\"ה הלכה לעולמה בגיל 87",
-    "link": "https://www.bhol.co.il/news/1748417?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T11:10:00Z"
+    "title": "קלוד בבית המדרש: כך הפתיעו תלמידי וולפסון את ראש הישיבה",
+    "link": "https://www.kikar.co.il/haredim/wolfson-yeshiva-ai-claude-shiurim",
+    "time": "2026-12-25T10:22:00Z"
   },
   {
-    "title": "ה-BBC פנה לאו\"ם: \"בכיר בצבא האיראני הכריז עלינו כיעד צבאי\"",
-    "link": "https://www.bhol.co.il/news/1748406?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:53:00Z"
+    "title": "איומי מוות בהיקף חסר תקדים: ה-BBC פונה לאו\"ם בגלל איראן",
+    "link": "https://www.kikar.co.il/world-news/bbc-iran-threats-un-military-target",
+    "time": "2026-12-25T10:14:21Z"
   },
   {
-    "title": "לאן זה יגיע? גל הקור ברוסיה נמשך: 54 מעלות מתחת לאפס",
-    "link": "https://www.bhol.co.il/news/1748415?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:49:00Z"
+    "title": "נער חרדי בן 14 שוב ניסה לחדור לנתב\"ג - אחרי שכבר עלה בעבר למטוס בלי כרטיס",
+    "link": "https://www.kikar.co.il/haredim-news/haredi-teen-ben-gurion-airport-security-breach",
+    "time": "2026-12-25T10:01:58Z"
   },
   {
-    "title": "תאונה חריגה בקולומביה: האופנוע מתנגש בעוצמה בקיר והרוכבים עפים באוויר",
-    "link": "https://www.bhol.co.il/news/1748414?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:45:00Z"
+    "title": "בנק הפועלים יצמצם כ-600 משרות בחסות ה-AI; הוועד מאיים בשביתה",
+    "link": "https://www.kikar.co.il/israel-news/bank-hapoalim-600-jobs-cuts-union-threat",
+    "time": "2026-12-25T09:50:44Z"
   },
   {
-    "title": "ליברמן הורה לתפוס 53 ארנקים דיגיטליים של איראן, חיזבאללה וחמאס",
-    "link": "https://www.bhol.co.il/news/1748405?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:37:00Z"
+    "title": "אליאב נהרג בתאונה; גירסת הנהג החשוד: \"הילדים הפתיעו אותי\"",
+    "link": "https://www.kikar.co.il/news/kiryat-ata-driver-drugs-suspected-eliav",
+    "time": "2026-12-25T09:43:46Z"
   },
   {
-    "title": "לוקסמבורג: פעיל פרו-פלסטיני הטריד קבוצת נערים יהודים; שהשיבו מיד - \"עם ישראל חי\"",
-    "link": "https://www.bhol.co.il/news/1748412?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:28:00Z"
+    "title": "הבעקיטשע הצבעוני והרעשני של האדמו\"ר מטעפליק בבר המצווה לבנו • צפו",
+    "link": "https://www.kikar.co.il/hasidism/teplik-rebbe-son-bar-mitzvah-beit-shemesh",
+    "time": "2026-12-25T09:32:15Z"
   },
   {
-    "title": "ראש ה-CIA התפרץ לעבר בכיר בממשל לעיני 30 עדים – \"אני אשמיד אותך\"",
-    "link": "https://www.bhol.co.il/news/1748411?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:26:00Z"
+    "title": "אכיפה בררנית נגד מפגיני הימין: המשטרה תפעל נגד רעולי פנים - יממה אחרי שהתעלמו מהם בטייבה",
+    "link": "https://www.kikar.co.il/news/police-chief-masked-rioters-protest-enforcement",
+    "time": "2026-12-25T09:01:34Z"
   },
   {
-    "title": "נלכד במבצע מיוחד: כתב אישום נגד סורי שהבריח נשק לחייל צה\"ל",
-    "link": "https://www.bhol.co.il/news/1748408?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:15:00Z"
+    "title": "מסכת תמורה, דף ה' | הדף היומי ב-10 דקות • האזינו",
+    "link": "https://www.kikar.co.il/daf-yomi/daf-yomi-tractate-temurah-page-5",
+    "time": "2026-12-25T09:00:00Z"
   },
   {
-    "title": "הלחץ על איזנקוט מתגבר: אלה המוקשים בדרך לנסיגה מסוריה",
-    "link": "https://www.bhol.co.il/news/1748410?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:14:00Z"
+    "title": "הגר\"ד לנדו בכרמיאל: \"התורה היא הדבר היחיד שמגן עלינו ולא שום דבר אחר\"",
+    "link": "https://www.kikar.co.il/yeshiva-world/rabbi-dov-landau-visit-carmiel-yeshiva",
+    "time": "2026-12-25T08:46:20Z"
   },
   {
-    "title": "חוסל בכיר בחמאס שלקח חלק בחטיפתם של שלושה חיילים",
-    "link": "https://www.bhol.co.il/news/1748403?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:10:00Z"
+    "title": "70 ערים ויישובים, רבבות לומדים: כך נערכים למעמד סיום הש\"ס העולמי בירושלים",
+    "link": "https://www.kikar.co.il/haredim/daf-yomi-siyum-hashas-jerusalem-venue",
+    "time": "2026-12-25T08:23:21Z"
   },
   {
-    "title": "אחרי חסימות הכבישים: המתקפה החריפה על צבא לבנון",
-    "link": "https://www.bhol.co.il/news/1748401?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:10:00Z"
+    "title": "בפרפראות, חרוזים וניגונים; המגיד הנודע הליטאי ריתק את הבחורים החסידים",
+    "link": "https://www.kikar.co.il/yeshiva-world/litvak-maggid-captivates-hasidic-students",
+    "time": "2026-12-25T08:16:01Z"
   },
   {
-    "title": "האם מותר בשבת לסחוט תפוז על סלט פירות?",
-    "link": "https://www.bhol.co.il/news/1748409?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T10:02:00Z"
+    "title": "התנאי הראשון לביטחון בהשם - אהבת הבורא • צפו בחיזוק היומי עם הרב יגאל כהן",
+    "link": "https://www.kikar.co.il/haredim-news/daily-strengthening-rabbi-yigal-cohen-3",
+    "time": "2026-12-25T08:00:00Z"
   },
   {
-    "title": "בצק לחם מטוגן: המוציא או מזונות? ומה הדין בפיצה שספוגה בשמן",
-    "link": "https://www.bhol.co.il/news/1748407?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T09:45:00Z"
+    "title": "בגיל 100 | זקן חסידי גור הרב יצחק זאב לבקוביץ ז\"ל נפטר בצלילות הדעת",
+    "link": "https://www.kikar.co.il/dayan-haamet/gur-hasid-yitzchak-zev-lebkowitz-dies-100",
+    "time": "2026-12-25T07:54:37Z"
   },
   {
-    "title": "פרטים חדשים על המדען שחוסל סמוך לטהרן - פגיעה קשה בגרעין",
-    "link": "https://www.bhol.co.il/news/1748399?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T09:42:00Z"
+    "title": "פלסטינים: יהודים הציתו חמישה רכבים וריססו כתובות גזעניות בשומרון",
+    "link": "https://www.kikar.co.il/israel-news/majdal-bani-fadil-arson-graffiti",
+    "time": "2026-12-25T07:50:04Z"
   },
   {
-    "title": "משטרת הדעות: וואטסאפ חוסמת בזו אחר זו את קבוצות המחאה של הימין",
-    "link": "https://www.bhol.co.il/news/1748404?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T09:20:00Z"
+    "title": "אימה באוויר | טייס המשנה קרס, הקברניט הזעיק עזרה: \"אני לבד\"",
+    "link": "https://www.kikar.co.il/teufa/united-airlines-copilot-incapacitated-boston",
+    "time": "2026-12-25T07:44:40Z"
   },
   {
-    "title": "שרעבי מתחרט על החיבור לליברמן? ״התשובה ברורה״",
-    "link": "https://www.bhol.co.il/news/1748400?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T08:58:00Z"
+    "title": "חיסול משולש במרכז עזה: אלו מחבלי הנוח'בה ומפקדי חמאס שהותקפו מהאוויר",
+    "link": "https://www.kikar.co.il/security-news/idf-shin-bet-eliminate-hamas-terrorists-gaza",
+    "time": "2026-12-25T07:27:32Z"
   },
   {
-    "title": "לראשונה: מונתה מזכ\"לית לאו\"ם בעקבות השיתוק במועצת הביטחון",
-    "link": "https://www.bhol.co.il/news/1748402?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T08:53:00Z"
+    "title": "עיתונאית ייחסה למתנחל איום לשרוף מסגד; זה מה שחשפה המומחית",
+    "link": "https://www.kikar.co.il/israel-news/taibe-mosque-threat-iranian-accent-dispute",
+    "time": "2026-12-25T07:12:52Z"
   },
   {
-    "title": "כוחות הביטחון הרסו את המאחז \"כפר טרפון\" ועצרו שוב את טל ינון דרדיק",
-    "link": "https://www.bhol.co.il/news/1748398?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T08:15:00Z"
+    "title": "פסק מפתיע: מותר לבעל לשקר לאשתו על מחיר המתנה שקנה לה",
+    "link": "https://www.kikar.co.il/629/surprising-ruling-husband-lying-gift-price",
+    "time": "2026-12-25T07:00:00Z"
   },
   {
-    "title": "36 אתרי הגנה אווירית שרדו בסוריה - חשש משיקום בחסות טורקיה",
-    "link": "https://www.bhol.co.il/news/1748397?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T08:13:00Z"
+    "title": "טראמפ מזהיר את איראן: \"הם לא יישארו בסביבה עוד הרבה זמן\"",
+    "link": "https://www.kikar.co.il/world-news/trump-warns-iran-behave-nuclear",
+    "time": "2026-12-25T06:40:26Z"
   },
   {
-    "title": "תמונת מצב מדאיגה: שליש מהישראלים ויתרו על טיפול רפואי בגלל זמני ההמתנה",
-    "link": "https://www.bhol.co.il/news/1748391?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:49:00Z"
+    "title": "תחקיר צה\"ל: כך נהרג תמיר נמרודי הי\"ד - יומיים בלבד אחרי שנחטף בחיים לעזה",
+    "link": "https://www.kikar.co.il/security-news/tamir-nimrodi-idf-probe-airstrike",
+    "time": "2026-12-25T06:19:06Z"
   },
   {
-    "title": "כתב אישום: גבר איים על הקהילה היהודית בשיחה למוקד החירום",
-    "link": "https://www.bhol.co.il/news/1748390?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:48:00Z"
+    "title": "חוק הגיוס לא יעבור במועד שנקבע בהסכם הקואליציוני? הממשלה בוחנת: אישור תקציב לשנה בלבד",
+    "link": "https://www.kikar.co.il/news/israel-draft-law-delay-budget-2027",
+    "time": "2026-12-25T06:15:05Z"
   },
   {
-    "title": "אביו של המשב\"ק מסאטמר: הרה\"ח רבי משה נתן פישר ז\"ל",
-    "link": "https://www.bhol.co.il/news/1748396?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:46:00Z"
+    "title": "איזנקוט משנה מדיניות מול וושינגטון: כך עלתה עזה בשיחה עם ג'פריס ושומר",
+    "link": "https://www.kikar.co.il/political-news/eisenkot-schumer-jeffries-calls",
+    "time": "2026-12-25T06:04:43Z"
   },
   {
-    "title": "לראשונה מאז פרוץ המלחמה: הפסקת אש ליומיים נכנסה לתוקף",
-    "link": "https://www.bhol.co.il/news/1748392?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:46:00Z"
+    "title": "יצא לרכוב ולא שב: בן 12 שרכב על קורקינט נהרג מפגיעת רכב, שלושה חשודים נעצרו",
+    "link": "https://www.kikar.co.il/news/kiryat-ata-child-killed-scooter-accident",
+    "time": "2026-12-25T05:54:52Z"
   },
   {
-    "title": "\"להרוג יהודים\": קבוצת נאו-נאצים מאיימת על בני נוער ומטילה אימה בברלין",
-    "link": "https://www.bhol.co.il/news/1748385?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:46:00Z"
+    "title": "ראש המוסד לשעבר דדי ברנע בווידוי נדיר: \"נכשלנו בענק\"",
+    "link": "https://www.kikar.co.il/israel-news/barnea-interview-doha-gofman-criticism",
+    "time": "2026-12-25T05:47:41Z"
   },
   {
-    "title": "ברקע ההיערכות לשלב ב': פגישה חשאית בין בכיר מצוותו של קושנר להנהגת חמאס",
-    "link": "https://www.bhol.co.il/news/1748393?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:44:00Z"
+    "title": "מזג האוויר מתהפך: אחרי שבת נעימה יחסית - הסערה הבאה כבר בפתח",
+    "link": "https://www.kikar.co.il/news/weather-forecast-shabbat-monday-storm-snow",
+    "time": "2026-12-25T05:18:19Z"
   },
   {
-    "title": "תכננו פיגועים נגד מטרות יהודיות: כ-15 שנות מאסר לאנשי חיזבאללה",
-    "link": "https://www.bhol.co.il/news/1748384?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:43:00Z"
-  },
-  {
-    "title": "המצור הימי חיסל את ייצוא הנפט האיראני, טהרן נאלצת להבריח במשאיות",
-    "link": "https://www.bhol.co.il/news/1748383?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:39:00Z"
-  },
-  {
-    "title": "האביב החורפי מגיע לשיא - ואז המהפך: 21 מעלות ברחבי הארץ, ומתי חוזר הגשם?",
-    "link": "https://www.bhol.co.il/news/1748382?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:33:00Z"
-  },
-  {
-    "title": "כמו בבית המקדש: מסיבת חומש מרגשת ב'ברכת מרדכי' באחיסמך | גלריה",
-    "link": "https://www.bhol.co.il/news/1748395?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:30:00Z"
-  },
-  {
-    "title": "כבוד התורה: הרבי מסאדיגורה חילק תעודות הצטיינות לבחורי הישיבה | צפו",
-    "link": "https://www.bhol.co.il/news/1748394?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:26:00Z"
-  },
-  {
-    "title": "לוינסון \"התפוצץ\" על מיכאל שמש, התגובה הותירה אותו ללא מילים",
-    "link": "https://www.bhol.co.il/news/1748387?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T07:00:00Z"
-  },
-  {
-    "title": "טראמפ בוחן חיסול או לכידה של בכירי המשטר בקובה ותקיפת כטב\"מים",
-    "link": "https://www.bhol.co.il/news/1748389?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T06:45:00Z"
-  },
-  {
-    "title": "בעקבות פגישת איזנקוט-טראמפ: הוקם ערוץ אסטרטגי ייעודי בנושא איראן בהובלת ראש המל\"ל",
-    "link": "https://www.bhol.co.il/news/1748388?utm_source=&utm_medium=ticker&utm_campaign=outer_ticker",
-    "time": "2026-12-24T06:44:00Z"
-  },
-  {
-    "title": "חבר המשלחת הקטרית החליק במדרגות המטוס בארביל",
-    "link": "https://hm-news.co.il/680703/",
-    "time": "2026-12-24T22:15:44Z"
-  },
-  {
-    "title": "פלפלים קלויים ובטטה מקורמלת: סלט צבעוני ברוטב שום, דבש ולימון",
-    "link": "https://hm-news.co.il/680709/",
-    "time": "2026-12-24T22:02:54Z"
-  },
-  {
-    "title": "חמישה נפצעו בתאונה בקרית אתא, שניים במצב אנוש",
-    "link": "https://hm-news.co.il/680714/",
-    "time": "2026-12-24T21:35:00Z"
-  },
-  {
-    "title": "דרמה בלאס וגאס: כנף המטוס כמעט נגעה במסלול",
-    "link": "https://hm-news.co.il/680693/",
-    "time": "2026-12-24T21:24:44Z"
-  },
-  {
-    "title": "הדמוקרטים במסע לחץ על איזנקוט",
-    "link": "https://hm-news.co.il/680708/",
-    "time": "2026-12-24T21:15:00Z"
-  },
-  {
-    "title": "איצקוביץ': הקמפיין נגד מגל, הדד ליין של הבכיר והדואט של ברים",
-    "link": "https://hm-news.co.il/680541/",
-    "time": "2026-12-24T21:02:27Z"
-  },
-  {
-    "title": "הליכוד לליברמן: \"בזכותך טיבי חוגג\"",
-    "link": "https://hm-news.co.il/680698/",
-    "time": "2026-12-24T20:54:00Z"
-  },
-  {
-    "title": "זיני מעכב מעצרים מנהליים נגד קיצונים יהודים",
-    "link": "https://hm-news.co.il/680683/",
-    "time": "2026-12-24T20:25:00Z"
-  },
-  {
-    "title": "יד או שתיים? המחלוקת המפתיעה שמאחורי ברכת הבנים | הרב ליאור כהן",
-    "link": "https://hm-news.co.il/680659/",
-    "time": "2026-12-24T20:13:51Z"
-  },
-  {
-    "title": "סיגר בשר מפורק בתנור: מנה ראשונה פריכה שלא תרצו לוותר",
-    "link": "https://hm-news.co.il/680656/",
-    "time": "2026-12-24T20:05:59Z"
+    "title": "הדף היומי: מס' תמורה דפים ה'-ו' יום שישי ט\"ו בטבת",
+    "link": "https://www.kikar.co.il/daf-yomi/daf-yomi-temurah-pages-5-6",
+    "time": "2026-12-25T05:00:00Z"
   },
   {
     "title": "בלי כריזמה: מה הופך כל הורה למחנך גדול דווקא ברגע שבו הקול עולה",
@@ -640,199 +780,224 @@
     "time": "2026-12-24T17:08:25Z"
   },
   {
-    "title": "הקרב של 'דגל התורה' מול ינון מגל, הוויתורים הצפויים בגיוס והמבוכה של איזנקוט | פאנל אולפן ליל שישי",
-    "link": "https://www.kikar.co.il/friday-night-studio/degel-hatorah-fights-yinon-magal-draft-debate",
-    "time": "2026-12-24T17:00:00Z"
+    "title": "בן גביר למפכ\"ל: \"דין טייבה כדין תל אביב, החוק חייב להיות שווה לכולם\"",
+    "link": "https://www.jdn.co.il/news/2794195/",
+    "time": "2026-12-25T11:18:19Z"
   },
   {
-    "title": "עקץ את האנגלית של איזנקוט ותקף קשות את יאיר גולן | הצהרת נתניהו",
-    "link": "https://www.kikar.co.il/news/netanyahu-attacks-golan-press-conference",
-    "time": "2026-12-24T16:55:25Z"
+    "title": "שמחת השבע ברכות לנכד האדמו\"ר מויז'ניץ",
+    "link": "https://www.jdn.co.il/flashes/2793210/",
+    "time": "2026-12-25T11:02:43Z"
   },
   {
-    "title": "אליסף פרץ מגיב לדבריו של אחמד טיבי: \"הפעם המפתחות נשארים אצלנו\"",
-    "link": "https://www.kikar.co.il/political-news/elisaf-peretz-responds-tibi-baalei-habayit",
-    "time": "2026-12-24T16:48:08Z"
+    "title": "ט\"ו שנים לפטירת הצדיק רבי בן ציון פרץ זצ\"ל",
+    "link": "https://www.jdn.co.il/flashes/2793260/",
+    "time": "2026-12-25T10:59:24Z"
   },
   {
-    "title": "הגר״ד לנדו לח״כי דגל על ההפגנות ליד בתיהם: \"אל תיפול רוחכם מהמחבלים\"",
-    "link": "https://www.kikar.co.il/haredim/rabbi-landau-slams-right-wing-protesters",
-    "time": "2026-12-24T16:15:55Z"
+    "title": "שמחת בר מצווה לנכד האדמו\"ר מוהרשצ\"א מקרלין לעלוב זצ\"ל",
+    "link": "https://www.jdn.co.il/flashes/2793282/",
+    "time": "2026-12-25T10:57:51Z"
   },
   {
-    "title": "רומן גופמן: \"אנחנו מוכנים ורוצים להילחם\" | איזנקוט: \"אתה לא משתנה\"",
-    "link": "https://www.kikar.co.il/security-news/eizenkot-mossad-visit-gafman",
-    "time": "2026-12-24T16:06:27Z"
+    "title": "פנינים לפרשת השבוע • הרב יוסף חיים אוהב ציון • צפו",
+    "link": "https://www.jdn.co.il/beit_hamidrash/2794188/",
+    "time": "2026-12-25T10:55:21Z"
   },
   {
-    "title": "האדמו\"ר ששיחד עם סוכריה | 'זופניק בכיכר' עם כל התמונות, הנייעס והחשיפות של השבוע",
-    "link": "https://www.kikar.co.il/zupnik/joseph-reveals-identity-to-brothers",
-    "time": "2026-12-24T15:45:50Z"
+    "title": "לייזר ברוק מגיש: 'רזא דשבת' יצירתו הגדולה של החזן פינצ'יק בביצוע חי",
+    "link": "https://www.jdn.co.il/music/2794196/",
+    "time": "2026-12-25T10:54:47Z"
   },
   {
-    "title": "״לא מוות לערבים״: נתניהו פונה בסרטון למפגיני הימין לקראת מוצ״ש",
-    "link": "https://www.kikar.co.il/israel-news/netanyahu-calls-protest-against-violence",
-    "time": "2026-12-24T15:45:11Z"
+    "title": "בעקבות ההתפרעויות: המפכ\"ל הורה לגבש כלי אכיפה נגד רעולי פנים",
+    "link": "https://www.jdn.co.il/news/2794194/",
+    "time": "2026-12-25T10:50:54Z"
   },
   {
-    "title": "היחסים החמים עם המדינה המוסלמית: הרב הראשי והנשיא בירכו את הנשיא ליום הולדתו",
-    "link": "https://www.kikar.co.il/news/israel-azerbaijan-aliyev-birthday-greetings",
-    "time": "2026-12-24T15:40:51Z"
+    "title": "תאונה קטלנית סמוך לקריית גת: אישה נהרגה מפגיעת רכבת",
+    "link": "https://www.jdn.co.il/news/2794181/",
+    "time": "2026-12-25T10:44:29Z"
   },
   {
-    "title": "17 שנה בכלא על ריגול לאיראן | והאנשים שאסור להם לנהוג",
-    "link": "https://www.kikar.co.il/ayom-bakikar/golan-police-spokesman-doron-dismissal",
-    "time": "2026-12-24T15:20:05Z"
+    "title": "המנקה מרחובות הפתיע את המתפללים - איש לא ידע שהוא יהודי",
+    "link": "https://www.kore.co.il/viewArticle/228623",
+    "time": "2026-12-25T11:01:00Z"
   },
   {
-    "title": "11 שניות להתנגשות קטלנית: הטסלה זיהתה משאית - והמשיכה לדהור",
-    "link": "https://www.kikar.co.il/world-news/tesla-autopilot-fatal-crash-lawsuit-illinois",
-    "time": "2026-12-24T15:15:06Z"
+    "title": "אביו של העיתונאי מוחמד מג'אדלה: \"בחמאס יש גם צדיקים\"",
+    "link": "https://www.kore.co.il/viewArticle/228625",
+    "time": "2026-12-25T11:00:00Z"
   },
   {
-    "title": "אחרי השיחה עם טראמפ: איזנקוט הזמין את נתניהו ל״פגישת עדכון״",
-    "link": "https://www.kikar.co.il/israel-news/eisenkot-invites-netanyahu-update-meeting",
-    "time": "2026-12-24T15:14:12Z"
+    "title": "הישראלי שעומד מאחורי כפתור \"אני לא רובוט\" רוצה להפוך את השיטה",
+    "link": "https://www.kore.co.il/viewArticle/228624",
+    "time": "2026-12-25T10:53:00Z"
   },
   {
-    "title": "חדשנות: כך \"סקיי-דייב\" של ChatGPT הופך את המחשב לשיחה חיה",
-    "link": "https://www.kikar.co.il/davar-rishon/chatgpt-skydive-feature-turns-pc-into-live-chat",
-    "time": "2026-12-24T15:10:41Z"
+    "title": "לעיני המצלמות: שוטר דרס מפגין שישב על הכביש בירושלים | צפו",
+    "link": "https://www.kore.co.il/viewArticle/228622",
+    "time": "2026-12-25T10:40:00Z"
   },
   {
-    "title": "גן הזוועות: נחשפה מעורבותה של חשודה נוספת בהתעללות בפעוטות",
-    "link": "https://www.kikar.co.il/israel-news/ariel-kindergarten-abuse-new-suspect",
-    "time": "2026-12-24T15:09:41Z"
+    "title": "הרבי מאמריקה ישבות עם חסידיו במירון | כל אירועי וזמני שבת חזק",
+    "link": "https://www.kore.co.il/viewArticle/228614",
+    "time": "2026-12-25T10:22:00Z"
   },
   {
-    "title": "השב\"כ מזהיר: איראן מנסה להצית אלימות בהפגנות נגד הממשלה",
-    "link": "https://www.kikar.co.il/news/shin-bet-iran-incitement-protests",
-    "time": "2026-12-24T15:01:53Z"
+    "title": "זעקה של געגוע לגאולה: הראל טל משיק את ״חננו השם״",
+    "link": "https://www.kore.co.il/viewArticle/228617",
+    "time": "2026-12-25T10:19:00Z"
   },
   {
-    "title": "בן גביר בדרישה מגלי בהרב מיארה: עצרי את המהלך של יאיר גולן",
-    "link": "https://www.kikar.co.il/laws/ben-gvir-demands-baharav-miara-stop-yair-golan",
-    "time": "2026-12-24T15:00:20Z"
+    "title": "איזנקוט ונתניהו נפגשו לראשונה מאז החפיפה - בנוכחות המזכיר הצבאי",
+    "link": "https://www.kore.co.il/viewArticle/228615",
+    "time": "2026-12-25T10:13:00Z"
   },
   {
-    "title": "אלכוהול נשפך כמים | כך ציינו את הילולת הצדיק מרעננה",
-    "link": "https://www.kikar.co.il/haredim-news/rananna-tzadik-hillula-celebration",
-    "time": "2026-12-24T14:46:22Z"
+    "title": "שוב זה קורה: נער ניסה להתגנב למטוס - ונתפס",
+    "link": "https://www.kore.co.il/viewArticle/228618",
+    "time": "2026-12-25T09:58:00Z"
   },
   {
-    "title": "הצית את המאבטח בלהבות: המעשה האכזרי שנתפס במצלמות",
-    "link": "https://www.kikar.co.il/world-news/security-guard-set-on-fire-caught-camera",
-    "time": "2026-12-24T14:42:53Z"
+    "title": "דבר תורה לפרשת ויחי, הרב ינון אמרוסי שליט\"א",
+    "link": "https://www.kore.co.il/viewArticle/228619",
+    "time": "2026-12-25T09:51:00Z"
   },
   {
-    "title": "האדמו\"רים כיבדו את המסיימים: סיום מסכת נדה בכולל \"תורת יוסף\" בביתר עילית",
-    "link": "https://www.kikar.co.il/haredim-news/grand-rabbis-honor-siyum-betar-illit",
-    "time": "2026-12-24T14:34:54Z"
+    "title": "תעלומת הסיוע האמריקני: איזנקוט דורש לברר מה סיכם נתניהו עם טראמפ",
+    "link": "https://www.kore.co.il/viewArticle/228611",
+    "time": "2026-12-25T09:23:00Z"
   },
   {
-    "title": "צרחות אימה במטוס: אנשי הצוות נאבקו בשריפה משתוללת",
-    "link": "https://www.kikar.co.il/world-news/plane-fire-crew-battles-blaze",
-    "time": "2026-12-24T14:28:08Z"
+    "title": "מתכון ללחוח תימני אורגינל - רך, אוורירי ומלא בחורים",
+    "link": "https://www.kore.co.il/viewArticle/228613",
+    "time": "2026-12-25T09:16:00Z"
   },
   {
-    "title": "פרוש יוצא למתקפה חריפה נגד ינון מגל: \"לא אתה שלחת אותי לכנסת\"",
-    "link": "https://www.kikar.co.il/haredim/deri-slams-yinon-magal-knesset",
-    "time": "2026-12-24T14:27:53Z"
+    "title": "ראש ממשלת עיראק שנאבק באיראנים חושף: \"מתכננים להתנקש בי\"",
+    "link": "https://www.kore.co.il/viewArticle/228626",
+    "time": "2026-12-25T09:15:00Z"
   },
   {
-    "title": "20 שנה של פריחה: ישיבת \"רמת אשכול\" חנכה את הבניין החדש וכינסה את בוגריה",
-    "link": "https://www.kikar.co.il/yeshiva-world/ramat-eshkol-yeshiva-marks-20-years-new-building",
-    "time": "2026-12-24T14:26:14Z"
+    "title": "הסימנים המחשידים: האיראנים הפיצו קריאה להפגנה פיקטיבית בטייבה?",
+    "link": "https://www.kore.co.il/viewArticle/228616",
+    "time": "2026-12-25T09:13:00Z"
   },
   {
-    "title": "ממשיך דרכו של רבי נחמן: בקהילת \"קרן אור\" ציינו את הילולת מפיץ המעיינות",
-    "link": "https://www.kikar.co.il/hasidism/kehilat-keren-or-marks-hilula",
-    "time": "2026-12-24T14:22:29Z"
+    "title": "לקראת המחאה השלישית ברציפות: חסימות ענק בתל אביב",
+    "link": "https://www.kore.co.il/viewArticle/228620",
+    "time": "2026-12-25T08:50:00Z"
   },
   {
-    "title": "ארבע שנים לנס הגדול | הגרי\"מ שכטר ומשפחתו הודו לבורא עולם",
-    "link": "https://www.kikar.co.il/hasidism/great-miracle-four-years-rabbi-schechter-family",
-    "time": "2026-12-24T14:15:37Z"
+    "title": "זקן חסידי גור איננו: הרה\"ח ר' יצחק לבקוביץ ז\"ל נפטר בגיל 100",
+    "link": "https://www.kore.co.il/viewArticle/228610",
+    "time": "2026-12-25T08:39:00Z"
   },
   {
-    "title": "הרב שלמה זביחי בפינה בפרסית על 'ויחי'",
-    "link": "https://www.kikar.co.il/parshas/rabbi-shlomo-zevichi-persian-vayechi-segment",
-    "time": "2026-12-24T14:08:15Z"
+    "title": "בכיר במטכ\"ל: הנחיית נתניהו להיערך לתקיפה באיראן הייתה \"מופקרת\"",
+    "link": "https://www.kore.co.il/viewArticle/228612",
+    "time": "2026-12-25T08:34:00Z"
   },
   {
-    "title": "\"אתם נבחרתם על ידי בורא עולם\": הגר\"ד לנדו חיזק הורים לילדים על הרצף",
-    "link": "https://www.kikar.co.il/haredim-news/kobi",
-    "time": "2026-12-24T14:07:18Z"
+    "title": "דרעי בנאום מיוחד על שטארק ובעלזא: “תהיה שטארק ותמשיך את המסורת”",
+    "link": "https://www.kore.co.il/viewArticle/228608",
+    "time": "2026-12-25T08:14:00Z"
   },
   {
-    "title": "הצוואה שהשאיר הבן הלוחם: הזמרת יהודית מנצור, אמו של אור הי\"ד, בפרק המלא של 'מדברות בכיכר'",
-    "link": "https://www.kikar.co.il/medabrot-kikar/yehudit-mansour-medaberot-bekikar-podcast",
-    "time": "2026-12-24T14:03:52Z"
+    "title": "תתחילו להקשיב באמת! איך עושים את זה נכון?",
+    "link": "https://www.kore.co.il/viewArticle/228621",
+    "time": "2026-12-25T08:13:00Z"
   },
   {
-    "title": "השייח' הקיצוני זועם על יאיר גולן: \"בן גביר פורץ לאל־אקצא מהדלת, גולן מהחלון\"",
-    "link": "https://www.kikar.co.il/news/radical-sheikh-slams-golan-al-aqsa-remarks",
-    "time": "2026-12-24T14:01:46Z"
+    "title": "שלושה ימים להבין, שלושה ימים להיגמל: המנהג ההודי שהצליח לבלבל את כרמלי",
+    "link": "https://www.kore.co.il/viewArticle/228627",
+    "time": "2026-12-25T07:49:00Z"
   },
   {
-    "title": "דובר המשטרה משיב אש ליאיר גולן – ומבהיר כי אינו מתכוון לעזוב",
-    "link": "https://www.kikar.co.il/news/police-spokesman-responds-yair-golan",
-    "time": "2026-12-24T13:49:17Z"
+    "title": "קל פשוט ומהיר: מתכון לחיתוכיות תפוצ'יפס שוקולד ולוטוס נדירות",
+    "link": "https://www.kore.co.il/viewArticle/228609",
+    "time": "2026-12-25T07:34:00Z"
   },
   {
-    "title": "תקדים בבית הדין הרבני הגדול: הדירה נרשמה רק על שמה, הבעל יקבל חצי",
-    "link": "https://www.kikar.co.il/law-and-order/rabbinical-court-husband-gets-half-apartment",
-    "time": "2026-12-24T13:48:11Z"
+    "title": "חוסלו מחבלים שפלשו לישראל בשבעה באוקטובר",
+    "link": "https://www.kore.co.il/viewArticle/228603",
+    "time": "2026-12-25T07:29:00Z"
   },
   {
-    "title": "הישג ענק: עשרות מיליונים אושרו לרשויות החרדיות ולמוסדות התורה בועדת הכספים | הפירוט המלא",
-    "link": "https://www.kikar.co.il/news/finance-committee-approves-funds-haredi",
-    "time": "2026-12-24T13:34:03Z"
+    "title": "שלג כבד השבית את סיאטל: 350,000 איש ללא חשמל, נמל התעופה נסגר",
+    "link": "https://www.kore.co.il/viewArticle/228604",
+    "time": "2026-12-25T07:21:00Z"
   },
   {
-    "title": "417 עמודים: המסמך שחושף את הטרור הרצחני של חמאס בשביעי לאוקטובר",
-    "link": "https://www.kikar.co.il/news/hamas-beit-hanoun-commander-book-october-7",
-    "time": "2026-12-24T13:31:52Z"
+    "title": "בסבירות גבוהה: סמ\"ר תמיר נמרודי נהרג מתקיפת צה\"ל בעזה",
+    "link": "https://www.kore.co.il/viewArticle/228598",
+    "time": "2026-12-25T06:16:00Z"
   },
   {
-    "title": "וַיְהִי בֹקֶר יוֹם שִׁשִּׁי • כותרות העיתונים – ט\"ו בטבת ה'תשפ\"ז",
-    "link": "https://www.jdn.co.il/j_world/2794070/",
-    "time": "2026-12-25T02:21:25Z"
+    "title": "הסוכן הכפול של חמאס שהונה את שב\"כ והוביל לוחמים למלכודות מוות",
+    "link": "https://www.kore.co.il/viewArticle/228599",
+    "time": "2026-12-25T06:08:00Z"
   },
   {
-    "title": "שִׂישׂוּ וְשִׂמְחוּ • הכנסת ספר תורה לביהמ\"ד 'ויואל משה' בבני ברק",
-    "link": "https://www.jdn.co.il/gallery/2793803/",
-    "time": "2026-12-24T23:47:49Z"
+    "title": "הרי אשפה, חסימות וכרזות בגידה: כך מנסה חיזבאללה להכניע את ממשלת לבנון",
+    "link": "https://www.kore.co.il/viewArticle/228595",
+    "time": "2026-12-25T05:55:00Z"
   },
   {
-    "title": "שמחת הבר מצווה לנין האדמו״רים מנדבורנא צפת ומישקולץ",
-    "link": "https://www.jdn.co.il/gallery/2793806/",
-    "time": "2026-12-24T23:47:25Z"
+    "title": "טרגדיה בתאונת הקורקינטים: נקבע מותו של הנער בן ה-12",
+    "link": "https://www.kore.co.il/viewArticle/228590",
+    "time": "2026-12-25T05:53:00Z"
   },
   {
-    "title": "הרה״צ רבי יוסף בידרמן מלעלוב בסעודת ההילולא בבית הנגיד מלייקווד",
-    "link": "https://www.jdn.co.il/gallery/2793807/",
-    "time": "2026-12-24T23:47:14Z"
+    "title": "פרשת ויחי תשפ\"ז: כניסת שבת, צאת שבת וזמני הדלקת נרות",
+    "link": "https://www.kore.co.il/viewArticle/55058",
+    "time": "2026-12-25T05:52:00Z"
   },
   {
-    "title": "לקראת ימי השובבי״ם: המשפיע הרה\"צ רבי אלימלך בידרמן בדרשת הכנה באשדוד",
-    "link": "https://www.jdn.co.il/gallery/2793802/",
-    "time": "2026-12-24T23:47:02Z"
+    "title": "שגריר סין בישראל בפורום סגור: מוכנים להשתתף בשיקום עזה - זה התנאי",
+    "link": "https://www.kore.co.il/viewArticle/228597",
+    "time": "2026-12-25T05:49:00Z"
   },
   {
-    "title": "הגה״צ רבי חיים יוסף בידרמן בשולה\"ט לכבוד הילולת הרה\"ק ר' משה מלעלוב",
-    "link": "https://www.jdn.co.il/gallery/2793801/",
-    "time": "2026-12-24T23:43:16Z"
+    "title": "אזעקות ומשגרי רקטות: כך מתכוננת קובה להסלמה אמריקנית",
+    "link": "https://www.kore.co.il/viewArticle/228596",
+    "time": "2026-12-25T05:39:00Z"
   },
   {
-    "title": "הכנסת ספר תורה לביהמ\"ד בעלזא בירושלים",
-    "link": "https://www.jdn.co.il/gallery/2793800/",
-    "time": "2026-12-24T23:33:08Z"
+    "title": "חצי מיליון מרגלים ואיומים בחו\"ל: כך מדכאת איראן את המרד מבית",
+    "link": "https://www.kore.co.il/viewArticle/228594",
+    "time": "2026-12-25T05:38:00Z"
   },
   {
-    "title": "״התורה היא הדבר היחיד שמגן עלינו״ • מרן הגר״ד לנדו במסע חיזוק בכרמיאל",
-    "link": "https://www.jdn.co.il/gallery/2793705/",
-    "time": "2026-12-24T22:19:12Z"
+    "title": "איזנקוט שוחח עם בכירי המפלגה הדמוקרטית - ומחזיר את העיקרון העל-מפלגתי",
+    "link": "https://www.kore.co.il/viewArticle/228600",
+    "time": "2026-12-25T05:36:00Z"
+  },
+  {
+    "title": "ברנע חושף את הסודות: העימות עם גלנט, הגיבוי מנתניהו והמתקפה על יורשו",
+    "link": "https://www.kore.co.il/viewArticle/228601",
+    "time": "2026-12-25T05:33:00Z"
+  },
+  {
+    "title": "פרצת אבטחה באנדרואיד: כך הודעה נכנסת עלולה לסכן את המכשיר שלכם",
+    "link": "https://www.kore.co.il/viewArticle/228602",
+    "time": "2026-12-25T05:28:00Z"
+  },
+  {
+    "title": "הקיץ חזר לביקור קצר? הרגע המדויק שבו הגשם, הרעמים והשלג נוחתים בישראל",
+    "link": "https://www.kore.co.il/viewArticle/228591",
+    "time": "2026-12-25T05:27:00Z"
+  },
+  {
+    "title": "שימו לב: וואטסאפ משנה את ההצפנה של השיחות שלכם",
+    "link": "https://www.kore.co.il/viewArticle/228593",
+    "time": "2026-12-25T05:25:00Z"
+  },
+  {
+    "title": "לאחר שלוש שנות לחימה: צה\"ל מדלל כוחות ברצועה",
+    "link": "https://www.kore.co.il/viewArticle/228592",
+    "time": "2026-12-25T05:23:00Z"
   },
   {
     "title": "המכשול הוסר: כהנים שבים לטוס עם 'אל על' מנמל התעופה JFK לישראל",
@@ -848,6 +1013,21 @@
     "title": "אבל בבורו פארק: הרבנית מרת לאה שפיצר ע\"ה, אלמנת רבה של 'אור חיים'",
     "link": "https://www.kore.co.il/viewArticle/228587",
     "time": "2026-12-24T22:59:00Z"
+  },
+  {
+    "title": "אסון שיטפונות בבירת קונגו: לפחות 80 הרוגים הלילה, 12 נעדרים",
+    "link": "https://www.kore.co.il/viewArticle/228605",
+    "time": "2026-12-24T22:03:00Z"
+  },
+  {
+    "title": "אסון באתר בנייה בטקסס: 3 הרוגים ופצועים בקריסת מחסן",
+    "link": "https://www.kore.co.il/viewArticle/228606",
+    "time": "2026-12-24T21:59:00Z"
+  },
+  {
+    "title": "נחיתה מביכה: חבר המשלחת הקטארית נפל במדרגות המטוס",
+    "link": "https://www.kore.co.il/viewArticle/228607",
+    "time": "2026-12-24T21:57:00Z"
   },
   {
     "title": "תושב עכו נעצר בחשד שאיים על ח\"כ יונתן שלו ובני משפחתו",
@@ -1030,224 +1210,44 @@
     "time": "2026-12-24T12:18:00Z"
   },
   {
-    "title": "השר גולן מתעקש להדיח את דובר המשטרה - בן גביר מאיים בבג״ץ",
-    "link": "https://www.kore.co.il/viewArticle/228537",
-    "time": "2026-12-24T11:35:00Z"
+    "title": "טראמפ: \"אם איראן לא תתנהג יפה היא לא תהיה כאן בקרוב\"",
+    "link": "https://www.hidabroot.org/article/1231132",
+    "time": "2026-12-25T09:56:00Z"
   },
   {
-    "title": "דרישה נחרצת משרת המורשת: \"בטלי מיידית את חילול השבת\"",
-    "link": "https://www.kore.co.il/viewArticle/228540",
-    "time": "2026-12-24T11:23:00Z"
+    "title": "המפכ\"ל: \"לקדם כלים לאכיפה פלילית נגד מתפרעים רעולי פנים בהפגנות\"",
+    "link": "https://www.hidabroot.org/article/1231131",
+    "time": "2026-12-25T09:30:00Z"
   },
   {
-    "title": "קרא להשמיד את ישראל: בכיר ברשות הפלסטינית נעצר",
-    "link": "https://www.kore.co.il/viewArticle/228541",
-    "time": "2026-12-24T11:15:00Z"
+    "title": "איראן מתריסה: \"הציונים חותרים להשתלט על ארה\"ב\"",
+    "link": "https://www.hidabroot.org/article/1231130",
+    "time": "2026-12-25T09:11:00Z"
   },
   {
-    "title": "נשארים קרוב לבית: פרויקט הבוטיק ״פריים 28״ בביתר עילית יוצא לשיווק",
-    "link": "https://www.kore.co.il/viewArticle/228539",
-    "time": "2026-12-24T11:10:00Z"
+    "title": "תקיפה בעזה: חוסלו מחבלים שפשטו לעוטף בשביעי באוקטובר",
+    "link": "https://www.hidabroot.org/article/1231129",
+    "time": "2026-12-25T08:23:00Z"
   },
   {
-    "title": "תיעד את מטה המוסד: הפרקליטות תדרוש 17 שנות מאסר לנאשם בריגול",
-    "link": "https://www.kore.co.il/viewArticle/228536",
-    "time": "2026-12-24T10:55:00Z"
+    "title": "תחקיר צה\"ל: \"בסבירות גבוהה סמ\"ר תמיר נמרודי נהרג בעזה מאש כוחותינו\"",
+    "link": "https://www.hidabroot.org/article/1231128",
+    "time": "2026-12-25T08:15:00Z"
   },
   {
-    "title": "\"כבר מכרנו 507 דירות\": הפרויקט שהפתיע את המשקיעים הגדולים",
-    "link": "https://www.kore.co.il/viewArticle/228538",
-    "time": "2026-12-24T10:41:00Z"
+    "title": "הכלב שקע בלגונה הקפואה - השוטר קפץ למים והציל אותו",
+    "link": "https://www.hidabroot.org/article/1231031",
+    "time": "2026-12-25T07:52:00Z"
   },
   {
-    "title": "אהל שרה ערכו כנס מיוחד להורי התלמידים: עידן חדש של עצמאות לבני נוער עם מוגבלות",
-    "link": "https://www.kore.co.il/viewArticle/228547",
-    "time": "2026-12-24T10:29:00Z"
+    "title": "הדף היומי: מסכת תמורה דף ה'",
+    "link": "https://www.hidabroot.org/article/1231070",
+    "time": "2026-12-25T06:30:00Z"
   },
   {
-    "title": "הגר\"י אייכנשטיין: \"מי שעוזר לו ודאי יתברך בכל הברכות\"",
-    "link": "https://www.kore.co.il/viewArticle/228545",
-    "time": "2026-12-24T10:29:00Z"
-  },
-  {
-    "title": "סכנה לציבור: הפקחים חשפו - זה מה שהוסתר מאחורי הכלים החד-פעמיים",
-    "link": "https://www.kore.co.il/viewArticle/228533",
-    "time": "2026-12-24T10:16:00Z"
-  },
-  {
-    "title": "מפקד האוגדה התייצב בבג\"ץ: \"אני מתבייש, אנחנו נכשלים\"",
-    "link": "https://www.kore.co.il/viewArticle/228534",
-    "time": "2026-12-24T10:15:00Z"
-  },
-  {
-    "title": "בדרך למטוסי חמקן: טורקיה החלה לוותר על מערכת ה-S-400 הרוסית",
-    "link": "https://www.kore.co.il/viewArticle/228546",
-    "time": "2026-12-24T10:12:00Z"
-  },
-  {
-    "title": "עוד התייקרות בעגלת הקניות: מחירי הגבינה הצהובה עולים - זה המחיר שתשלמו",
-    "link": "https://www.kore.co.il/viewArticle/228532",
-    "time": "2026-12-24T10:12:00Z"
-  },
-  {
-    "title": "כוחות הביטחון התערבו: יהודייה ישראלית נכנסה לחברון וחולצה",
-    "link": "https://www.kore.co.il/viewArticle/228530",
-    "time": "2026-12-24T10:11:00Z"
-  },
-  {
-    "title": "המהלך לסגירת ערוץ 14? הפנייה של השרה לרשות השנייה",
-    "link": "https://www.kore.co.il/viewArticle/228522",
-    "time": "2026-12-24T09:31:00Z"
-  },
-  {
-    "title": "ברוקלין: נהג שנסע בפראות התנגש במספר כלי רכב ונעצר",
-    "link": "https://www.kore.co.il/viewArticle/228549",
-    "time": "2026-12-24T09:24:00Z"
-  },
-  {
-    "title": "אוד מוצל מאש: מרת אסתר בילא וייס ע\"ה הלכה לעולמה בגיל 87",
-    "link": "https://www.kore.co.il/viewArticle/228521",
-    "time": "2026-12-24T09:15:00Z"
-  },
-  {
-    "title": "ה-BBC פנה לאו\"ם: \"בכיר בצבא האיראני הכריז עלינו כיעד צבאי\"",
-    "link": "https://www.kore.co.il/viewArticle/228550",
-    "time": "2026-12-24T08:58:00Z"
-  },
-  {
-    "title": "ליברמן הורה לתפוס 53 ארנקים דיגיטליים של ארגוני טרור",
-    "link": "https://www.kore.co.il/viewArticle/228524",
-    "time": "2026-12-24T08:42:00Z"
-  },
-  {
-    "title": "לוקסמבורג: פעיל פרו-פלסטיני הטריד קבוצת נערים יהודים; שהשיבו מיד - \"עם ישראל חי\"",
-    "link": "https://www.kore.co.il/viewArticle/228552",
-    "time": "2026-12-24T08:33:00Z"
-  },
-  {
-    "title": "ראש ה-CIA התפרץ לעבר בכיר בממשל לעיני 30 עדים – \"אני אשמיד אותך\"",
-    "link": "https://www.kore.co.il/viewArticle/228519",
-    "time": "2026-12-24T08:31:00Z"
-  },
-  {
-    "title": "נלכד במבצע מיוחד: כתב אישום נגד סורי שהבריח נשק לחייל צה\"ל",
-    "link": "https://www.kore.co.il/viewArticle/228523",
-    "time": "2026-12-24T08:20:00Z"
-  },
-  {
-    "title": "הלחץ על איזנקוט מתגבר: אלה המוקשים בדרך לנסיגה מסוריה",
-    "link": "https://www.kore.co.il/viewArticle/228518",
-    "time": "2026-12-24T08:19:00Z"
-  },
-  {
-    "title": "אחרי חסימות הכבישים: המתקפה החריפה על צבא לבנון",
-    "link": "https://www.kore.co.il/viewArticle/228520",
-    "time": "2026-12-24T08:15:00Z"
-  },
-  {
-    "title": "חוסל בכיר בחמאס שלקח חלק בחטיפתם של שלושה חיילים",
-    "link": "https://www.kore.co.il/viewArticle/228517",
-    "time": "2026-12-24T08:15:00Z"
-  },
-  {
-    "title": "בצק לחם מטוגן: המוציא או מזונות? ומה הדין בפיצה שספוגה בשמן",
-    "link": "https://www.kore.co.il/viewArticle/228528",
-    "time": "2026-12-24T07:50:00Z"
-  },
-  {
-    "title": "פרטים חדשים על המדען שחוסל סמוך לטהרן - פגיעה קשה בגרעין",
-    "link": "https://www.kore.co.il/viewArticle/228526",
-    "time": "2026-12-24T07:47:00Z"
-  },
-  {
-    "title": "משטרת הדעות: וואטסאפ חוסמת את קבוצות המחאה של הימין",
-    "link": "https://www.kore.co.il/viewArticle/228527",
-    "time": "2026-12-24T07:25:00Z"
-  },
-  {
-    "title": "שרעבי מתחרט על החיבור לליברמן? ״התשובה ברורה״",
-    "link": "https://www.kore.co.il/viewArticle/228525",
-    "time": "2026-12-24T07:03:00Z"
-  },
-  {
-    "title": "לראשונה: מונתה מזכ\"לית לאו\"ם בעקבות השיתוק במועצת הביטחון",
-    "link": "https://www.kore.co.il/viewArticle/228531",
-    "time": "2026-12-24T06:58:00Z"
-  },
-  {
-    "title": "36 אתרי הגנה אווירית שרדו בסוריה - חשש משיקום בחסות טורקיה",
-    "link": "https://www.kore.co.il/viewArticle/228509",
-    "time": "2026-12-24T06:18:00Z"
-  },
-  {
-    "title": "תמונת מצב מדאיגה: שליש מהישראלים ויתרו על טיפול רפואי בגלל זמני ההמתנה",
-    "link": "https://www.kore.co.il/viewArticle/228508",
-    "time": "2026-12-24T05:54:00Z"
-  },
-  {
-    "title": "כתב אישום: גבר איים על הקהילה היהודית בשיחה למוקד החירום",
-    "link": "https://www.kore.co.il/viewArticle/228513",
-    "time": "2026-12-24T05:53:00Z"
-  },
-  {
-    "title": "\"להרוג יהודים\": קבוצת נאו-נאצים מאיימת על בני נוער ומטילה אימה בברלין",
-    "link": "https://www.kore.co.il/viewArticle/228514",
-    "time": "2026-12-24T05:51:00Z"
-  },
-  {
-    "title": "אביו של המשב\"ק מסאטמר: הרה\"ח רבי משה נתן פישר ז\"ל",
-    "link": "https://www.kore.co.il/viewArticle/228507",
-    "time": "2026-12-24T05:51:00Z"
-  },
-  {
-    "title": "לראשונה מאז פרוץ המלחמה: הפסקת אש ליומיים נכנסה לתוקף",
-    "link": "https://www.kore.co.il/viewArticle/228503",
-    "time": "2026-12-24T05:51:00Z"
-  },
-  {
-    "title": "בדרך לשלב ב': פגישה חשאית בין בכיר מצוותו של קושנר לחמאס",
-    "link": "https://www.kore.co.il/viewArticle/228505",
-    "time": "2026-12-24T05:49:00Z"
-  },
-  {
-    "title": "תכננו פיגועים נגד מטרות יהודיות: כ-15 שנות מאסר לאנשי חיזבאללה",
-    "link": "https://www.kore.co.il/viewArticle/228516",
-    "time": "2026-12-24T05:48:00Z"
-  },
-  {
-    "title": "המצור הימי חיסל את ייצוא הנפט האיראני, טהרן נאלצת להבריח במשאיות",
-    "link": "https://www.kore.co.il/viewArticle/228529",
-    "time": "2026-12-24T05:44:00Z"
-  },
-  {
-    "title": "האביב החורפי מגיע לשיא - ואז המהפך: 21 מעלות ברחבי הארץ, ומתי חוזר הגשם?",
-    "link": "https://www.kore.co.il/viewArticle/228510",
-    "time": "2026-12-24T05:38:00Z"
-  },
-  {
-    "title": "כמו בבית המקדש: מסיבת חומש מרגשת ב'ברכת מרדכי' באחיסמך | גלריה",
-    "link": "https://www.kore.co.il/viewArticle/228504",
-    "time": "2026-12-24T05:35:00Z"
-  },
-  {
-    "title": "כבוד התורה: הרבי מסאדיגורה חילק תעודות הצטיינות לבחורי הישיבה | צפו",
-    "link": "https://www.kore.co.il/viewArticle/228506",
-    "time": "2026-12-24T05:31:00Z"
-  },
-  {
-    "title": "טראמפ בוחן חיסול או לכידה של בכירי המשטר בקובה",
-    "link": "https://www.kore.co.il/viewArticle/228496",
-    "time": "2026-12-24T04:50:00Z"
-  },
-  {
-    "title": "בעקבות פגישת איזנקוט-טראמפ: הוקם ערוץ אסטרטגי ייעודי בנושא איראן בהובלת ראש המל\"ל",
-    "link": "https://www.kore.co.il/viewArticle/228498",
-    "time": "2026-12-24T04:49:00Z"
-  },
-  {
-    "title": "גולן הודיע על הדחה בשידור חי - וספג אש גם מעיתונאי \"הארץ\"",
-    "link": "https://www.kore.co.il/viewArticle/228497",
-    "time": "2026-12-24T04:46:00Z"
+    "title": "החשמל מתייקר: כמה תשלמו יותר בכל חודש ואיך אפשר לחסוך?",
+    "link": "https://www.hidabroot.org/article/1231045",
+    "time": "2026-12-25T06:16:00Z"
   },
   {
     "title": "אלפים במחאת הימין: הכניסה לירושלים נחסמה, נהג שלף אקדח לעבר מפגינים ברחובות",
@@ -1368,185 +1368,5 @@
     "title": "ניסוי כייפי עם הילדים: הפרח משנה את הצבע דרך הגבעול",
     "link": "https://www.hidabroot.org/article/1231104",
     "time": "2026-12-24T11:47:00Z"
-  },
-  {
-    "title": "ויראלי: אוסף הרגעים הגדולים של אחמד טיבי",
-    "link": "https://www.hidabroot.org/article/1231110",
-    "time": "2026-12-24T11:31:00Z"
-  },
-  {
-    "title": "דובר המשטרה קרא בעבר לשר \"עוכר ישראל\"; גולן הורה כעת להדיחו",
-    "link": "https://www.hidabroot.org/article/1231108",
-    "time": "2026-12-24T11:22:00Z"
-  },
-  {
-    "title": "בזכות חיבוק לבתו התינוקת: פועל מהודו הופיע על שער כתב העת היוקרתי",
-    "link": "https://www.hidabroot.org/article/1231096",
-    "time": "2026-12-24T11:01:00Z"
-  },
-  {
-    "title": "האם אנשים בעבר היו פרימיטיביים? האם הדת נועדה להחליף את המדע?",
-    "link": "https://www.hidabroot.org/article/1230887",
-    "time": "2026-12-24T11:00:00Z"
-  },
-  {
-    "title": "מכה לאוקראינה: spicex ניתקה בכוונה רחפנים תוקפים",
-    "link": "https://www.hidabroot.org/article/1231107",
-    "time": "2026-12-24T10:56:00Z"
-  },
-  {
-    "title": "מסע הציד של קומיסרי המחשבות: כך הפכה מחאת הימין ל\"אינתיפאדה\"",
-    "link": "https://www.hidabroot.org/article/1231106",
-    "time": "2026-12-24T10:43:00Z"
-  },
-  {
-    "title": "דיווח בגרמניה: ניאו-נאצים תוקפים בני נוער יהודים בברלין",
-    "link": "https://www.hidabroot.org/article/1231105",
-    "time": "2026-12-24T10:38:00Z"
-  },
-  {
-    "title": "האם הבית שלכם נותן חירות - או הופך לכלא?",
-    "link": "https://www.hidabroot.org/article/1230885",
-    "time": "2026-12-24T10:30:00Z"
-  },
-  {
-    "title": "בני זוג מלוד הורשעו בריגול עבור איראן: הפרקליטות דורשת 17 שנות מאסר",
-    "link": "https://www.hidabroot.org/article/1231103",
-    "time": "2026-12-24T10:24:00Z"
-  },
-  {
-    "title": "\"בכל יום עשרות נשים מבקשות להמשיך את הקשר. ואני רק אדם אחד\"",
-    "link": "https://www.hidabroot.org/article/1230884",
-    "time": "2026-12-24T10:20:00Z"
-  },
-  {
-    "title": "האם אפשר לכבס הכול במים קרים? הכללים שיקבעו מתי זה חסכוני ומתי חייבים מים חמים",
-    "link": "https://www.hidabroot.org/article/1231085",
-    "time": "2026-12-24T10:07:00Z"
-  },
-  {
-    "title": "מה כל כל מעניין בתוכי מדבר? אפקט ההפתעה",
-    "link": "https://www.hidabroot.org/article/1231087",
-    "time": "2026-12-24T10:03:00Z"
-  },
-  {
-    "title": "מה יכול להביא את המשיח עוד היום? חידוש מפתיע מהזוהר הקדוש",
-    "link": "https://www.hidabroot.org/article/1231102",
-    "time": "2026-12-24T10:00:00Z"
-  },
-  {
-    "title": "\"אני מסתכלת על מיכאלה, ולא מאמינה שהרופאים אמרו לנו לוותר\"",
-    "link": "https://www.hidabroot.org/article/1230989",
-    "time": "2026-12-24T10:00:00Z"
-  },
-  {
-    "title": "מפקד אוגדת יו\"ש לבג\"ץ: \"אנחנו נכשלים בטיפול בפשיעה הלאומנית\"",
-    "link": "https://www.hidabroot.org/article/1231101",
-    "time": "2026-12-24T09:49:00Z"
-  },
-  {
-    "title": "מנצחת כל קינוח: עוגת גבינה עם שוקולד לבן ופיסטוק",
-    "link": "https://www.hidabroot.org/article/1231092",
-    "time": "2026-12-24T09:47:00Z"
-  },
-  {
-    "title": "הגיע למסור משלוח - וקיבל \"טיפ\" של 5,170 דולר",
-    "link": "https://www.hidabroot.org/article/1231035",
-    "time": "2026-12-24T09:44:00Z"
-  },
-  {
-    "title": "הקפאת מדרגות המס נמשכת ב-2027 - למה המשכורת שלכם עלולה לקטון?",
-    "link": "https://www.hidabroot.org/article/1230973",
-    "time": "2026-12-24T09:31:00Z"
-  },
-  {
-    "title": "מה מחבר בין ילד באיראן לכיתה בישראל? הסדרה שכבשה את העולם",
-    "link": "https://www.hidabroot.org/article/1231078",
-    "time": "2026-12-24T09:30:00Z"
-  },
-  {
-    "title": "הילד מתקשה בפתרון בעיות בחשבון? ייתכן שהבעיה אינה בו",
-    "link": "https://www.hidabroot.org/article/1231100",
-    "time": "2026-12-24T09:24:00Z"
-  },
-  {
-    "title": "החיסול באיראן: פרטים חדשים על המדען שעסק בפיתוח נשק כימי",
-    "link": "https://www.hidabroot.org/article/1231094",
-    "time": "2026-12-24T09:03:00Z"
-  },
-  {
-    "title": "עייפים יותר בחורף? רופאים מסבירים למה זה קורה ומה הפתרון המפתיע",
-    "link": "https://www.hidabroot.org/article/1231079",
-    "time": "2026-12-24T09:00:00Z"
-  },
-  {
-    "title": "בכי בחצות וענווה נדירה: 4 שנים לפטירת הגאון הרב שמעון בעדני זצ\"ל",
-    "link": "https://www.hidabroot.org/article/1230926",
-    "time": "2026-12-24T08:52:00Z"
-  },
-  {
-    "title": "הקמפיין שלי יוקד עד ביאת משיח",
-    "link": "https://www.hidabroot.org/article/1231086",
-    "time": "2026-12-24T08:45:00Z"
-  },
-  {
-    "title": "כתב אישום: סורי הבריח נשק לישראל בסיוע חיילי צה\"ל",
-    "link": "https://www.hidabroot.org/article/1231090",
-    "time": "2026-12-24T08:28:00Z"
-  },
-  {
-    "title": "משלמים לבעל מקצוע? כך תזכו בצרור מצוות בלי להוציא שקל נוסף",
-    "link": "https://www.hidabroot.org/article/1231091",
-    "time": "2026-12-24T08:19:00Z"
-  },
-  {
-    "title": "חלב חם או תה קמומיל? המשקה שיעזור לכם לישון טוב יותר",
-    "link": "https://www.hidabroot.org/article/1231083",
-    "time": "2026-12-24T08:05:00Z"
-  },
-  {
-    "title": "מישהו פגע בכם? חז\"ל מלמדים מדוע לא למהר לשפוט אותו",
-    "link": "https://www.hidabroot.org/article/1231052",
-    "time": "2026-12-24T08:00:00Z"
-  },
-  {
-    "title": "\"תמיד קראתי 'אבא', אבל הוא לא הסתובב. עד שפניתי לקדוש ברוך הוא\"",
-    "link": "https://www.hidabroot.org/article/1230941",
-    "time": "2026-12-24T08:00:00Z"
-  },
-  {
-    "title": "המיליונים של ארגוני הטרור: 53 ארנקים דיגיטליים הוחרמו בצו מיוחד",
-    "link": "https://www.hidabroot.org/article/1231089",
-    "time": "2026-12-24T07:58:00Z"
-  },
-  {
-    "title": "סגירת מעגל: חוסל מפקד בחמאס שחטף שלושה חללי צה\"ל",
-    "link": "https://www.hidabroot.org/article/1231088",
-    "time": "2026-12-24T07:48:00Z"
-  },
-  {
-    "title": "השגחה ללא הפסקה: השיעור השבועי של הגאון הרב זמיר כהן",
-    "link": "https://www.hidabroot.org/article/1231082",
-    "time": "2026-12-24T07:15:00Z"
-  },
-  {
-    "title": "הרב ירון אשכנזי במקבץ שו\"תים בנושא בקשת גשמים",
-    "link": "https://www.hidabroot.org/article/1231084",
-    "time": "2026-12-24T06:56:00Z"
-  },
-  {
-    "title": "הדף היומי: מסכת תמורה דף ד'",
-    "link": "https://www.hidabroot.org/article/1230774",
-    "time": "2026-12-24T06:30:00Z"
-  },
-  {
-    "title": "כיצד ישמור על כשרות בתנור עם תא אחד, ומי צודק - הבעל או האישה?",
-    "link": "https://www.hidabroot.org/article/1230857",
-    "time": "2026-12-24T06:00:00Z"
-  },
-  {
-    "title": "מה היה לילדי שנות ה-60 וה-70, וחסר כל כך לילדים של היום?",
-    "link": "https://www.hidabroot.org/article/1230974",
-    "time": "2026-12-24T05:16:00Z"
   }
 ]
